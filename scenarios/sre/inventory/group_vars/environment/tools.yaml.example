@@ -2,3 +2,4 @@
 tools:
   finops: true
   sre: true
+  lightweight: false  # Set to true to skip heavy tools (ClickHouse, OpenSearch, OTel collectors, Istio, Chaos Mesh, Topology Monitor)

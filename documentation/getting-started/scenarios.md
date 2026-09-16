@@ -84,7 +84,7 @@ ITBench uses [Ansible](https://docs.ansible.com/ansible/latest/getting_started/i
 | --- | --- |
 | [applications.yaml](../../scenarios/sre/inventory/group_vars/environment/applications.yaml.example) | Configures applications |
 | [cluster.yaml](../../scenarios/sre/inventory/group_vars/environment/cluster.yaml.example) | Configures the cluster |
-| [tools.yaml](../../scenarios/sre/inventory/group_vars/environment/tools.yaml.example) | Configures the tool stack |
+| [tools.yaml](../../scenarios/sre/inventory/group_vars/environment/tools.yaml.example) | Configures the tool stack. Set `lightweight: true` on laptops; see [local laptop guide](./local-laptop.md). |
 | [storage.yaml](../../scenarios/sre/inventory/group_vars/all/storage.yaml.example) | Configures the storage options for data files |
 
 >[!NOTE]
@@ -107,6 +107,22 @@ make group-vars
 >If the group variables were already created as a part of development or running the SRE and FinOps scenarios beforehand, skip this step. Running the command will override the existing files.
 
 ### Starting Scenarios
+
+On a machine with 16 GB RAM, enable lightweight tools before starting (skip ClickHouse, OpenSearch, Istio, Chaos Mesh). Details: [local laptop guide](./local-laptop.md).
+
+```yaml
+# inventory/group_vars/environment/tools.yaml
+tools:
+  finops: false
+  sre: true
+  lightweight: true
+```
+
+If this repository is on ExFAT, run Ansible through an APFS venv:
+
+```shell
+export UV_PROJECT_ENVIRONMENT="$HOME/.venvs/itbench"
+```
 
 1. Use the following command to start running a scenario:
 ```shell

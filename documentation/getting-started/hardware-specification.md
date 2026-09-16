@@ -10,6 +10,8 @@ We recommend the following hardware requirements for good performance on a virtu
 | --- | --- | --- |
 | 8 | 16 GB | 50 GB |
 
+The **full** SRE stack (Prometheus, ClickHouse, OpenSearch, Istio, Chaos Mesh) typically needs more Docker RAM than a 16 GB laptop can spare. On a 16 GB Mac, allocate about **12 GB** to Docker Desktop and follow [Running ITBench on a local laptop](./local-laptop.md) (`tools.lightweight: true`). That mode is enough for simple SRE faults (for example scenario 20) and for CISO Kind + Kyverno. Do not run Minikube and Kind at the same time.
+
 ### Development on AWX
 
 When using AWX locally, one needs significate resources to ensure good performance. This is because a single cluster is responsible for running both AWX and the benchmark at the same time.

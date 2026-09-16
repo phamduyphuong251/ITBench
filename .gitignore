@@ -1,6 +1,7 @@
 # General Files
 
 .DS_Store
+._*
 
 # Files associated with group variables (v1)
 scenarios/sre/group_vars/*/*.yaml

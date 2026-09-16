@@ -32,7 +32,15 @@
 
         - name: Create tool installation variable
           ansible.builtin.set_fact:
-            tools_configuration: "{{ scenarios_scenario.tools }}"
+            tools_configuration: >-
+              {{
+                (scenarios_scenario.tools | ansible.builtin.default({})) |
+                ansible.builtin.combine({
+                  "lightweight": {
+                    "enabled": tools.lightweight | ansible.builtin.default(false)
+                  }
+                })
+              }}
 
     - name: Create role variables
       tags:
@@ -47,6 +55,8 @@
                 enabled: "{{ tools.sre | ansible.builtin.default(false) }}"
               finops:
                 enabled: "{{ tools.finops | ansible.builtin.default(false) }}"
+              lightweight:
+                enabled: "{{ tools.lightweight | ansible.builtin.default(false) }}"
 
     - name: Import tools role
       ansible.builtin.import_role:

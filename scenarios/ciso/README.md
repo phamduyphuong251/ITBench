@@ -331,6 +331,10 @@ The following steps apply to the scenario targting Kubernetes Cluster. The corre
 
 The example below demonstrates the steps for `1.gen-cis-b-k8s-kyverno`. When trying other scenarios, replace `<scenario directory name>` accordingly.
 
+#### Local laptop (no Docker harness)
+
+Kind + Kyverno can be created by the playbook if `kubeconfig` in the input JSON is empty. Use Kubernetes **1.32+** (`kindest/node:v1.32.0` in `tasks/kind_create.yml`); 1.28 fails Kyverno CRD install. Point Ansible at a venv that has the `kubernetes` Python package. Step-by-step: [local laptop guide](../../documentation/getting-started/local-laptop.md).
+
 #### Prerequisites
 1. Prepare kubeconfig file for Kubernetes cluster used this benchmark
     - For Kind, [prepare-kubeconfig-kind.md](/ciso/prepare-kubeconfig-kind.md)

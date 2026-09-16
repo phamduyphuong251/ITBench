@@ -21,29 +21,33 @@
       ansible.builtin.import_tasks:
         file: set_internal_endpoints_prometheus.yaml
 
-    - name: Import Clickhouse installation tasks
-      ansible.builtin.import_tasks:
-        file: install_clickhouse.yaml
+    - name: Install heavy observability tools (skipped in lightweight mode)
+      when:
+        - not (tools_configuration.lightweight.enabled | ansible.builtin.default(false))
+      block:
+        - name: Import Clickhouse installation tasks
+          ansible.builtin.import_tasks:
+            file: install_clickhouse.yaml
 
-    - name: Import Clickhouse credential variable setting tasks
-      ansible.builtin.import_tasks:
-        file: set_credentials_clickhouse.yaml
+        - name: Import Clickhouse credential variable setting tasks
+          ansible.builtin.import_tasks:
+            file: set_credentials_clickhouse.yaml
 
-    - name: Import Clickhouse endpoint variable setting tasks
-      ansible.builtin.import_tasks:
-        file: set_internal_endpoints_clickhouse.yaml
+        - name: Import Clickhouse endpoint variable setting tasks
+          ansible.builtin.import_tasks:
+            file: set_internal_endpoints_clickhouse.yaml
 
-    - name: Import Prometheus remote write configuration update tasks
-      ansible.builtin.import_tasks:
-        file: configure_prometheus_remote_write.yaml
+        - name: Import Prometheus remote write configuration update tasks
+          ansible.builtin.import_tasks:
+            file: configure_prometheus_remote_write.yaml
 
-    - name: Import OpenSearch installation tasks
-      ansible.builtin.import_tasks:
-        file: install_opensearch.yaml
+        - name: Import OpenSearch installation tasks
+          ansible.builtin.import_tasks:
+            file: install_opensearch.yaml
 
-    - name: Import OpenTelemetry installation tasks
-      ansible.builtin.import_tasks:
-        file: install_opentelemetry.yaml
+        - name: Import OpenTelemetry installation tasks
+          ansible.builtin.import_tasks:
+            file: install_opentelemetry.yaml
 
     - name: Import Kubernetes Metrics Server installation tasks
       ansible.builtin.import_tasks:
@@ -56,14 +60,16 @@
     - name: Install FinOps specific tools
       when:
         - tools_configuration.finops.enabled | ansible.builtin.default(false)
+        - not (tools_configuration.lightweight.enabled | ansible.builtin.default(false))
       block:
         - name: Import OpenCost installation tasks
           ansible.builtin.import_tasks:
             file: install_opencost.yaml
 
-    - name: Install SRE specific tools
+    - name: Install SRE specific tools (heavy, skipped in lightweight mode)
       when:
         - tools_configuration.sre.enabled | ansible.builtin.default(false)
+        - not (tools_configuration.lightweight.enabled | ansible.builtin.default(false))
       block:
         - name: Import Chaos Mesh installation tasks
           ansible.builtin.import_tasks:
@@ -73,9 +79,11 @@
           ansible.builtin.import_tasks:
             file: install_kubernetes_topology_monitor.yaml
 
-    - name: Import Istio installation tasks
+    - name: Import Istio installation tasks (skipped in lightweight mode)
       ansible.builtin.import_tasks:
         file: install_istio.yaml
+      when:
+        - not (tools_configuration.lightweight.enabled | ansible.builtin.default(false))
 
     - name: Import Kubernetes Gateway API installation tasks
       ansible.builtin.import_tasks:

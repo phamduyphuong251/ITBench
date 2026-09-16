@@ -88,6 +88,7 @@ opentelemetry-collector:
           - name: namespace
             default: {{ applications_releases.opentelemetry_demo.namespace }}
     exporters:
+{% if not (tools.lightweight | default(false)) %}
       clickhouse:
         username: {{ tools_clickhouse_username }}
         password: {{ tools_clickhouse_password }}
@@ -96,13 +97,16 @@ opentelemetry-collector:
         traces_table_name: otel_demo_traces
       otlp/jaeger:
         endpoint: {{ tools_jaeger_endpoint.collector.grpc }}
+{% endif %}
       prometheus:
         endpoint: 0.0.0.0:8888
     service:
       pipelines:
         logs:
           exporters:
+{% if not (tools.lightweight | default(false)) %}
             - clickhouse
+{% endif %}
             - debug
         metrics:
           exporters:
@@ -110,9 +114,11 @@ opentelemetry-collector:
             - prometheus
         traces:
           exporters:
+{% if not (tools.lightweight | default(false)) %}
             - clickhouse
-            - debug
             - otlp/jaeger
+{% endif %}
+            - debug
             - spanmetrics
       telemetry:
         metrics:

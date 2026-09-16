@@ -91,6 +91,8 @@ ITBench incorporates a collection of problems that we call **scenarios**. Each s
 
 For more information about the scenarios and running them, please consult our [documentation](./documentation/getting-started/scenarios.md).
 
+**Laptop / 16 GB RAM:** use [lightweight SRE + local CISO](./documentation/getting-started/local-laptop.md) instead of the full observability stack.
+
 ---
 
 ## Agents

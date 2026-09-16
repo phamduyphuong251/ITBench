@@ -22,6 +22,7 @@
         (recorders_configuration.tools.finops.enabled | ansible.builtin.default(false)) or
         (recorders_configuration.tools.sre.enabled | ansible.builtin.default(false))
       )
+    - not (tools.lightweight | ansible.builtin.default(false))
   block:
     - name: Import tools role for variable setting tasks
       ansible.builtin.import_role:

@@ -3,7 +3,7 @@
   register: cluster_list
 
 - name: Create KinD cluster if it doesn't exist
-  command: kind create cluster --name "{{ cluster_name }}" --kubeconfig "{{ kubeconfig }}" --image kindest/node:v1.28.13 --wait 5m
+  command: kind create cluster --name "{{ cluster_name }}" --kubeconfig "{{ kubeconfig }}" --image kindest/node:v1.32.0 --wait 5m
   when: cluster_name not in cluster_list.stdout_lines
   register: create_result
   ignore_errors: true  # Ignore errors if cluster already exists

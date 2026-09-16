@@ -23,6 +23,25 @@ argument_specs:
       tools_configuration:
         required: false
         type: dict
+        options:
+          sre:
+            required: false
+            type: dict
+          finops:
+            required: false
+            type: dict
+          lightweight:
+            required: false
+            type: dict
+            options:
+              enabled:
+                required: false
+                type: bool
+                default: false
+                description: >-
+                  When true, skip heavy tools (ClickHouse, OpenSearch, OTel collectors,
+                  Istio, Chaos Mesh, Topology Monitor) and only install Prometheus,
+                  Metrics Server, cert-manager, and Gateway API.
   set_external_endpoints:
     author:
       - Gerard Vanloo

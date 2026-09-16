@@ -3,9 +3,11 @@
   ansible.builtin.import_tasks:
     file: install_kubernetes_gateway_api.yaml
 
-- name: Import Kubernetes Gateway Instance installation tasks
+- name: Import Kubernetes Gateway Instance installation tasks (requires Istio)
   ansible.builtin.import_tasks:
     file: install_kubernetes_gateway_instances.yaml
+  when:
+    - not (tools_configuration.lightweight.enabled | ansible.builtin.default(false))
   vars:
     tools_http_route_response_headers:
       - name: Content-Security-Policy

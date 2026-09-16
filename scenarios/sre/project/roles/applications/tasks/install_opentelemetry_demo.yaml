@@ -17,13 +17,15 @@
         name: "{{ applications_releases.opentelemetry_demo.namespace }}"
     state: present
 
-- name: Import tools role for variable setting tasks
+- name: Import tools role for ClickHouse credentials (skipped in lightweight mode)
   ansible.builtin.import_role:
     name: tools
     tasks_from: set_credentials_clickhouse
   vars:
     tools_cluster:
       kubeconfig: "{{ applications_cluster.kubeconfig }}"
+  when:
+    - not (tools.lightweight | ansible.builtin.default(false))
 
 - name: Import tools role for variable setting tasks
   ansible.builtin.import_role:

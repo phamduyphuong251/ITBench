@@ -11,6 +11,10 @@
         name: "{{ tools_releases.kubernetes_metrics_server.namespace }}"
     state: present
 
+- name: Detect if running on Minikube
+  ansible.builtin.set_fact:
+    _is_minikube: "{{ (tools_cluster.provider == 'minikube') or (tools_cluster.provider == 'unknown') }}"
+
 - name: Install Kubernetes Metrics Server
   kubernetes.core.helm:
     chart_ref: metrics-server
@@ -24,6 +28,7 @@
     values:
       apiService:
         insecureSkipTLSVerify: false
+      args: "{{ ['--kubelet-insecure-tls'] if (_is_minikube | bool) else [] }}"
       affinity:
         nodeAffinity:
           requiredDuringSchedulingIgnoredDuringExecution:

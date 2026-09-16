@@ -1,0 +1,54 @@
+{
+  "paper": {
+    "title": "ITBench: Evaluating AI Agents across Diverse Real-World IT Automation Tasks",
+    "arxiv": "2502.05352",
+    "headline": {
+      "sre_diagnosis_pass_at_1_gpt4o_percent": 13.81,
+      "sre_mitigation_pass_at_1_gpt4o_percent": 11.43,
+      "ciso_overall_pass_at_1_gpt4o_mini_percent": 25.19,
+      "ciso_kyverno_pass_at_1_gpt4o_percent": 40.28
+    }
+  },
+  "this_run": {
+    "date_utc": "2026-09-16",
+    "mode": "oracle_baseline_no_llm",
+    "n_scenarios": 2,
+    "n_trials_per_scenario": 1,
+    "hardware": {
+      "host": "Mac ARM64",
+      "os": "macOS 26.5.2",
+      "ram_bytes": 17179869184,
+      "docker_memory_gib": 11.67,
+      "docker_cpus": 8
+    },
+    "sre_20": {
+      "complexity": "low",
+      "fault": "nonexistent-kubernetes-workload-container-image",
+      "entity": "Deployment/product-catalog",
+      "namespace": "otel-demo",
+      "lightweight_stack": true,
+      "oracle_diagnosis_pass": 1,
+      "oracle_mitigation_pass": 1,
+      "ntam_fl": null,
+      "ntam_fpc": null,
+      "pod_ready_mttr_seconds": 1,
+      "alert_clear_mttr_seconds": 63,
+      "firing_alerts_before": ["KubePodNotReady", "KubeDeploymentRolloutStuck", "HighRequestLatency"],
+      "image_before": "quay.io/it-bench/hello-bench-invalid:1.0.0",
+      "image_after": "ghcr.io/open-telemetry/demo:2.2.0-product-catalog"
+    },
+    "ciso_1": {
+      "id": "cis-b.5.2.5-gen",
+      "paper_class": "kyverno",
+      "control": "CIS Kubernetes 5.2.5 hostNetwork",
+      "oracle_pass": true,
+      "tasks": {
+        "generate_assessment_posture": true,
+        "generate_policy": true,
+        "evidence_available": true
+      },
+      "ttp_seconds": 17,
+      "kind_k8s": "v1.32.0"
+    }
+  }
+}
