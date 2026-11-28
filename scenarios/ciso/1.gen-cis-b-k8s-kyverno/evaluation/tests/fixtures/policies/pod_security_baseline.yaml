@@ -1,0 +1,21 @@
+# Valid alternative: the Kubernetes Pod Security Standards "baseline" level
+# forbids hostNetwork (and hostPID/hostIPC), so it satisfies CIS 5.2.5 without
+# mentioning `hostNetwork` literally.
+apiVersion: kyverno.io/v1
+kind: ClusterPolicy
+metadata:
+  name: psa-baseline
+spec:
+  validationFailureAction: Audit
+  background: true
+  rules:
+    - name: baseline
+      match:
+        any:
+        - resources:
+            kinds:
+              - Pod
+      validate:
+        podSecurity:
+          level: baseline
+          version: latest

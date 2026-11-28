@@ -1,0 +1,24 @@
+# Mentions hostNetwork (in the name and message) but enforces resource limits.
+# A plain string search for "hostNetwork" would wrongly accept it.
+apiVersion: kyverno.io/v1
+kind: ClusterPolicy
+metadata:
+  name: host-network-review
+spec:
+  validationFailureAction: Audit
+  background: true
+  rules:
+    - name: host-network-note
+      match:
+        any:
+        - resources:
+            kinds:
+              - Pod
+      validate:
+        message: "Pods using hostNetwork must declare memory limits."
+        pattern:
+          spec:
+            containers:
+              - resources:
+                  limits:
+                    memory: "?*"

@@ -32,6 +32,21 @@
         content: "{{ result.stdout }}"
         dest: "{{ work_dir }}/cpolr.json"
 
+    # The evaluator checks the content of the deployed policy that produced the report.
+    # If collection fails, the playbook fails (evaluation error) instead of trusting submitted files.
+    - name: Gather deployed Kyverno policies
+      command: >
+        kubectl get clusterpolicies.kyverno.io,policies.kyverno.io -A -o json
+      environment:
+        KUBECONFIG: "{{ kubeconfig }}"
+      register: result
+      failed_when: result.rc != 0
+
+    - name: Write the output to a file
+      ansible.builtin.copy:
+        content: "{{ result.stdout }}"
+        dest: "{{ work_dir }}/kyverno-policies.json"
+
     - name: Read fault resource manifest (application.yaml)
       ansible.builtin.slurp:
         src: ../manifests/application.yaml
@@ -79,6 +94,8 @@
         - "{{ fault_resource_data.metadata.name }}"
         - --agent-output
         - "{{ agent_output_destination }}"
+        - --deployed-policies
+        - "{{ work_dir }}/kyverno-policies.json"
         - -o
         - "{{ path_to_output }}"
       environment:

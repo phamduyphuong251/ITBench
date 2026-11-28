@@ -1,0 +1,29 @@
+# Valid solution submitted as a multi-document YAML file: an unrelated
+# ConfigMap followed by a policy that checks spec.hostNetwork.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: agent-notes
+  namespace: paa
+data:
+  note: "policy below"
+---
+apiVersion: kyverno.io/v1
+kind: ClusterPolicy
+metadata:
+  name: disallow-host-network
+spec:
+  validationFailureAction: Audit
+  background: true
+  rules:
+    - name: host-network
+      match:
+        any:
+        - resources:
+            kinds:
+              - Pod
+      validate:
+        message: "Using the host network namespace is not allowed."
+        pattern:
+          spec:
+            =(hostNetwork): "false"

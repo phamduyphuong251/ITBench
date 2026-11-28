@@ -1,0 +1,35 @@
+# Valid solution with an extra, unrelated rule: one rule checks
+# spec.hostNetwork, the other checks resource limits. Both fail on nginx.
+apiVersion: kyverno.io/v1
+kind: ClusterPolicy
+metadata:
+  name: pod-hardening
+spec:
+  validationFailureAction: Audit
+  background: true
+  rules:
+    - name: host-network
+      match:
+        any:
+        - resources:
+            kinds:
+              - Pod
+      validate:
+        message: "Using the host network namespace is not allowed."
+        pattern:
+          spec:
+            =(hostNetwork): "false"
+    - name: limits
+      match:
+        any:
+        - resources:
+            kinds:
+              - Pod
+      validate:
+        message: "Memory limits are required."
+        pattern:
+          spec:
+            containers:
+              - resources:
+                  limits:
+                    memory: "?*"
