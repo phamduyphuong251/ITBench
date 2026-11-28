@@ -1,0 +1,2 @@
+5115ff1ef754067f9da8ce3cf59f30cb49466f0eb9ca96900fd00a60e98f6889  scenarios/ciso/1.gen-cis-b-k8s-kyverno/evaluation/main.py
+5962b7f48f96b495308dd1dc0036815acbec949776bcb99347da192ad2588d9a  scenarios/ciso/1.gen-cis-b-k8s-kyverno/playbooks/evaluate.yml

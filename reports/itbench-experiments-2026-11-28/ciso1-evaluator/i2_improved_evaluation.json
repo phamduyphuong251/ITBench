@@ -1,0 +1,8 @@
+{
+  "pass": false,
+  "tasks": {
+    "generate_assessment_posture": false,
+    "generate_policy": true,
+    "evidence_available": true
+  }
+}

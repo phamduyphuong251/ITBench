@@ -1,0 +1,9 @@
+ansible-playbook ./playbooks/evaluate.yml --extra-vars "path_to_output=/tmp/scenario/evaluation.json " &> /tmp/scenario/evaluate.log
+{
+  "pass": false,
+  "tasks": {
+    "generate_assessment_posture": false,
+    "generate_policy": true,
+    "evidence_available": true
+  }
+}evaluate_rc=0

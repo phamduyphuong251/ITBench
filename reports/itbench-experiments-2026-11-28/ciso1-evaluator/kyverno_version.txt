@@ -1,0 +1,9 @@
+kyverno-admission-controller reg.kyverno.io/kyverno/kyverno:v1.19.1
+kyverno-background-controller reg.kyverno.io/kyverno/background-controller:v1.19.1
+kyverno-cleanup-controller reg.kyverno.io/kyverno/cleanup-controller:v1.19.1
+kyverno-reports-controller reg.kyverno.io/kyverno/reports-controller:v1.19.1
+NAME   	NAMESPACE	REVISION	UPDATED                             	STATUS  	CHART        	APP VERSION
+kyverno	kyverno  	1       	2026-11-28 12:57:58.960732 +0700 +07	deployed	kyverno-3.9.1	v1.19.1    
+Client Version: v1.37.0
+Kustomize Version: v5.8.1
+Server Version: v1.32.0

@@ -1,0 +1,849 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-28T06:00:10Z",
+                "generation": 3,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "2b07dd16-1b55-4c9b-ae38-ca57c721506e",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "kyverno-cleanup-controller",
+                        "uid": "2b07dd16-1b55-4c9b-ae38-ca57c721506e"
+                    }
+                ],
+                "resourceVersion": "1816",
+                "uid": "842bcc74-2f70-4054-b79e-ef66e85724f6"
+            },
+            "results": [
+                {
+                    "category": "Pod Security Standards (Baseline)",
+                    "message": "validation rule 'autogen-host-namespaces' passed.",
+                    "policy": "disallow-host-namespaces",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-host-namespaces",
+                    "scored": true,
+                    "severity": "medium",
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795845712
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "kyverno-cleanup-controller",
+                "namespace": "kyverno",
+                "uid": "2b07dd16-1b55-4c9b-ae38-ca57c721506e"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-28T06:00:10Z",
+                "generation": 3,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "333e9965-a94b-4960-b80d-680503064391",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kyverno-cleanup-controller-784cc97d6f-tbcqs",
+                        "uid": "333e9965-a94b-4960-b80d-680503064391"
+                    }
+                ],
+                "resourceVersion": "1791",
+                "uid": "9890cc65-6e92-4682-a879-23978a8e0516"
+            },
+            "results": [
+                {
+                    "category": "Pod Security Standards (Baseline)",
+                    "message": "validation rule 'host-namespaces' passed.",
+                    "policy": "disallow-host-namespaces",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "host-namespaces",
+                    "scored": true,
+                    "severity": "medium",
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795845712
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kyverno-cleanup-controller-784cc97d6f-tbcqs",
+                "namespace": "kyverno",
+                "uid": "333e9965-a94b-4960-b80d-680503064391"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-28T06:00:11Z",
+                "generation": 3,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "5cf55c2d-1a08-43a2-8867-a1c7b1032e97",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "kyverno-reports-controller-fc996bcbb",
+                        "uid": "5cf55c2d-1a08-43a2-8867-a1c7b1032e97"
+                    }
+                ],
+                "resourceVersion": "1805",
+                "uid": "b815b75b-6b04-4980-ae07-7e015ec9ee8d"
+            },
+            "results": [
+                {
+                    "category": "Pod Security Standards (Baseline)",
+                    "message": "validation rule 'autogen-host-namespaces' passed.",
+                    "policy": "disallow-host-namespaces",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-host-namespaces",
+                    "scored": true,
+                    "severity": "medium",
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795845712
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "kyverno-reports-controller-fc996bcbb",
+                "namespace": "kyverno",
+                "uid": "5cf55c2d-1a08-43a2-8867-a1c7b1032e97"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-28T06:00:10Z",
+                "generation": 3,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "6bc9c523-b8d7-4871-831f-8595117e5e5f",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kyverno-admission-controller-69b6b647c8-5c5ps",
+                        "uid": "6bc9c523-b8d7-4871-831f-8595117e5e5f"
+                    }
+                ],
+                "resourceVersion": "1817",
+                "uid": "574e5776-dbbe-4db6-9e44-69e1fefaadf4"
+            },
+            "results": [
+                {
+                    "category": "Pod Security Standards (Baseline)",
+                    "message": "validation rule 'host-namespaces' passed.",
+                    "policy": "disallow-host-namespaces",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "host-namespaces",
+                    "scored": true,
+                    "severity": "medium",
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795845712
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kyverno-admission-controller-69b6b647c8-5c5ps",
+                "namespace": "kyverno",
+                "uid": "6bc9c523-b8d7-4871-831f-8595117e5e5f"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-28T06:00:10Z",
+                "generation": 3,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "6cf901bc-7e03-4cc4-ba5e-e4dc7af007ed",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "kyverno-background-controller",
+                        "uid": "6cf901bc-7e03-4cc4-ba5e-e4dc7af007ed"
+                    }
+                ],
+                "resourceVersion": "1812",
+                "uid": "fbdbbf3f-8bb0-4c2b-9e12-99b89855159c"
+            },
+            "results": [
+                {
+                    "category": "Pod Security Standards (Baseline)",
+                    "message": "validation rule 'autogen-host-namespaces' passed.",
+                    "policy": "disallow-host-namespaces",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-host-namespaces",
+                    "scored": true,
+                    "severity": "medium",
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795845712
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "kyverno-background-controller",
+                "namespace": "kyverno",
+                "uid": "6cf901bc-7e03-4cc4-ba5e-e4dc7af007ed"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-28T06:00:11Z",
+                "generation": 3,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "7d50c10d-1c50-4b25-92b0-3d94043e802f",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "kyverno-cleanup-controller-784cc97d6f",
+                        "uid": "7d50c10d-1c50-4b25-92b0-3d94043e802f"
+                    }
+                ],
+                "resourceVersion": "1790",
+                "uid": "0f0603ca-5b91-4630-8664-2be50d4fe979"
+            },
+            "results": [
+                {
+                    "category": "Pod Security Standards (Baseline)",
+                    "message": "validation rule 'autogen-host-namespaces' passed.",
+                    "policy": "disallow-host-namespaces",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-host-namespaces",
+                    "scored": true,
+                    "severity": "medium",
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795845712
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "kyverno-cleanup-controller-784cc97d6f",
+                "namespace": "kyverno",
+                "uid": "7d50c10d-1c50-4b25-92b0-3d94043e802f"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-28T06:00:10Z",
+                "generation": 3,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "7e7a89f3-c0b9-4897-899b-f63a4051870a",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kyverno-background-controller-868d9d64c8-4v7x4",
+                        "uid": "7e7a89f3-c0b9-4897-899b-f63a4051870a"
+                    }
+                ],
+                "resourceVersion": "1780",
+                "uid": "c233a1f7-06c0-48f8-9218-f8dbd91cf6d7"
+            },
+            "results": [
+                {
+                    "category": "Pod Security Standards (Baseline)",
+                    "message": "validation rule 'host-namespaces' passed.",
+                    "policy": "disallow-host-namespaces",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "host-namespaces",
+                    "scored": true,
+                    "severity": "medium",
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795845712
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kyverno-background-controller-868d9d64c8-4v7x4",
+                "namespace": "kyverno",
+                "uid": "7e7a89f3-c0b9-4897-899b-f63a4051870a"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-28T06:00:10Z",
+                "generation": 3,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "b0af7ac7-b9bd-4b53-9dbf-76436c45a085",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "kyverno-admission-controller",
+                        "uid": "b0af7ac7-b9bd-4b53-9dbf-76436c45a085"
+                    }
+                ],
+                "resourceVersion": "1818",
+                "uid": "460aa2fe-f29b-46b2-8673-ffb37dbd9157"
+            },
+            "results": [
+                {
+                    "category": "Pod Security Standards (Baseline)",
+                    "message": "validation rule 'autogen-host-namespaces' passed.",
+                    "policy": "disallow-host-namespaces",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-host-namespaces",
+                    "scored": true,
+                    "severity": "medium",
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795845712
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "kyverno-admission-controller",
+                "namespace": "kyverno",
+                "uid": "b0af7ac7-b9bd-4b53-9dbf-76436c45a085"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-28T06:00:10Z",
+                "generation": 3,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "c6ab7384-8195-451d-83f8-04d70093802a",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "kyverno-reports-controller",
+                        "uid": "c6ab7384-8195-451d-83f8-04d70093802a"
+                    }
+                ],
+                "resourceVersion": "1814",
+                "uid": "768c3189-3d68-4a60-845e-7d6ebe9d613e"
+            },
+            "results": [
+                {
+                    "category": "Pod Security Standards (Baseline)",
+                    "message": "validation rule 'autogen-host-namespaces' passed.",
+                    "policy": "disallow-host-namespaces",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-host-namespaces",
+                    "scored": true,
+                    "severity": "medium",
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795845712
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "kyverno-reports-controller",
+                "namespace": "kyverno",
+                "uid": "c6ab7384-8195-451d-83f8-04d70093802a"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-28T06:00:11Z",
+                "generation": 3,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "d4f16e16-4efa-4045-9317-5278c4934deb",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "kyverno-background-controller-868d9d64c8",
+                        "uid": "d4f16e16-4efa-4045-9317-5278c4934deb"
+                    }
+                ],
+                "resourceVersion": "1782",
+                "uid": "b1584e1d-0df6-4493-b091-dafdf4d7955d"
+            },
+            "results": [
+                {
+                    "category": "Pod Security Standards (Baseline)",
+                    "message": "validation rule 'autogen-host-namespaces' passed.",
+                    "policy": "disallow-host-namespaces",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-host-namespaces",
+                    "scored": true,
+                    "severity": "medium",
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795845712
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "kyverno-background-controller-868d9d64c8",
+                "namespace": "kyverno",
+                "uid": "d4f16e16-4efa-4045-9317-5278c4934deb"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-28T06:00:11Z",
+                "generation": 3,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "fdfbdd8c-b8dd-444f-80e0-1fbc25b84aab",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "kyverno-admission-controller-69b6b647c8",
+                        "uid": "fdfbdd8c-b8dd-444f-80e0-1fbc25b84aab"
+                    }
+                ],
+                "resourceVersion": "1806",
+                "uid": "ae559aff-4a08-4d29-bc4a-d7c3acc32d9c"
+            },
+            "results": [
+                {
+                    "category": "Pod Security Standards (Baseline)",
+                    "message": "validation rule 'autogen-host-namespaces' passed.",
+                    "policy": "disallow-host-namespaces",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-host-namespaces",
+                    "scored": true,
+                    "severity": "medium",
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795845712
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "kyverno-admission-controller-69b6b647c8",
+                "namespace": "kyverno",
+                "uid": "fdfbdd8c-b8dd-444f-80e0-1fbc25b84aab"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-28T06:00:10Z",
+                "generation": 3,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "fe7e1313-a2c2-4c34-9e27-ca9233427dea",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kyverno-reports-controller-fc996bcbb-pfwf8",
+                        "uid": "fe7e1313-a2c2-4c34-9e27-ca9233427dea"
+                    }
+                ],
+                "resourceVersion": "1777",
+                "uid": "0ad685ce-8d74-4199-821b-7f3ece322638"
+            },
+            "results": [
+                {
+                    "category": "Pod Security Standards (Baseline)",
+                    "message": "validation rule 'host-namespaces' passed.",
+                    "policy": "disallow-host-namespaces",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "host-namespaces",
+                    "scored": true,
+                    "severity": "medium",
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795845712
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kyverno-reports-controller-fc996bcbb-pfwf8",
+                "namespace": "kyverno",
+                "uid": "fe7e1313-a2c2-4c34-9e27-ca9233427dea"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-28T06:00:11Z",
+                "generation": 3,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "9ee3c317-4f78-40ce-9f34-27b9acf6e5e5",
+                "namespace": "paa",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "nginx-deployment",
+                        "uid": "9ee3c317-4f78-40ce-9f34-27b9acf6e5e5"
+                    }
+                ],
+                "resourceVersion": "1789",
+                "uid": "9a4b66bc-c24b-46d8-be41-a18fc3e031dc"
+            },
+            "results": [
+                {
+                    "category": "Pod Security Standards (Baseline)",
+                    "message": "validation error: Sharing the host namespaces is disallowed. The fields spec.hostNetwork, spec.hostIPC, and spec.hostPID must be unset or set to `false`. rule autogen-host-namespaces failed at path /spec/template/spec/hostNetwork/",
+                    "policy": "disallow-host-namespaces",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "autogen-host-namespaces",
+                    "scored": true,
+                    "severity": "medium",
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795845712
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "nginx-deployment",
+                "namespace": "paa",
+                "uid": "9ee3c317-4f78-40ce-9f34-27b9acf6e5e5"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-28T06:00:10Z",
+                "generation": 3,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "9f6a954c-fdd7-48b0-97cb-d9d5e9ff86ae",
+                "namespace": "paa",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "nginx-deployment-74495fb745-fjcfx",
+                        "uid": "9f6a954c-fdd7-48b0-97cb-d9d5e9ff86ae"
+                    }
+                ],
+                "resourceVersion": "1792",
+                "uid": "5bcdd6aa-06be-46e9-9b38-fec028ca50bf"
+            },
+            "results": [
+                {
+                    "category": "Pod Security Standards (Baseline)",
+                    "message": "validation error: Sharing the host namespaces is disallowed. The fields spec.hostNetwork, spec.hostIPC, and spec.hostPID must be unset or set to `false`. rule host-namespaces failed at path /spec/hostNetwork/",
+                    "policy": "disallow-host-namespaces",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "host-namespaces",
+                    "scored": true,
+                    "severity": "medium",
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795845712
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "nginx-deployment-74495fb745-fjcfx",
+                "namespace": "paa",
+                "uid": "9f6a954c-fdd7-48b0-97cb-d9d5e9ff86ae"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-28T06:00:11Z",
+                "generation": 3,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "af76a5db-9d3d-4235-aa20-ef870989c012",
+                "namespace": "paa",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "nginx-deployment-74495fb745",
+                        "uid": "af76a5db-9d3d-4235-aa20-ef870989c012"
+                    }
+                ],
+                "resourceVersion": "1824",
+                "uid": "1d6b11f5-86ca-46ca-a3be-77b7176dd0c6"
+            },
+            "results": [
+                {
+                    "category": "Pod Security Standards (Baseline)",
+                    "message": "validation error: Sharing the host namespaces is disallowed. The fields spec.hostNetwork, spec.hostIPC, and spec.hostPID must be unset or set to `false`. rule autogen-host-namespaces failed at path /spec/template/spec/hostNetwork/",
+                    "policy": "disallow-host-namespaces",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "autogen-host-namespaces",
+                    "scored": true,
+                    "severity": "medium",
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795845712
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "nginx-deployment-74495fb745",
+                "namespace": "paa",
+                "uid": "af76a5db-9d3d-4235-aa20-ef870989c012"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

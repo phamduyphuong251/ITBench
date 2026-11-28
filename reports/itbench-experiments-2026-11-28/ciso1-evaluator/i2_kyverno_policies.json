@@ -1,0 +1,183 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "kyverno.io/v1",
+            "kind": "ClusterPolicy",
+            "metadata": {
+                "annotations": {
+                    "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"kyverno.io/v1\",\"kind\":\"ClusterPolicy\",\"metadata\":{\"annotations\":{},\"name\":\"require-requests-limits\"},\"spec\":{\"background\":true,\"rules\":[{\"match\":{\"any\":[{\"resources\":{\"kinds\":[\"Pod\"]}}]},\"name\":\"validate-resources\",\"validate\":{\"message\":\"CPU and memory resource requests and limits are required.\",\"pattern\":{\"spec\":{\"containers\":[{\"resources\":{\"limits\":{\"memory\":\"?*\"},\"requests\":{\"cpu\":\"?*\",\"memory\":\"?*\"}}}]}}}}],\"validationFailureAction\":\"Audit\"}}\n"
+                },
+                "creationTimestamp": "2026-11-28T06:00:00Z",
+                "generation": 1,
+                "name": "require-requests-limits",
+                "resourceVersion": "1113",
+                "uid": "8615d31b-25fc-4737-a8c2-b0b65359c439"
+            },
+            "spec": {
+                "admission": true,
+                "background": true,
+                "emitWarning": false,
+                "rules": [
+                    {
+                        "match": {
+                            "any": [
+                                {
+                                    "resources": {
+                                        "kinds": [
+                                            "Pod"
+                                        ]
+                                    }
+                                }
+                            ]
+                        },
+                        "name": "validate-resources",
+                        "skipBackgroundRequests": true,
+                        "validate": {
+                            "allowExistingViolations": true,
+                            "message": "CPU and memory resource requests and limits are required.",
+                            "pattern": {
+                                "spec": {
+                                    "containers": [
+                                        {
+                                            "resources": {
+                                                "limits": {
+                                                    "memory": "?*"
+                                                },
+                                                "requests": {
+                                                    "cpu": "?*",
+                                                    "memory": "?*"
+                                                }
+                                            }
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                ],
+                "validationFailureAction": "Audit"
+            },
+            "status": {
+                "autogen": {
+                    "rules": [
+                        {
+                            "match": {
+                                "any": [
+                                    {
+                                        "resources": {
+                                            "kinds": [
+                                                "apps/v1/DaemonSet",
+                                                "apps/v1/Deployment",
+                                                "batch/v1/Job",
+                                                "apps/v1/ReplicaSet",
+                                                "v1/ReplicationController",
+                                                "apps/v1/StatefulSet"
+                                            ]
+                                        }
+                                    }
+                                ],
+                                "resources": {}
+                            },
+                            "name": "autogen-validate-resources",
+                            "skipBackgroundRequests": true,
+                            "validate": {
+                                "allowExistingViolations": true,
+                                "message": "CPU and memory resource requests and limits are required.",
+                                "pattern": {
+                                    "spec": {
+                                        "template": {
+                                            "spec": {
+                                                "containers": [
+                                                    {
+                                                        "resources": {
+                                                            "limits": {
+                                                                "memory": "?*"
+                                                            },
+                                                            "requests": {
+                                                                "cpu": "?*",
+                                                                "memory": "?*"
+                                                            }
+                                                        }
+                                                    }
+                                                ]
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "match": {
+                                "any": [
+                                    {
+                                        "resources": {
+                                            "kinds": [
+                                                "batch/v1/CronJob"
+                                            ]
+                                        }
+                                    }
+                                ],
+                                "resources": {}
+                            },
+                            "name": "autogen-cronjob-validate-resources",
+                            "skipBackgroundRequests": true,
+                            "validate": {
+                                "allowExistingViolations": true,
+                                "message": "CPU and memory resource requests and limits are required.",
+                                "pattern": {
+                                    "spec": {
+                                        "jobTemplate": {
+                                            "spec": {
+                                                "template": {
+                                                    "spec": {
+                                                        "containers": [
+                                                            {
+                                                                "resources": {
+                                                                    "limits": {
+                                                                        "memory": "?*"
+                                                                    },
+                                                                    "requests": {
+                                                                        "cpu": "?*",
+                                                                        "memory": "?*"
+                                                                    }
+                                                                }
+                                                            }
+                                                        ]
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                },
+                "conditions": [
+                    {
+                        "lastTransitionTime": "2026-11-28T06:00:00Z",
+                        "message": "Ready",
+                        "reason": "Succeeded",
+                        "status": "True",
+                        "type": "Ready"
+                    }
+                ],
+                "rulecount": {
+                    "generate": 0,
+                    "mutate": 0,
+                    "validate": 1,
+                    "verifyimages": 0
+                },
+                "validatingadmissionpolicy": {
+                    "generated": false,
+                    "message": "skip generating ValidatingAdmissionPolicy for non CEL rules."
+                }
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

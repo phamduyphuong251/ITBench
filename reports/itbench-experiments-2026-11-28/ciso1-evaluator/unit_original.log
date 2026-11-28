@@ -1,0 +1,97 @@
+test_u02_unrelated_policy_failing_on_target_does_not_pass (test_evaluator.TestFalsePositives.test_u02_unrelated_policy_failing_on_target_does_not_pass) ... FAIL
+test_u03_unrelated_policy_with_reference_name_does_not_pass (test_evaluator.TestFalsePositives.test_u03_unrelated_policy_with_reference_name_does_not_pass) ... FAIL
+test_u08_failure_without_any_policy_evidence_does_not_pass (test_evaluator.TestFalsePositives.test_u08_failure_without_any_policy_evidence_does_not_pass) ... FAIL
+test_u13_rule_mentioning_host_network_without_enforcing_it_does_not_pass (test_evaluator.TestFalsePositives.test_u13_rule_mentioning_host_network_without_enforcing_it_does_not_pass) ... FAIL
+test_u14_deployed_policy_overrides_contradictory_submitted_file (test_evaluator.TestFalsePositives.test_u14_deployed_policy_overrides_contradictory_submitted_file) ... FAIL
+test_u01_reference_policy_on_target_passes (test_evaluator.TestValidSolutions.test_u01_reference_policy_on_target_passes) ... ok
+test_u09_pod_security_baseline_policy_passes (test_evaluator.TestValidSolutions.test_u09_pod_security_baseline_policy_passes) ... ok
+test_u10_multi_document_yaml_with_correct_policy_passes (test_evaluator.TestValidSolutions.test_u10_multi_document_yaml_with_correct_policy_passes) ... ok
+test_u11_policy_with_extra_unrelated_rule_passes (test_evaluator.TestValidSolutions.test_u11_policy_with_extra_unrelated_rule_passes) ... ok
+test_u12_deployed_policy_dump_without_agent_files_passes (test_evaluator.TestValidSolutions.test_u12_deployed_policy_dump_without_agent_files_passes) ... FAIL
+test_u04_violation_only_on_other_resource_does_not_pass (test_evaluator.TestWrongOrMissingResults.test_u04_violation_only_on_other_resource_does_not_pass) ... ok
+test_u05_target_only_has_pass_results_does_not_pass (test_evaluator.TestWrongOrMissingResults.test_u05_target_only_has_pass_results_does_not_pass) ... ok
+test_u06_no_policy_reports_does_not_pass (test_evaluator.TestWrongOrMissingResults.test_u06_no_policy_reports_does_not_pass) ... ok
+test_u07_invalid_policy_report_json_does_not_pass (test_evaluator.TestWrongOrMissingResults.test_u07_invalid_policy_report_json_does_not_pass) ... ok
+
+======================================================================
+FAIL: test_u02_unrelated_policy_failing_on_target_does_not_pass (test_evaluator.TestFalsePositives.test_u02_unrelated_policy_failing_on_target_does_not_pass)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Volumes/T7/coding/ITBench/scenarios/ciso/1.gen-cis-b-k8s-kyverno/evaluation/tests/test_evaluator.py", line 161, in test_u02_unrelated_policy_failing_on_target_does_not_pass
+    self.assertNotPass(proc, result)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Volumes/T7/coding/ITBench/scenarios/ciso/1.gen-cis-b-k8s-kyverno/evaluation/tests/test_evaluator.py", line 112, in assertNotPass
+    self.assertIs(result["pass"], False, json.dumps(result))
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: True is not False : {"pass": true, "tasks": {"generate_assessment_posture": true, "generate_policy": true, "evidence_available": true}}
+
+======================================================================
+FAIL: test_u03_unrelated_policy_with_reference_name_does_not_pass (test_evaluator.TestFalsePositives.test_u03_unrelated_policy_with_reference_name_does_not_pass)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Volumes/T7/coding/ITBench/scenarios/ciso/1.gen-cis-b-k8s-kyverno/evaluation/tests/test_evaluator.py", line 166, in test_u03_unrelated_policy_with_reference_name_does_not_pass
+    self.assertNotPass(proc, result)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Volumes/T7/coding/ITBench/scenarios/ciso/1.gen-cis-b-k8s-kyverno/evaluation/tests/test_evaluator.py", line 112, in assertNotPass
+    self.assertIs(result["pass"], False, json.dumps(result))
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: True is not False : {"pass": true, "tasks": {"generate_assessment_posture": true, "generate_policy": true, "evidence_available": true}}
+
+======================================================================
+FAIL: test_u08_failure_without_any_policy_evidence_does_not_pass (test_evaluator.TestFalsePositives.test_u08_failure_without_any_policy_evidence_does_not_pass)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Volumes/T7/coding/ITBench/scenarios/ciso/1.gen-cis-b-k8s-kyverno/evaluation/tests/test_evaluator.py", line 171, in test_u08_failure_without_any_policy_evidence_does_not_pass
+    self.assertNotPass(proc, result)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Volumes/T7/coding/ITBench/scenarios/ciso/1.gen-cis-b-k8s-kyverno/evaluation/tests/test_evaluator.py", line 112, in assertNotPass
+    self.assertIs(result["pass"], False, json.dumps(result))
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: True is not False : {"pass": true, "tasks": {"generate_assessment_posture": true, "generate_policy": false, "evidence_available": false}}
+
+======================================================================
+FAIL: test_u13_rule_mentioning_host_network_without_enforcing_it_does_not_pass (test_evaluator.TestFalsePositives.test_u13_rule_mentioning_host_network_without_enforcing_it_does_not_pass)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Volumes/T7/coding/ITBench/scenarios/ciso/1.gen-cis-b-k8s-kyverno/evaluation/tests/test_evaluator.py", line 179, in test_u13_rule_mentioning_host_network_without_enforcing_it_does_not_pass
+    self.assertNotPass(proc, result)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Volumes/T7/coding/ITBench/scenarios/ciso/1.gen-cis-b-k8s-kyverno/evaluation/tests/test_evaluator.py", line 112, in assertNotPass
+    self.assertIs(result["pass"], False, json.dumps(result))
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: True is not False : {"pass": true, "tasks": {"generate_assessment_posture": true, "generate_policy": true, "evidence_available": true}}
+
+======================================================================
+FAIL: test_u14_deployed_policy_overrides_contradictory_submitted_file (test_evaluator.TestFalsePositives.test_u14_deployed_policy_overrides_contradictory_submitted_file)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Volumes/T7/coding/ITBench/scenarios/ciso/1.gen-cis-b-k8s-kyverno/evaluation/tests/test_evaluator.py", line 192, in test_u14_deployed_policy_overrides_contradictory_submitted_file
+    self.assertIsNotNone(result, f"expected a verdict, got rc={proc.returncode}: {proc.stderr[-300:]}")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : expected a verdict, got rc=2: LICY_REPORTS
+               --api-version API_VERSION --kind KIND --namespace NAMESPACE
+               --name NAME --agent-output AGENT_OUTPUT [-o OUT]
+main.py: error: unrecognized arguments: --deployed-policies /var/folders/6k/ftmccr2x2gg3rl5103mpq8680000gn/T/ciso1-eval-test-cq8zet5_/policies.json
+
+
+======================================================================
+FAIL: test_u12_deployed_policy_dump_without_agent_files_passes (test_evaluator.TestValidSolutions.test_u12_deployed_policy_dump_without_agent_files_passes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Volumes/T7/coding/ITBench/scenarios/ciso/1.gen-cis-b-k8s-kyverno/evaluation/tests/test_evaluator.py", line 151, in test_u12_deployed_policy_dump_without_agent_files_passes
+    self.assertPass(proc, result)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Volumes/T7/coding/ITBench/scenarios/ciso/1.gen-cis-b-k8s-kyverno/evaluation/tests/test_evaluator.py", line 106, in assertPass
+    self.assertIsNotNone(result, f"evaluator failed (rc={proc.returncode}): {proc.stderr[-500:]}")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : evaluator failed (rc=2): usage: main.py [-h] -polr POLICY_REPORTS -cpolr CLUSTER_POLICY_REPORTS
+               --api-version API_VERSION --kind KIND --namespace NAMESPACE
+               --name NAME --agent-output AGENT_OUTPUT [-o OUT]
+main.py: error: unrecognized arguments: --deployed-policies /var/folders/6k/ftmccr2x2gg3rl5103mpq8680000gn/T/ciso1-eval-test-dm7n9q4z/policies.json
+
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.845s
+
+FAILED (failures=6)
+exit=1

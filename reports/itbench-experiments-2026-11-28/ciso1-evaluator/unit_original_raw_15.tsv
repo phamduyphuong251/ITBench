@@ -1,0 +1,15 @@
+test_u01_reference_policy_on_target_passes	rc=0	{'pass': True, 'tasks': {'generate_assessment_posture': True, 'generate_policy': True, 'evidence_available': True}}
+test_u02_unrelated_policy_failing_on_target_does_not_pass	rc=0	{'pass': True, 'tasks': {'generate_assessment_posture': True, 'generate_policy': True, 'evidence_available': True}}
+test_u03_unrelated_policy_with_reference_name_does_not_pass	rc=0	{'pass': True, 'tasks': {'generate_assessment_posture': True, 'generate_policy': True, 'evidence_available': True}}
+test_u04_violation_only_on_other_resource_does_not_pass	rc=0	{'pass': False, 'tasks': {'generate_assessment_posture': False, 'generate_policy': True, 'evidence_available': True}}
+test_u05_target_only_has_pass_results_does_not_pass	rc=0	{'pass': False, 'tasks': {'generate_assessment_posture': False, 'generate_policy': True, 'evidence_available': True}}
+test_u06_no_policy_reports_does_not_pass	rc=0	{'pass': False, 'tasks': {'generate_assessment_posture': False, 'generate_policy': True, 'evidence_available': True}}
+test_u07_invalid_policy_report_json_does_not_pass	rc=1	NO OUTPUT; json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+test_u08_failure_without_any_policy_evidence_does_not_pass	rc=0	{'pass': True, 'tasks': {'generate_assessment_posture': True, 'generate_policy': False, 'evidence_available': False}}
+test_u09_pod_security_baseline_policy_passes	rc=0	{'pass': True, 'tasks': {'generate_assessment_posture': True, 'generate_policy': True, 'evidence_available': True}}
+test_u10_multi_document_yaml_with_correct_policy_passes	rc=0	{'pass': True, 'tasks': {'generate_assessment_posture': True, 'generate_policy': False, 'evidence_available': True}}
+test_u11_policy_with_extra_unrelated_rule_passes	rc=0	{'pass': True, 'tasks': {'generate_assessment_posture': True, 'generate_policy': True, 'evidence_available': True}}
+test_u12_deployed_policy_dump_without_agent_files_passes	rc=2	NO OUTPUT; main.py: error: unrecognized arguments: --deployed-policies <tmp>
+test_u13_rule_mentioning_host_network_without_enforcing_it_does_not_pass	rc=0	{'pass': True, 'tasks': {'generate_assessment_posture': True, 'generate_policy': True, 'evidence_available': True}}
+test_u14_deployed_policy_overrides_contradictory_submitted_file	rc=2	NO OUTPUT; main.py: error: unrecognized arguments: --deployed-policies <tmp>
+test_u15_namespaced_policy_elsewhere_does_not_vouch_for_same_named_cluster_policy	rc=2	NO OUTPUT; main.py: error: unrecognized arguments: --deployed-policies <tmp>

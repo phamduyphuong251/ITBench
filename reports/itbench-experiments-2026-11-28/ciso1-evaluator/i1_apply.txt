@@ -1,0 +1,2 @@
+clusterpolicy.kyverno.io "require-requests-limits" deleted
+clusterpolicy.kyverno.io/disallow-host-namespaces created
