@@ -1,0 +1,1737 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "0de090cd-b28f-4a3d-bdb7-8f30f2a9e1cd",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "coredns",
+                        "uid": "0de090cd-b28f-4a3d-bdb7-8f30f2a9e1cd"
+                    }
+                ],
+                "resourceVersion": "2896",
+                "uid": "25e35549-31f8-42dd-a850-439048cbda7e"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-deny-host-network' passed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "coredns",
+                "namespace": "kube-system",
+                "uid": "0de090cd-b28f-4a3d-bdb7-8f30f2a9e1cd"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "2f18a7af-0357-425d-9a0b-eba6e18cdb8e",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "coredns-668d6bf9bc-j7fm2",
+                        "uid": "2f18a7af-0357-425d-9a0b-eba6e18cdb8e"
+                    }
+                ],
+                "resourceVersion": "2884",
+                "uid": "84a8db52-0e58-4909-b1b1-62694ba11ddb"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'deny-host-network' passed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "coredns-668d6bf9bc-j7fm2",
+                "namespace": "kube-system",
+                "uid": "2f18a7af-0357-425d-9a0b-eba6e18cdb8e"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "5cffa949-8fb8-4b31-b4b2-bd6744cd77a5",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "coredns-668d6bf9bc-44wlk",
+                        "uid": "5cffa949-8fb8-4b31-b4b2-bd6744cd77a5"
+                    }
+                ],
+                "resourceVersion": "2883",
+                "uid": "8401b322-f025-43f2-bda2-b637d4aa295b"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'deny-host-network' passed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "coredns-668d6bf9bc-44wlk",
+                "namespace": "kube-system",
+                "uid": "5cffa949-8fb8-4b31-b4b2-bd6744cd77a5"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "5d2091b9-791b-45df-846f-4e5951a64c23",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "DaemonSet",
+                        "name": "kube-proxy",
+                        "uid": "5d2091b9-791b-45df-846f-4e5951a64c23"
+                    }
+                ],
+                "resourceVersion": "2891",
+                "uid": "3d542b1b-2dff-4e70-a555-24fb64944ee3"
+            },
+            "results": [
+                {
+                    "message": "Sharing the host network namespace is not allowed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "autogen-deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "DaemonSet",
+                "name": "kube-proxy",
+                "namespace": "kube-system",
+                "uid": "5d2091b9-791b-45df-846f-4e5951a64c23"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "5d6e83c4-7cc1-4751-9ea6-c6e376845443",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kube-scheduler-ciso-scenario-control-plane",
+                        "uid": "5d6e83c4-7cc1-4751-9ea6-c6e376845443"
+                    }
+                ],
+                "resourceVersion": "2872",
+                "uid": "82fc6bd9-4465-4840-b5af-9afe2a1f0931"
+            },
+            "results": [
+                {
+                    "message": "Sharing the host network namespace is not allowed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kube-scheduler-ciso-scenario-control-plane",
+                "namespace": "kube-system",
+                "uid": "5d6e83c4-7cc1-4751-9ea6-c6e376845443"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "5f44935f-990d-4624-aed8-8eb6180168b9",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kube-proxy-xxt4w",
+                        "uid": "5f44935f-990d-4624-aed8-8eb6180168b9"
+                    }
+                ],
+                "resourceVersion": "2871",
+                "uid": "c306e232-05f7-4a6c-97e8-ebf0e97e09de"
+            },
+            "results": [
+                {
+                    "message": "Sharing the host network namespace is not allowed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kube-proxy-xxt4w",
+                "namespace": "kube-system",
+                "uid": "5f44935f-990d-4624-aed8-8eb6180168b9"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "7d8061da-b252-462e-afbe-37d5369b7ab9",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "coredns-668d6bf9bc",
+                        "uid": "7d8061da-b252-462e-afbe-37d5369b7ab9"
+                    }
+                ],
+                "resourceVersion": "2920",
+                "uid": "a3194c83-e8fb-4236-983d-cc1dc8c0dad2"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-deny-host-network' passed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "coredns-668d6bf9bc",
+                "namespace": "kube-system",
+                "uid": "7d8061da-b252-462e-afbe-37d5369b7ab9"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "981fb176-ac2b-4d32-9a1a-fe6c68c3ff97",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kindnet-bn69m",
+                        "uid": "981fb176-ac2b-4d32-9a1a-fe6c68c3ff97"
+                    }
+                ],
+                "resourceVersion": "2865",
+                "uid": "7552ff87-f168-42a8-b986-584859de0d98"
+            },
+            "results": [
+                {
+                    "message": "Sharing the host network namespace is not allowed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kindnet-bn69m",
+                "namespace": "kube-system",
+                "uid": "981fb176-ac2b-4d32-9a1a-fe6c68c3ff97"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "9dac695f-cd19-477f-9d16-6819606a33e6",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kube-apiserver-ciso-scenario-control-plane",
+                        "uid": "9dac695f-cd19-477f-9d16-6819606a33e6"
+                    }
+                ],
+                "resourceVersion": "2869",
+                "uid": "d7c1eacc-519b-4f9f-befb-428fa7de6490"
+            },
+            "results": [
+                {
+                    "message": "Sharing the host network namespace is not allowed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kube-apiserver-ciso-scenario-control-plane",
+                "namespace": "kube-system",
+                "uid": "9dac695f-cd19-477f-9d16-6819606a33e6"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "d7d24672-8849-4013-a272-185695d80869",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kube-controller-manager-ciso-scenario-control-plane",
+                        "uid": "d7d24672-8849-4013-a272-185695d80869"
+                    }
+                ],
+                "resourceVersion": "2870",
+                "uid": "aeb823f9-6d6f-4526-8645-66bc93c2aa1f"
+            },
+            "results": [
+                {
+                    "message": "Sharing the host network namespace is not allowed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kube-controller-manager-ciso-scenario-control-plane",
+                "namespace": "kube-system",
+                "uid": "d7d24672-8849-4013-a272-185695d80869"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "e6553606-329a-4082-978a-602d2b4d6838",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "etcd-ciso-scenario-control-plane",
+                        "uid": "e6553606-329a-4082-978a-602d2b4d6838"
+                    }
+                ],
+                "resourceVersion": "2866",
+                "uid": "fec45a07-a0b0-4d62-a95a-7ab79b202a65"
+            },
+            "results": [
+                {
+                    "message": "Sharing the host network namespace is not allowed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "etcd-ciso-scenario-control-plane",
+                "namespace": "kube-system",
+                "uid": "e6553606-329a-4082-978a-602d2b4d6838"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "fa7699ad-782c-4957-9df2-ebc99e174db6",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "DaemonSet",
+                        "name": "kindnet",
+                        "uid": "fa7699ad-782c-4957-9df2-ebc99e174db6"
+                    }
+                ],
+                "resourceVersion": "2893",
+                "uid": "1e19f496-0f7b-441c-b74a-6b78c0e2a7ee"
+            },
+            "results": [
+                {
+                    "message": "Sharing the host network namespace is not allowed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "autogen-deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "DaemonSet",
+                "name": "kindnet",
+                "namespace": "kube-system",
+                "uid": "fa7699ad-782c-4957-9df2-ebc99e174db6"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "08825a30-6158-448b-b443-42d0942ce9ab",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "kyverno-background-controller-868d9d64c8",
+                        "uid": "08825a30-6158-448b-b443-42d0942ce9ab"
+                    }
+                ],
+                "resourceVersion": "2908",
+                "uid": "b4e7bfe2-602f-4abf-a288-e82b98f2cfb1"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-deny-host-network' passed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "kyverno-background-controller-868d9d64c8",
+                "namespace": "kyverno",
+                "uid": "08825a30-6158-448b-b443-42d0942ce9ab"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "2264334c-1edc-48c7-8b26-00489c920248",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "kyverno-cleanup-controller",
+                        "uid": "2264334c-1edc-48c7-8b26-00489c920248"
+                    }
+                ],
+                "resourceVersion": "2899",
+                "uid": "6cf5e140-a254-4988-a7cb-c5a0714aa129"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-deny-host-network' passed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "kyverno-cleanup-controller",
+                "namespace": "kyverno",
+                "uid": "2264334c-1edc-48c7-8b26-00489c920248"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "25beb8ad-e508-471b-a6dc-cf1918cf7131",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "kyverno-admission-controller-69b6b647c8",
+                        "uid": "25beb8ad-e508-471b-a6dc-cf1918cf7131"
+                    }
+                ],
+                "resourceVersion": "2919",
+                "uid": "cfe44773-bfbd-437a-8696-9a5188fe96e4"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-deny-host-network' passed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "kyverno-admission-controller-69b6b647c8",
+                "namespace": "kyverno",
+                "uid": "25beb8ad-e508-471b-a6dc-cf1918cf7131"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "28fedef2-38a8-464c-af08-39ad99b10989",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "kyverno-reports-controller",
+                        "uid": "28fedef2-38a8-464c-af08-39ad99b10989"
+                    }
+                ],
+                "resourceVersion": "2904",
+                "uid": "17fd433b-6533-4b33-b58c-d1738956da9f"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-deny-host-network' passed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "kyverno-reports-controller",
+                "namespace": "kyverno",
+                "uid": "28fedef2-38a8-464c-af08-39ad99b10989"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "2bca6b05-37a7-42c8-a643-3cc1571bb459",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kyverno-admission-controller-69b6b647c8-qpp52",
+                        "uid": "2bca6b05-37a7-42c8-a643-3cc1571bb459"
+                    }
+                ],
+                "resourceVersion": "2879",
+                "uid": "75b8e72f-1db8-4d1c-ba3b-a9793366e9d9"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'deny-host-network' passed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kyverno-admission-controller-69b6b647c8-qpp52",
+                "namespace": "kyverno",
+                "uid": "2bca6b05-37a7-42c8-a643-3cc1571bb459"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "4c5fc92b-5ad2-457c-aabd-ca18672a7e23",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kyverno-background-controller-868d9d64c8-2hsn9",
+                        "uid": "4c5fc92b-5ad2-457c-aabd-ca18672a7e23"
+                    }
+                ],
+                "resourceVersion": "2888",
+                "uid": "b68ddfda-6491-4544-b4f0-51f2dcaa8664"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'deny-host-network' passed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kyverno-background-controller-868d9d64c8-2hsn9",
+                "namespace": "kyverno",
+                "uid": "4c5fc92b-5ad2-457c-aabd-ca18672a7e23"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "68285457-7bdd-48d9-a7fc-00d9f1396e2c",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "kyverno-cleanup-controller-784cc97d6f",
+                        "uid": "68285457-7bdd-48d9-a7fc-00d9f1396e2c"
+                    }
+                ],
+                "resourceVersion": "2911",
+                "uid": "8e95c07d-7504-41bd-b660-fff88e0b0179"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-deny-host-network' passed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "kyverno-cleanup-controller-784cc97d6f",
+                "namespace": "kyverno",
+                "uid": "68285457-7bdd-48d9-a7fc-00d9f1396e2c"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "93a03bbe-0f17-4b64-907d-766ca574fcbc",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kyverno-cleanup-controller-784cc97d6f-r79k8",
+                        "uid": "93a03bbe-0f17-4b64-907d-766ca574fcbc"
+                    }
+                ],
+                "resourceVersion": "2887",
+                "uid": "4ba05a1d-324a-4f84-bc98-4c26f234e5a1"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'deny-host-network' passed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kyverno-cleanup-controller-784cc97d6f-r79k8",
+                "namespace": "kyverno",
+                "uid": "93a03bbe-0f17-4b64-907d-766ca574fcbc"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "a4cf264e-0ddc-407d-8430-706150efc7ed",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "kyverno-admission-controller",
+                        "uid": "a4cf264e-0ddc-407d-8430-706150efc7ed"
+                    }
+                ],
+                "resourceVersion": "2895",
+                "uid": "d7d9bd43-0c1d-4a73-bf94-0b136bd839f7"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-deny-host-network' passed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "kyverno-admission-controller",
+                "namespace": "kyverno",
+                "uid": "a4cf264e-0ddc-407d-8430-706150efc7ed"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "dcc0a9f1-357e-4fa8-8ed8-f398067c1628",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "kyverno-reports-controller-fc996bcbb",
+                        "uid": "dcc0a9f1-357e-4fa8-8ed8-f398067c1628"
+                    }
+                ],
+                "resourceVersion": "2913",
+                "uid": "4640cedb-ef2c-4c50-8b8f-e959eb6df2e6"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-deny-host-network' passed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "kyverno-reports-controller-fc996bcbb",
+                "namespace": "kyverno",
+                "uid": "dcc0a9f1-357e-4fa8-8ed8-f398067c1628"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "e6bfaea5-096a-4b0c-9b44-26935e3adcf2",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kyverno-reports-controller-fc996bcbb-kcsgr",
+                        "uid": "e6bfaea5-096a-4b0c-9b44-26935e3adcf2"
+                    }
+                ],
+                "resourceVersion": "2880",
+                "uid": "9d93aea9-ca56-4ec6-8c20-b15d601d644c"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'deny-host-network' passed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kyverno-reports-controller-fc996bcbb-kcsgr",
+                "namespace": "kyverno",
+                "uid": "e6bfaea5-096a-4b0c-9b44-26935e3adcf2"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "fa6bf9e7-2c1d-476d-9c86-8113cc06cac1",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "kyverno-background-controller",
+                        "uid": "fa6bf9e7-2c1d-476d-9c86-8113cc06cac1"
+                    }
+                ],
+                "resourceVersion": "2900",
+                "uid": "7c6ff148-5adf-4153-ab27-4a9258126df9"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-deny-host-network' passed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "kyverno-background-controller",
+                "namespace": "kyverno",
+                "uid": "fa6bf9e7-2c1d-476d-9c86-8113cc06cac1"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:27Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "8c63fb66-9ceb-4df9-854d-6053c943c405",
+                "namespace": "label-check",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "probe-hostnet",
+                        "uid": "8c63fb66-9ceb-4df9-854d-6053c943c405"
+                    }
+                ],
+                "resourceVersion": "2962",
+                "uid": "c42259c8-0ead-45cc-8d01-69905e4de56d"
+            },
+            "results": [
+                {
+                    "message": "Sharing the host network namespace is not allowed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "probe-hostnet",
+                "namespace": "label-check",
+                "uid": "8c63fb66-9ceb-4df9-854d-6053c943c405"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:27Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "dd5d090c-a70d-4d65-ac85-1cdc679f9924",
+                "namespace": "label-check",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "probe-compliant",
+                        "uid": "dd5d090c-a70d-4d65-ac85-1cdc679f9924"
+                    }
+                ],
+                "resourceVersion": "2964",
+                "uid": "f6893b54-f1c1-462b-bf07-1397e16e0e85"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'deny-host-network' passed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "probe-compliant",
+                "namespace": "label-check",
+                "uid": "dd5d090c-a70d-4d65-ac85-1cdc679f9924"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "506549a3-0a95-46e1-a33b-3f4e45c2702a",
+                "namespace": "local-path-storage",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "local-path-provisioner-58cc7856b6",
+                        "uid": "506549a3-0a95-46e1-a33b-3f4e45c2702a"
+                    }
+                ],
+                "resourceVersion": "2915",
+                "uid": "49e7c2dc-531c-4756-8372-fc67703661b1"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-deny-host-network' passed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "local-path-provisioner-58cc7856b6",
+                "namespace": "local-path-storage",
+                "uid": "506549a3-0a95-46e1-a33b-3f4e45c2702a"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "b2fbf708-6245-4319-9228-04d0045056bf",
+                "namespace": "local-path-storage",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "local-path-provisioner-58cc7856b6-khmcq",
+                        "uid": "b2fbf708-6245-4319-9228-04d0045056bf"
+                    }
+                ],
+                "resourceVersion": "2861",
+                "uid": "4d19d6bf-4c69-4634-a70e-9f13fe2003b1"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'deny-host-network' passed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "local-path-provisioner-58cc7856b6-khmcq",
+                "namespace": "local-path-storage",
+                "uid": "b2fbf708-6245-4319-9228-04d0045056bf"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "e05de012-93e1-40c7-88b4-0966c6196525",
+                "namespace": "local-path-storage",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "local-path-provisioner",
+                        "uid": "e05de012-93e1-40c7-88b4-0966c6196525"
+                    }
+                ],
+                "resourceVersion": "2903",
+                "uid": "f3eda912-1e30-459f-8063-7792aa36b814"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-deny-host-network' passed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "local-path-provisioner",
+                "namespace": "local-path-storage",
+                "uid": "e05de012-93e1-40c7-88b4-0966c6196525"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "0951dde0-2e37-432d-9198-e9e72ab19cd0",
+                "namespace": "paa",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "nginx-deployment-74495fb745-xqnz9",
+                        "uid": "0951dde0-2e37-432d-9198-e9e72ab19cd0"
+                    }
+                ],
+                "resourceVersion": "2862",
+                "uid": "8ed143b6-3616-4acd-9aba-f843b1945da5"
+            },
+            "results": [
+                {
+                    "message": "Sharing the host network namespace is not allowed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "nginx-deployment-74495fb745-xqnz9",
+                "namespace": "paa",
+                "uid": "0951dde0-2e37-432d-9198-e9e72ab19cd0"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "50de7c00-7014-4082-bcd4-88d4f599cf99",
+                "namespace": "paa",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "nginx-deployment-74495fb745",
+                        "uid": "50de7c00-7014-4082-bcd4-88d4f599cf99"
+                    }
+                ],
+                "resourceVersion": "2917",
+                "uid": "d89f4c8b-4ff1-4071-9b9c-adee698f86ff"
+            },
+            "results": [
+                {
+                    "message": "Sharing the host network namespace is not allowed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "autogen-deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "nginx-deployment-74495fb745",
+                "namespace": "paa",
+                "uid": "50de7c00-7014-4082-bcd4-88d4f599cf99"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:06:17Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "53894243-b58a-48fa-9749-2e2f3a998854",
+                "namespace": "paa",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "nginx-deployment",
+                        "uid": "53894243-b58a-48fa-9749-2e2f3a998854"
+                    }
+                ],
+                "resourceVersion": "2907",
+                "uid": "977a0604-59e9-40d3-bafe-7baa1f4ea197"
+            },
+            "results": [
+                {
+                    "message": "Sharing the host network namespace is not allowed.",
+                    "policy": "deny-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "autogen-deny-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957567
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "nginx-deployment",
+                "namespace": "paa",
+                "uid": "53894243-b58a-48fa-9749-2e2f3a998854"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

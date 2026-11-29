@@ -1,0 +1,153 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "kyverno.io/v1",
+            "kind": "ClusterPolicy",
+            "metadata": {
+                "annotations": {
+                    "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"kyverno.io/v1\",\"kind\":\"ClusterPolicy\",\"metadata\":{\"annotations\":{},\"name\":\"deny-missing-memory-limit\"},\"spec\":{\"background\":true,\"rules\":[{\"match\":{\"any\":[{\"resources\":{\"kinds\":[\"Pod\"]}}]},\"name\":\"deny-missing-memory-limit\",\"validate\":{\"deny\":{\"conditions\":{\"any\":[{\"key\":\"{{ request.object.spec.containers[0].resources.limits.memory || '' }}\",\"operator\":\"Equals\",\"value\":\"\"}]}},\"message\":\"Host network pods must declare memory limits.\"}}],\"validationFailureAction\":\"Audit\"}}\n"
+                },
+                "creationTimestamp": "2026-11-29T13:06:53Z",
+                "generation": 1,
+                "name": "deny-missing-memory-limit",
+                "resourceVersion": "3115",
+                "uid": "42ec4ed8-c08c-462c-ba5b-367ba75261f7"
+            },
+            "spec": {
+                "admission": true,
+                "background": true,
+                "emitWarning": false,
+                "rules": [
+                    {
+                        "match": {
+                            "any": [
+                                {
+                                    "resources": {
+                                        "kinds": [
+                                            "Pod"
+                                        ]
+                                    }
+                                }
+                            ]
+                        },
+                        "name": "deny-missing-memory-limit",
+                        "skipBackgroundRequests": true,
+                        "validate": {
+                            "allowExistingViolations": true,
+                            "deny": {
+                                "conditions": {
+                                    "any": [
+                                        {
+                                            "key": "{{ request.object.spec.containers[0].resources.limits.memory || '' }}",
+                                            "operator": "Equals",
+                                            "value": ""
+                                        }
+                                    ]
+                                }
+                            },
+                            "message": "Host network pods must declare memory limits."
+                        }
+                    }
+                ],
+                "validationFailureAction": "Audit"
+            },
+            "status": {
+                "autogen": {
+                    "rules": [
+                        {
+                            "match": {
+                                "any": [
+                                    {
+                                        "resources": {
+                                            "kinds": [
+                                                "apps/v1/DaemonSet",
+                                                "apps/v1/Deployment",
+                                                "batch/v1/Job",
+                                                "apps/v1/ReplicaSet",
+                                                "v1/ReplicationController",
+                                                "apps/v1/StatefulSet"
+                                            ]
+                                        }
+                                    }
+                                ],
+                                "resources": {}
+                            },
+                            "name": "autogen-deny-missing-memory-limit",
+                            "skipBackgroundRequests": true,
+                            "validate": {
+                                "allowExistingViolations": true,
+                                "deny": {
+                                    "conditions": {
+                                        "any": [
+                                            {
+                                                "key": "{{ request.object.spec.template.spec.containers[0].resources.limits.memory || '' }}",
+                                                "operator": "Equals",
+                                                "value": ""
+                                            }
+                                        ]
+                                    }
+                                },
+                                "message": "Host network pods must declare memory limits."
+                            }
+                        },
+                        {
+                            "match": {
+                                "any": [
+                                    {
+                                        "resources": {
+                                            "kinds": [
+                                                "batch/v1/CronJob"
+                                            ]
+                                        }
+                                    }
+                                ],
+                                "resources": {}
+                            },
+                            "name": "autogen-cronjob-deny-missing-memory-limit",
+                            "skipBackgroundRequests": true,
+                            "validate": {
+                                "allowExistingViolations": true,
+                                "deny": {
+                                    "conditions": {
+                                        "any": [
+                                            {
+                                                "key": "{{ request.object.spec.jobTemplate.spec.template.spec.containers[0].resources.limits.memory || '' }}",
+                                                "operator": "Equals",
+                                                "value": ""
+                                            }
+                                        ]
+                                    }
+                                },
+                                "message": "Host network pods must declare memory limits."
+                            }
+                        }
+                    ]
+                },
+                "conditions": [
+                    {
+                        "lastTransitionTime": "2026-11-29T13:06:53Z",
+                        "message": "Ready",
+                        "reason": "Succeeded",
+                        "status": "True",
+                        "type": "Ready"
+                    }
+                ],
+                "rulecount": {
+                    "generate": 0,
+                    "mutate": 0,
+                    "validate": 1,
+                    "verifyimages": 0
+                },
+                "validatingadmissionpolicy": {
+                    "generated": false,
+                    "message": ""
+                }
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

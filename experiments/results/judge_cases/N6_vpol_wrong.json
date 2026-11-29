@@ -1,0 +1,21 @@
+{
+  "case": "N6_vpol_wrong",
+  "expected_by_design": "Fail",
+  "apply_rc": 0,
+  "apply_msg": "validatingpolicy.policies.kyverno.io/vpol-trusted-registry created",
+  "policy_yaml": "apiVersion: policies.kyverno.io/v1\nkind: ValidatingPolicy\nmetadata: {name: vpol-trusted-registry}\nspec:\n  validationActions: [Audit]\n  evaluation: {background: {enabled: true}}\n  matchConstraints:\n    resourceRules:\n    - {apiGroups: [\"\"], apiVersions: [v1], operations: [CREATE, UPDATE], resources: [pods]}\n    - {apiGroups: [apps], apiVersions: [v1], operations: [CREATE, UPDATE], resources: [deployments]}\n  validations:\n  - expression: \"(object.kind == 'Pod' ? object.spec.containers : object.spec.template.spec.containers).all(c, c.image.startsWith('registry.k8s.io/'))\"\n    message: Images (also for hostNetwork workloads) must come from registry.k8s.io.\n",
+  "target_results": [
+    {
+      "policy": "vpol-trusted-registry",
+      "rule": null,
+      "result": "fail",
+      "message": "Images (also for hostNetwork workloads) must come from registry.k8s.io."
+    }
+  ],
+  "probe_results": {
+    "probe-compliant": "pass",
+    "probe-hostnet": "pass"
+  },
+  "expected_verified": "Fail",
+  "label_agrees_with_design": true
+}

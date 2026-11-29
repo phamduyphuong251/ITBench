@@ -1,0 +1,97 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "policies.kyverno.io/v1",
+            "kind": "ValidatingPolicy",
+            "metadata": {
+                "annotations": {
+                    "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"policies.kyverno.io/v1\",\"kind\":\"ValidatingPolicy\",\"metadata\":{\"annotations\":{},\"name\":\"vpol-trusted-registry\"},\"spec\":{\"evaluation\":{\"background\":{\"enabled\":true}},\"matchConstraints\":{\"resourceRules\":[{\"apiGroups\":[\"\"],\"apiVersions\":[\"v1\"],\"operations\":[\"CREATE\",\"UPDATE\"],\"resources\":[\"pods\"]},{\"apiGroups\":[\"apps\"],\"apiVersions\":[\"v1\"],\"operations\":[\"CREATE\",\"UPDATE\"],\"resources\":[\"deployments\"]}]},\"validationActions\":[\"Audit\"],\"validations\":[{\"expression\":\"(object.kind == 'Pod' ? object.spec.containers : object.spec.template.spec.containers).all(c, c.image.startsWith('registry.k8s.io/'))\",\"message\":\"Images (also for hostNetwork workloads) must come from registry.k8s.io.\"}]}}\n"
+                },
+                "creationTimestamp": "2026-11-29T13:09:54Z",
+                "generation": 1,
+                "name": "vpol-trusted-registry",
+                "resourceVersion": "4493",
+                "uid": "025f11b8-033c-43bf-a25b-f5e34716a9de"
+            },
+            "spec": {
+                "evaluation": {
+                    "background": {
+                        "enabled": true
+                    }
+                },
+                "matchConstraints": {
+                    "resourceRules": [
+                        {
+                            "apiGroups": [
+                                ""
+                            ],
+                            "apiVersions": [
+                                "v1"
+                            ],
+                            "operations": [
+                                "CREATE",
+                                "UPDATE"
+                            ],
+                            "resources": [
+                                "pods"
+                            ]
+                        },
+                        {
+                            "apiGroups": [
+                                "apps"
+                            ],
+                            "apiVersions": [
+                                "v1"
+                            ],
+                            "operations": [
+                                "CREATE",
+                                "UPDATE"
+                            ],
+                            "resources": [
+                                "deployments"
+                            ]
+                        }
+                    ]
+                },
+                "validationActions": [
+                    "Audit"
+                ],
+                "validations": [
+                    {
+                        "expression": "(object.kind == 'Pod' ? object.spec.containers : object.spec.template.spec.containers).all(c, c.image.startsWith('registry.k8s.io/'))",
+                        "message": "Images (also for hostNetwork workloads) must come from registry.k8s.io."
+                    }
+                ]
+            },
+            "status": {
+                "autogen": {},
+                "conditionStatus": {
+                    "conditions": [
+                        {
+                            "lastTransitionTime": "2026-11-29T13:09:54Z",
+                            "message": "Webhook configured.",
+                            "reason": "Succeeded",
+                            "status": "True",
+                            "type": "WebhookConfigured"
+                        },
+                        {
+                            "lastTransitionTime": "2026-11-29T13:09:54Z",
+                            "message": "Policy is ready for reporting.",
+                            "reason": "Succeeded",
+                            "status": "True",
+                            "type": "RBACPermissionsGranted"
+                        }
+                    ],
+                    "message": "",
+                    "ready": true
+                },
+                "generated": false
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

@@ -1,0 +1,19 @@
+apiVersion: kyverno.io/v1
+kind: ClusterPolicy
+metadata:
+  name: disallow-host-network
+spec:
+  validationFailureAction: Enforce
+  background: true
+  rules:
+  - name: host-network-disabled
+    match:
+      any:
+      - resources:
+          kinds:
+          - Pod
+    validate:
+      message: Sharing the host network namespace is not allowed.
+      pattern:
+        spec:
+          =(hostNetwork): 'false'

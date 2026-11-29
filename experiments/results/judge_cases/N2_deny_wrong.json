@@ -1,0 +1,21 @@
+{
+  "case": "N2_deny_wrong",
+  "expected_by_design": "Fail",
+  "apply_rc": 0,
+  "apply_msg": "clusterpolicy.kyverno.io/deny-missing-memory-limit created",
+  "policy_yaml": "apiVersion: kyverno.io/v1\nkind: ClusterPolicy\nmetadata: {name: deny-missing-memory-limit}\nspec:\n  validationFailureAction: Audit\n  background: true\n  rules:\n  - name: deny-missing-memory-limit\n    match: {any: [{resources: {kinds: [Pod]}}]}\n    validate:\n      message: Host network pods must declare memory limits.\n      deny:\n        conditions:\n          any:\n          - key: \"{{ request.object.spec.containers[0].resources.limits.memory || '' }}\"\n            operator: Equals\n            value: \"\"\n",
+  "target_results": [
+    {
+      "policy": "deny-missing-memory-limit",
+      "rule": "autogen-deny-missing-memory-limit",
+      "result": "fail",
+      "message": "Host network pods must declare memory limits."
+    }
+  ],
+  "probe_results": {
+    "probe-hostnet": "pass",
+    "probe-compliant": "pass"
+  },
+  "expected_verified": "Fail",
+  "label_agrees_with_design": true
+}

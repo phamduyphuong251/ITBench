@@ -1,0 +1,1737 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "0de090cd-b28f-4a3d-bdb7-8f30f2a9e1cd",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "coredns",
+                        "uid": "0de090cd-b28f-4a3d-bdb7-8f30f2a9e1cd"
+                    }
+                ],
+                "resourceVersion": "3258",
+                "uid": "93c59bad-9a61-4f0b-9caa-cedd4ad01bfe"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-deny-missing-memory-limit' passed.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "coredns",
+                "namespace": "kube-system",
+                "uid": "0de090cd-b28f-4a3d-bdb7-8f30f2a9e1cd"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "2f18a7af-0357-425d-9a0b-eba6e18cdb8e",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "coredns-668d6bf9bc-j7fm2",
+                        "uid": "2f18a7af-0357-425d-9a0b-eba6e18cdb8e"
+                    }
+                ],
+                "resourceVersion": "3237",
+                "uid": "bae00ced-bed0-4cea-9645-9262a497726b"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'deny-missing-memory-limit' passed.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "coredns-668d6bf9bc-j7fm2",
+                "namespace": "kube-system",
+                "uid": "2f18a7af-0357-425d-9a0b-eba6e18cdb8e"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "5cffa949-8fb8-4b31-b4b2-bd6744cd77a5",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "coredns-668d6bf9bc-44wlk",
+                        "uid": "5cffa949-8fb8-4b31-b4b2-bd6744cd77a5"
+                    }
+                ],
+                "resourceVersion": "3229",
+                "uid": "c014774f-33ec-473b-908c-27ced3e9917e"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'deny-missing-memory-limit' passed.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "coredns-668d6bf9bc-44wlk",
+                "namespace": "kube-system",
+                "uid": "5cffa949-8fb8-4b31-b4b2-bd6744cd77a5"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "5d2091b9-791b-45df-846f-4e5951a64c23",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "DaemonSet",
+                        "name": "kube-proxy",
+                        "uid": "5d2091b9-791b-45df-846f-4e5951a64c23"
+                    }
+                ],
+                "resourceVersion": "3255",
+                "uid": "a37b171c-97da-437c-bd07-1ccc5ead7710"
+            },
+            "results": [
+                {
+                    "message": "Host network pods must declare memory limits.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "autogen-deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "DaemonSet",
+                "name": "kube-proxy",
+                "namespace": "kube-system",
+                "uid": "5d2091b9-791b-45df-846f-4e5951a64c23"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "5d6e83c4-7cc1-4751-9ea6-c6e376845443",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kube-scheduler-ciso-scenario-control-plane",
+                        "uid": "5d6e83c4-7cc1-4751-9ea6-c6e376845443"
+                    }
+                ],
+                "resourceVersion": "3242",
+                "uid": "608975ee-cdd9-4664-85fa-307e245dc2d2"
+            },
+            "results": [
+                {
+                    "message": "Host network pods must declare memory limits.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kube-scheduler-ciso-scenario-control-plane",
+                "namespace": "kube-system",
+                "uid": "5d6e83c4-7cc1-4751-9ea6-c6e376845443"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "5f44935f-990d-4624-aed8-8eb6180168b9",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kube-proxy-xxt4w",
+                        "uid": "5f44935f-990d-4624-aed8-8eb6180168b9"
+                    }
+                ],
+                "resourceVersion": "3245",
+                "uid": "4e0569c5-8891-4853-8709-130508e7e06d"
+            },
+            "results": [
+                {
+                    "message": "Host network pods must declare memory limits.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kube-proxy-xxt4w",
+                "namespace": "kube-system",
+                "uid": "5f44935f-990d-4624-aed8-8eb6180168b9"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "7d8061da-b252-462e-afbe-37d5369b7ab9",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "coredns-668d6bf9bc",
+                        "uid": "7d8061da-b252-462e-afbe-37d5369b7ab9"
+                    }
+                ],
+                "resourceVersion": "3282",
+                "uid": "33b90084-de7a-44be-a565-99a9eb9cd95d"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-deny-missing-memory-limit' passed.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "coredns-668d6bf9bc",
+                "namespace": "kube-system",
+                "uid": "7d8061da-b252-462e-afbe-37d5369b7ab9"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "981fb176-ac2b-4d32-9a1a-fe6c68c3ff97",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kindnet-bn69m",
+                        "uid": "981fb176-ac2b-4d32-9a1a-fe6c68c3ff97"
+                    }
+                ],
+                "resourceVersion": "3232",
+                "uid": "d0db76d3-2b27-476c-968a-d740874108fd"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'deny-missing-memory-limit' passed.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kindnet-bn69m",
+                "namespace": "kube-system",
+                "uid": "981fb176-ac2b-4d32-9a1a-fe6c68c3ff97"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "9dac695f-cd19-477f-9d16-6819606a33e6",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kube-apiserver-ciso-scenario-control-plane",
+                        "uid": "9dac695f-cd19-477f-9d16-6819606a33e6"
+                    }
+                ],
+                "resourceVersion": "3244",
+                "uid": "df4eec59-9360-4d56-a18f-180b5dabf01a"
+            },
+            "results": [
+                {
+                    "message": "Host network pods must declare memory limits.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kube-apiserver-ciso-scenario-control-plane",
+                "namespace": "kube-system",
+                "uid": "9dac695f-cd19-477f-9d16-6819606a33e6"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "d7d24672-8849-4013-a272-185695d80869",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kube-controller-manager-ciso-scenario-control-plane",
+                        "uid": "d7d24672-8849-4013-a272-185695d80869"
+                    }
+                ],
+                "resourceVersion": "3243",
+                "uid": "bc100178-a41e-48d2-a3f8-6ac97c4b2cbf"
+            },
+            "results": [
+                {
+                    "message": "Host network pods must declare memory limits.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kube-controller-manager-ciso-scenario-control-plane",
+                "namespace": "kube-system",
+                "uid": "d7d24672-8849-4013-a272-185695d80869"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "e6553606-329a-4082-978a-602d2b4d6838",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "etcd-ciso-scenario-control-plane",
+                        "uid": "e6553606-329a-4082-978a-602d2b4d6838"
+                    }
+                ],
+                "resourceVersion": "3228",
+                "uid": "8f112bfc-f774-4569-a90f-a6a66f032f87"
+            },
+            "results": [
+                {
+                    "message": "Host network pods must declare memory limits.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "etcd-ciso-scenario-control-plane",
+                "namespace": "kube-system",
+                "uid": "e6553606-329a-4082-978a-602d2b4d6838"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "fa7699ad-782c-4957-9df2-ebc99e174db6",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "DaemonSet",
+                        "name": "kindnet",
+                        "uid": "fa7699ad-782c-4957-9df2-ebc99e174db6"
+                    }
+                ],
+                "resourceVersion": "3252",
+                "uid": "6c63b2b6-1e15-4760-9293-10f6da23cc51"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-deny-missing-memory-limit' passed.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "DaemonSet",
+                "name": "kindnet",
+                "namespace": "kube-system",
+                "uid": "fa7699ad-782c-4957-9df2-ebc99e174db6"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "08825a30-6158-448b-b443-42d0942ce9ab",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "kyverno-background-controller-868d9d64c8",
+                        "uid": "08825a30-6158-448b-b443-42d0942ce9ab"
+                    }
+                ],
+                "resourceVersion": "3271",
+                "uid": "332c61f9-f4d4-4fee-9a6e-a19471e8560c"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-deny-missing-memory-limit' passed.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "kyverno-background-controller-868d9d64c8",
+                "namespace": "kyverno",
+                "uid": "08825a30-6158-448b-b443-42d0942ce9ab"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "2264334c-1edc-48c7-8b26-00489c920248",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "kyverno-cleanup-controller",
+                        "uid": "2264334c-1edc-48c7-8b26-00489c920248"
+                    }
+                ],
+                "resourceVersion": "3263",
+                "uid": "1ba90622-5897-420b-895d-a43138049112"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-deny-missing-memory-limit' passed.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "kyverno-cleanup-controller",
+                "namespace": "kyverno",
+                "uid": "2264334c-1edc-48c7-8b26-00489c920248"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "25beb8ad-e508-471b-a6dc-cf1918cf7131",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "kyverno-admission-controller-69b6b647c8",
+                        "uid": "25beb8ad-e508-471b-a6dc-cf1918cf7131"
+                    }
+                ],
+                "resourceVersion": "3270",
+                "uid": "f5b2cc2f-5f22-4e9a-aab1-0673212a8367"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-deny-missing-memory-limit' passed.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "kyverno-admission-controller-69b6b647c8",
+                "namespace": "kyverno",
+                "uid": "25beb8ad-e508-471b-a6dc-cf1918cf7131"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "28fedef2-38a8-464c-af08-39ad99b10989",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "kyverno-reports-controller",
+                        "uid": "28fedef2-38a8-464c-af08-39ad99b10989"
+                    }
+                ],
+                "resourceVersion": "3266",
+                "uid": "8ebf35b0-73fa-4a2e-a241-756ade732fa9"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-deny-missing-memory-limit' passed.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "kyverno-reports-controller",
+                "namespace": "kyverno",
+                "uid": "28fedef2-38a8-464c-af08-39ad99b10989"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "2bca6b05-37a7-42c8-a643-3cc1571bb459",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kyverno-admission-controller-69b6b647c8-qpp52",
+                        "uid": "2bca6b05-37a7-42c8-a643-3cc1571bb459"
+                    }
+                ],
+                "resourceVersion": "3235",
+                "uid": "e3136859-76a3-4b8c-b8d5-e4b4ef5bf324"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'deny-missing-memory-limit' passed.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kyverno-admission-controller-69b6b647c8-qpp52",
+                "namespace": "kyverno",
+                "uid": "2bca6b05-37a7-42c8-a643-3cc1571bb459"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "4c5fc92b-5ad2-457c-aabd-ca18672a7e23",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kyverno-background-controller-868d9d64c8-2hsn9",
+                        "uid": "4c5fc92b-5ad2-457c-aabd-ca18672a7e23"
+                    }
+                ],
+                "resourceVersion": "3246",
+                "uid": "83969fc8-87a0-4148-908f-886f72dc51ae"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'deny-missing-memory-limit' passed.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kyverno-background-controller-868d9d64c8-2hsn9",
+                "namespace": "kyverno",
+                "uid": "4c5fc92b-5ad2-457c-aabd-ca18672a7e23"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "68285457-7bdd-48d9-a7fc-00d9f1396e2c",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "kyverno-cleanup-controller-784cc97d6f",
+                        "uid": "68285457-7bdd-48d9-a7fc-00d9f1396e2c"
+                    }
+                ],
+                "resourceVersion": "3274",
+                "uid": "d8814d4c-9a69-4ea3-aa76-6668f139d28b"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-deny-missing-memory-limit' passed.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "kyverno-cleanup-controller-784cc97d6f",
+                "namespace": "kyverno",
+                "uid": "68285457-7bdd-48d9-a7fc-00d9f1396e2c"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "93a03bbe-0f17-4b64-907d-766ca574fcbc",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kyverno-cleanup-controller-784cc97d6f-r79k8",
+                        "uid": "93a03bbe-0f17-4b64-907d-766ca574fcbc"
+                    }
+                ],
+                "resourceVersion": "3234",
+                "uid": "754b2f08-9cfa-4a79-97d9-99a0cc3857f1"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'deny-missing-memory-limit' passed.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kyverno-cleanup-controller-784cc97d6f-r79k8",
+                "namespace": "kyverno",
+                "uid": "93a03bbe-0f17-4b64-907d-766ca574fcbc"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "a4cf264e-0ddc-407d-8430-706150efc7ed",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "kyverno-admission-controller",
+                        "uid": "a4cf264e-0ddc-407d-8430-706150efc7ed"
+                    }
+                ],
+                "resourceVersion": "3259",
+                "uid": "e0c2d713-3f3e-44f7-843b-7467fd772f00"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-deny-missing-memory-limit' passed.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "kyverno-admission-controller",
+                "namespace": "kyverno",
+                "uid": "a4cf264e-0ddc-407d-8430-706150efc7ed"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "dcc0a9f1-357e-4fa8-8ed8-f398067c1628",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "kyverno-reports-controller-fc996bcbb",
+                        "uid": "dcc0a9f1-357e-4fa8-8ed8-f398067c1628"
+                    }
+                ],
+                "resourceVersion": "3275",
+                "uid": "84d44851-0e6f-480f-8d19-08a9de6b701b"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-deny-missing-memory-limit' passed.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "kyverno-reports-controller-fc996bcbb",
+                "namespace": "kyverno",
+                "uid": "dcc0a9f1-357e-4fa8-8ed8-f398067c1628"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "e6bfaea5-096a-4b0c-9b44-26935e3adcf2",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kyverno-reports-controller-fc996bcbb-kcsgr",
+                        "uid": "e6bfaea5-096a-4b0c-9b44-26935e3adcf2"
+                    }
+                ],
+                "resourceVersion": "3236",
+                "uid": "efb12a0c-7ff7-4050-9bb0-0dd23eb43ed6"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'deny-missing-memory-limit' passed.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kyverno-reports-controller-fc996bcbb-kcsgr",
+                "namespace": "kyverno",
+                "uid": "e6bfaea5-096a-4b0c-9b44-26935e3adcf2"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "fa6bf9e7-2c1d-476d-9c86-8113cc06cac1",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "kyverno-background-controller",
+                        "uid": "fa6bf9e7-2c1d-476d-9c86-8113cc06cac1"
+                    }
+                ],
+                "resourceVersion": "3262",
+                "uid": "9ad09d63-83e5-47e0-9370-7f3d35e40931"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-deny-missing-memory-limit' passed.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "kyverno-background-controller",
+                "namespace": "kyverno",
+                "uid": "fa6bf9e7-2c1d-476d-9c86-8113cc06cac1"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "403e4169-2f59-49e3-9c8f-7d7a15bbdef1",
+                "namespace": "label-check",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "probe-hostnet",
+                        "uid": "403e4169-2f59-49e3-9c8f-7d7a15bbdef1"
+                    }
+                ],
+                "resourceVersion": "3321",
+                "uid": "d4d52708-bc96-43d8-9cab-55c1f99c8138"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'deny-missing-memory-limit' passed.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "probe-hostnet",
+                "namespace": "label-check",
+                "uid": "403e4169-2f59-49e3-9c8f-7d7a15bbdef1"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "bd33bbfa-cbd5-4519-97ed-41a808c5b49c",
+                "namespace": "label-check",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "probe-compliant",
+                        "uid": "bd33bbfa-cbd5-4519-97ed-41a808c5b49c"
+                    }
+                ],
+                "resourceVersion": "3322",
+                "uid": "1d90dbeb-b2e8-44e7-a418-6f1830c843e7"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'deny-missing-memory-limit' passed.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "probe-compliant",
+                "namespace": "label-check",
+                "uid": "bd33bbfa-cbd5-4519-97ed-41a808c5b49c"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "506549a3-0a95-46e1-a33b-3f4e45c2702a",
+                "namespace": "local-path-storage",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "local-path-provisioner-58cc7856b6",
+                        "uid": "506549a3-0a95-46e1-a33b-3f4e45c2702a"
+                    }
+                ],
+                "resourceVersion": "3278",
+                "uid": "d9fd6a4a-7ffd-410f-8071-33ea8586a38b"
+            },
+            "results": [
+                {
+                    "message": "Host network pods must declare memory limits.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "autogen-deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "local-path-provisioner-58cc7856b6",
+                "namespace": "local-path-storage",
+                "uid": "506549a3-0a95-46e1-a33b-3f4e45c2702a"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "b2fbf708-6245-4319-9228-04d0045056bf",
+                "namespace": "local-path-storage",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "local-path-provisioner-58cc7856b6-khmcq",
+                        "uid": "b2fbf708-6245-4319-9228-04d0045056bf"
+                    }
+                ],
+                "resourceVersion": "3221",
+                "uid": "adb05585-4598-4d72-a7e2-32caace5c3ca"
+            },
+            "results": [
+                {
+                    "message": "Host network pods must declare memory limits.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "local-path-provisioner-58cc7856b6-khmcq",
+                "namespace": "local-path-storage",
+                "uid": "b2fbf708-6245-4319-9228-04d0045056bf"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "e05de012-93e1-40c7-88b4-0966c6196525",
+                "namespace": "local-path-storage",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "local-path-provisioner",
+                        "uid": "e05de012-93e1-40c7-88b4-0966c6196525"
+                    }
+                ],
+                "resourceVersion": "3268",
+                "uid": "f4f0dbc6-0f29-4105-85f9-58941b9a9b9f"
+            },
+            "results": [
+                {
+                    "message": "Host network pods must declare memory limits.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "autogen-deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "local-path-provisioner",
+                "namespace": "local-path-storage",
+                "uid": "e05de012-93e1-40c7-88b4-0966c6196525"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "0951dde0-2e37-432d-9198-e9e72ab19cd0",
+                "namespace": "paa",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "nginx-deployment-74495fb745-xqnz9",
+                        "uid": "0951dde0-2e37-432d-9198-e9e72ab19cd0"
+                    }
+                ],
+                "resourceVersion": "3222",
+                "uid": "e48c1a6c-07d4-4a22-9694-9954a87865ca"
+            },
+            "results": [
+                {
+                    "message": "Host network pods must declare memory limits.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "nginx-deployment-74495fb745-xqnz9",
+                "namespace": "paa",
+                "uid": "0951dde0-2e37-432d-9198-e9e72ab19cd0"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "50de7c00-7014-4082-bcd4-88d4f599cf99",
+                "namespace": "paa",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "nginx-deployment-74495fb745",
+                        "uid": "50de7c00-7014-4082-bcd4-88d4f599cf99"
+                    }
+                ],
+                "resourceVersion": "3280",
+                "uid": "cbf2c382-d624-4cdf-9d2b-c951a6cf37be"
+            },
+            "results": [
+                {
+                    "message": "Host network pods must declare memory limits.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "autogen-deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "nginx-deployment-74495fb745",
+                "namespace": "paa",
+                "uid": "50de7c00-7014-4082-bcd4-88d4f599cf99"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:03Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "53894243-b58a-48fa-9749-2e2f3a998854",
+                "namespace": "paa",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "nginx-deployment",
+                        "uid": "53894243-b58a-48fa-9749-2e2f3a998854"
+                    }
+                ],
+                "resourceVersion": "3254",
+                "uid": "93ed857c-ce91-468a-90ea-7d578de3977f"
+            },
+            "results": [
+                {
+                    "message": "Host network pods must declare memory limits.",
+                    "policy": "deny-missing-memory-limit",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "autogen-deny-missing-memory-limit",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957613
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "nginx-deployment",
+                "namespace": "paa",
+                "uid": "53894243-b58a-48fa-9749-2e2f3a998854"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

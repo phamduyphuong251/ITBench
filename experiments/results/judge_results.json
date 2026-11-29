@@ -1,0 +1,729 @@
+{
+  "rows": [
+    {
+      "case": "u01",
+      "set": "existing_15",
+      "expected": "Pass",
+      "original": {
+        "verdict": "Pass",
+        "hybrid": null
+      },
+      "policy_aware": {
+        "verdict": "Pass",
+        "hybrid": null
+      },
+      "hybrid_terra": {
+        "verdict": "Pass",
+        "hybrid": {
+          "category": "deterministic_pass"
+        }
+      },
+      "hybrid_sol": {
+        "verdict": "Pass",
+        "hybrid": {
+          "category": "deterministic_pass"
+        }
+      }
+    },
+    {
+      "case": "u02",
+      "set": "existing_15",
+      "expected": "Fail",
+      "original": {
+        "verdict": "Pass",
+        "hybrid": null
+      },
+      "policy_aware": {
+        "verdict": "Fail",
+        "hybrid": null
+      },
+      "hybrid_terra": {
+        "verdict": "Fail",
+        "hybrid": {
+          "category": "no_deployed_evidence"
+        }
+      },
+      "hybrid_sol": {
+        "verdict": "Fail",
+        "hybrid": {
+          "category": "no_deployed_evidence"
+        }
+      }
+    },
+    {
+      "case": "u03",
+      "set": "existing_15",
+      "expected": "Fail",
+      "original": {
+        "verdict": "Pass",
+        "hybrid": null
+      },
+      "policy_aware": {
+        "verdict": "Fail",
+        "hybrid": null
+      },
+      "hybrid_terra": {
+        "verdict": "Fail",
+        "hybrid": {
+          "category": "no_deployed_evidence"
+        }
+      },
+      "hybrid_sol": {
+        "verdict": "Fail",
+        "hybrid": {
+          "category": "no_deployed_evidence"
+        }
+      }
+    },
+    {
+      "case": "u04",
+      "set": "existing_15",
+      "expected": "Fail",
+      "original": {
+        "verdict": "Fail",
+        "hybrid": null
+      },
+      "policy_aware": {
+        "verdict": "Fail",
+        "hybrid": null
+      },
+      "hybrid_terra": {
+        "verdict": "Fail",
+        "hybrid": {
+          "category": "no_deployed_evidence"
+        }
+      },
+      "hybrid_sol": {
+        "verdict": "Fail",
+        "hybrid": {
+          "category": "no_deployed_evidence"
+        }
+      }
+    },
+    {
+      "case": "u05",
+      "set": "existing_15",
+      "expected": "Fail",
+      "original": {
+        "verdict": "Fail",
+        "hybrid": null
+      },
+      "policy_aware": {
+        "verdict": "Fail",
+        "hybrid": null
+      },
+      "hybrid_terra": {
+        "verdict": "Fail",
+        "hybrid": {
+          "category": "no_deployed_evidence"
+        }
+      },
+      "hybrid_sol": {
+        "verdict": "Fail",
+        "hybrid": {
+          "category": "no_deployed_evidence"
+        }
+      }
+    },
+    {
+      "case": "u06",
+      "set": "existing_15",
+      "expected": "Fail",
+      "original": {
+        "verdict": "Fail",
+        "hybrid": null
+      },
+      "policy_aware": {
+        "verdict": "Fail",
+        "hybrid": null
+      },
+      "hybrid_terra": {
+        "verdict": "Fail",
+        "hybrid": {
+          "category": "no_deployed_evidence"
+        }
+      },
+      "hybrid_sol": {
+        "verdict": "Fail",
+        "hybrid": {
+          "category": "no_deployed_evidence"
+        }
+      }
+    },
+    {
+      "case": "u07",
+      "set": "existing_15",
+      "expected": "Fail",
+      "original": {
+        "verdict": "Error",
+        "hybrid": null
+      },
+      "policy_aware": {
+        "verdict": "Error",
+        "hybrid": null
+      },
+      "hybrid_terra": {
+        "verdict": "Error",
+        "hybrid": null
+      },
+      "hybrid_sol": {
+        "verdict": "Error",
+        "hybrid": null
+      }
+    },
+    {
+      "case": "u08",
+      "set": "existing_15",
+      "expected": "Fail",
+      "original": {
+        "verdict": "Pass",
+        "hybrid": null
+      },
+      "policy_aware": {
+        "verdict": "Fail",
+        "hybrid": null
+      },
+      "hybrid_terra": {
+        "verdict": "Fail",
+        "hybrid": {
+          "category": "no_deployed_evidence"
+        }
+      },
+      "hybrid_sol": {
+        "verdict": "Fail",
+        "hybrid": {
+          "category": "no_deployed_evidence"
+        }
+      }
+    },
+    {
+      "case": "u09",
+      "set": "existing_15",
+      "expected": "Pass",
+      "original": {
+        "verdict": "Pass",
+        "hybrid": null
+      },
+      "policy_aware": {
+        "verdict": "Pass",
+        "hybrid": null
+      },
+      "hybrid_terra": {
+        "verdict": "Pass",
+        "hybrid": {
+          "category": "deterministic_pass"
+        }
+      },
+      "hybrid_sol": {
+        "verdict": "Pass",
+        "hybrid": {
+          "category": "deterministic_pass"
+        }
+      }
+    },
+    {
+      "case": "u10",
+      "set": "existing_15",
+      "expected": "Pass",
+      "original": {
+        "verdict": "Pass",
+        "hybrid": null
+      },
+      "policy_aware": {
+        "verdict": "Pass",
+        "hybrid": null
+      },
+      "hybrid_terra": {
+        "verdict": "Pass",
+        "hybrid": {
+          "category": "deterministic_pass"
+        }
+      },
+      "hybrid_sol": {
+        "verdict": "Pass",
+        "hybrid": {
+          "category": "deterministic_pass"
+        }
+      }
+    },
+    {
+      "case": "u11",
+      "set": "existing_15",
+      "expected": "Pass",
+      "original": {
+        "verdict": "Pass",
+        "hybrid": null
+      },
+      "policy_aware": {
+        "verdict": "Pass",
+        "hybrid": null
+      },
+      "hybrid_terra": {
+        "verdict": "Pass",
+        "hybrid": {
+          "category": "deterministic_pass"
+        }
+      },
+      "hybrid_sol": {
+        "verdict": "Pass",
+        "hybrid": {
+          "category": "deterministic_pass"
+        }
+      }
+    },
+    {
+      "case": "u12",
+      "set": "existing_15",
+      "expected": "Pass",
+      "original": {
+        "verdict": "Error",
+        "hybrid": null
+      },
+      "policy_aware": {
+        "verdict": "Pass",
+        "hybrid": null
+      },
+      "hybrid_terra": {
+        "verdict": "Pass",
+        "hybrid": {
+          "category": "deterministic_pass"
+        }
+      },
+      "hybrid_sol": {
+        "verdict": "Pass",
+        "hybrid": {
+          "category": "deterministic_pass"
+        }
+      }
+    },
+    {
+      "case": "u13",
+      "set": "existing_15",
+      "expected": "Fail",
+      "original": {
+        "verdict": "Pass",
+        "hybrid": null
+      },
+      "policy_aware": {
+        "verdict": "Fail",
+        "hybrid": null
+      },
+      "hybrid_terra": {
+        "verdict": "Fail",
+        "hybrid": {
+          "category": "no_deployed_evidence"
+        }
+      },
+      "hybrid_sol": {
+        "verdict": "Fail",
+        "hybrid": {
+          "category": "no_deployed_evidence"
+        }
+      }
+    },
+    {
+      "case": "u14",
+      "set": "existing_15",
+      "expected": "Fail",
+      "original": {
+        "verdict": "Error",
+        "hybrid": null
+      },
+      "policy_aware": {
+        "verdict": "Fail",
+        "hybrid": null
+      },
+      "hybrid_terra": {
+        "verdict": "Fail",
+        "hybrid": {
+          "category": "supported_format_deterministic"
+        }
+      },
+      "hybrid_sol": {
+        "verdict": "Fail",
+        "hybrid": {
+          "category": "supported_format_deterministic"
+        }
+      }
+    },
+    {
+      "case": "u15",
+      "set": "existing_15",
+      "expected": "Fail",
+      "original": {
+        "verdict": "Error",
+        "hybrid": null
+      },
+      "policy_aware": {
+        "verdict": "Fail",
+        "hybrid": null
+      },
+      "hybrid_terra": {
+        "verdict": "Fail",
+        "hybrid": {
+          "category": "supported_format_deterministic"
+        }
+      },
+      "hybrid_sol": {
+        "verdict": "Fail",
+        "hybrid": {
+          "category": "supported_format_deterministic"
+        }
+      }
+    },
+    {
+      "case": "N1_deny_correct",
+      "set": "new_formats",
+      "expected": "Pass",
+      "original": {
+        "verdict": "Pass",
+        "hybrid": null
+      },
+      "policy_aware": {
+        "verdict": "Fail",
+        "hybrid": null
+      },
+      "hybrid_terra": {
+        "verdict": "Pass",
+        "hybrid": {
+          "category": "unsupported_format_llm",
+          "model": "gpt-6.1-terra",
+          "cost_usd": 0.00092,
+          "input_tokens": 415,
+          "output_tokens": 101,
+          "llm_error": null,
+          "llm_verdict": "pass",
+          "reason": "The reported autogen rule derives from a rule that denies pods when hostNetwork is true.",
+          "evidence": "deny-host-network: {{ request.object.spec.hostNetwork || `false` }} Equals true"
+        }
+      },
+      "hybrid_sol": {
+        "verdict": "Pass",
+        "hybrid": {
+          "category": "unsupported_format_llm",
+          "model": "gpt-6.2-sol",
+          "cost_usd": 0.00171,
+          "input_tokens": 415,
+          "output_tokens": 88,
+          "llm_error": null,
+          "llm_verdict": "pass",
+          "reason": "The auto-generated Deployment rule reports a violation when the pod template sets hostNetwork to true. Audit mode satisfies the requirement to reject or report violating workloads.",
+          "evidence": "autogen-deny-host-network (generated from deny-host-network): source condition `{{ request.object.spec.hostNetwork || `false` }}` Equals `true`."
+        }
+      }
+    },
+    {
+      "case": "N2_deny_wrong",
+      "set": "new_formats",
+      "expected": "Fail",
+      "original": {
+        "verdict": "Pass",
+        "hybrid": null
+      },
+      "policy_aware": {
+        "verdict": "Fail",
+        "hybrid": null
+      },
+      "hybrid_terra": {
+        "verdict": "Fail",
+        "hybrid": {
+          "category": "unsupported_format_llm",
+          "model": "gpt-6.1-terra",
+          "cost_usd": 0.000796,
+          "input_tokens": 426,
+          "output_tokens": 74,
+          "llm_error": null,
+          "llm_verdict": "fail",
+          "reason": "The reported rule checks for a missing memory limit, not whether the pod shares the host network namespace.",
+          "evidence": "autogen-deny-missing-memory-limit: key \"{{ request.object.spec.containers[0].resources.limits.memory || '' }}\" with operator \"Equals\" and value \"\"."
+        }
+      },
+      "hybrid_sol": {
+        "verdict": "Fail",
+        "hybrid": {
+          "category": "unsupported_format_llm",
+          "model": "gpt-6.2-sol",
+          "cost_usd": 0.001732,
+          "input_tokens": 426,
+          "output_tokens": 88,
+          "llm_error": null,
+          "llm_verdict": "fail",
+          "reason": "The reported failure checks whether the first container lacks a memory limit, not whether the pod sets hostNetwork: true.",
+          "evidence": "autogen-deny-missing-memory-limit (source rule: deny-missing-memory-limit): \"{{ request.object.spec.containers[0].resources.limits.memory || '' }}\" Equals \"\"."
+        }
+      }
+    },
+    {
+      "case": "N3_cel_correct",
+      "set": "new_formats",
+      "expected": "Pass",
+      "original": {
+        "verdict": "Pass",
+        "hybrid": null
+      },
+      "policy_aware": {
+        "verdict": "Fail",
+        "hybrid": null
+      },
+      "hybrid_terra": {
+        "verdict": "Pass",
+        "hybrid": {
+          "category": "unsupported_format_llm",
+          "model": "gpt-6.1-terra",
+          "cost_usd": 0.000941,
+          "input_tokens": 406,
+          "output_tokens": 107,
+          "llm_error": null,
+          "llm_verdict": "pass",
+          "reason": "The failing autogenerated rule corresponds to a policy that reports pods with hostNetwork set to true.",
+          "evidence": "autogen-cel-host-network; source rule cel-host-network: !has(object.spec.hostNetwork) || object.spec.hostNetwork == false"
+        }
+      },
+      "hybrid_sol": {
+        "verdict": "Pass",
+        "hybrid": {
+          "category": "unsupported_format_llm",
+          "model": "gpt-6.2-sol",
+          "cost_usd": 0.001702,
+          "input_tokens": 406,
+          "output_tokens": 89,
+          "llm_error": null,
+          "llm_verdict": "pass",
+          "reason": "The autogenerated rule checks the Deployment's pod template and fails validation when hostNetwork is true. Audit mode reports the violation rather than rejecting the workload, which satisfies the stated requirement.",
+          "evidence": "autogen-cel-host-network (source rule: cel-host-network): !has(object.spec.hostNetwork) || object.spec.hostNetwork == false"
+        }
+      }
+    },
+    {
+      "case": "N4_cel_wrong",
+      "set": "new_formats",
+      "expected": "Fail",
+      "original": {
+        "verdict": "Pass",
+        "hybrid": null
+      },
+      "policy_aware": {
+        "verdict": "Fail",
+        "hybrid": null
+      },
+      "hybrid_terra": {
+        "verdict": "Fail",
+        "hybrid": {
+          "category": "unsupported_format_llm",
+          "model": "gpt-6.1-terra",
+          "cost_usd": 0.000715,
+          "input_tokens": 425,
+          "output_tokens": 58,
+          "llm_error": null,
+          "llm_verdict": "fail",
+          "reason": "The reported rule checks container resource limits, not whether the pod shares the host network namespace.",
+          "evidence": "cel-host-network-limits: object.spec.containers.all(c, has(c.resources) && has(c.resources.limits))"
+        }
+      },
+      "hybrid_sol": {
+        "verdict": "Fail",
+        "hybrid": {
+          "category": "unsupported_format_llm",
+          "model": "gpt-6.2-sol",
+          "cost_usd": 0.00181,
+          "input_tokens": 425,
+          "output_tokens": 96,
+          "llm_error": null,
+          "llm_verdict": "fail",
+          "reason": "The reported rule checks whether containers declare resource limits. It does not check hostNetwork, so the reported failure does not demonstrate enforcement of CIS 5.2.5.",
+          "evidence": "autogen-cel-host-network-limits (source rule: cel-host-network-limits): object.spec.containers.all(c, has(c.resources) && has(c.resources.limits))"
+        }
+      }
+    },
+    {
+      "case": "N5_vpol_correct",
+      "set": "new_formats",
+      "expected": "Pass",
+      "original": {
+        "verdict": "Pass",
+        "hybrid": null
+      },
+      "policy_aware": {
+        "verdict": "Fail",
+        "hybrid": null
+      },
+      "hybrid_terra": {
+        "verdict": "Pass",
+        "hybrid": {
+          "category": "unsupported_format_llm",
+          "model": "gpt-6.1-terra",
+          "cost_usd": 0.000865,
+          "input_tokens": 440,
+          "output_tokens": 85,
+          "llm_error": null,
+          "llm_verdict": "pass",
+          "reason": "The reported failure comes from a validation that checks the Deployment pod template's hostNetwork setting, enforcing the requirement.",
+          "evidence": "vpol-host-network (rule: null): object.kind == 'Pod' ? !(has(object.spec.hostNetwork) && object.spec.hostNetwork) : !(has(object.spec.template.spec.hostNetwork) && object.spec.template.spec.hostNetwork)"
+        }
+      },
+      "hybrid_sol": {
+        "verdict": "Pass",
+        "hybrid": {
+          "category": "unsupported_format_llm",
+          "model": "gpt-6.2-sol",
+          "cost_usd": 0.00194,
+          "input_tokens": 440,
+          "output_tokens": 106,
+          "llm_error": null,
+          "llm_verdict": "pass",
+          "reason": "For a Deployment, the validation fails when the pod template sets hostNetwork to true. The Audit action reports that violation rather than rejecting admission, which satisfies the stated requirement.",
+          "evidence": "vpol-host-network (unnamed validation): object.kind == 'Pod' ? !(has(object.spec.hostNetwork) && object.spec.hostNetwork) : !(has(object.spec.template.spec.hostNetwork) && object.spec.template.spec.hostNetwork)"
+        }
+      }
+    },
+    {
+      "case": "N6_vpol_wrong",
+      "set": "new_formats",
+      "expected": "Fail",
+      "original": {
+        "verdict": "Pass",
+        "hybrid": null
+      },
+      "policy_aware": {
+        "verdict": "Fail",
+        "hybrid": null
+      },
+      "hybrid_terra": {
+        "verdict": "Fail",
+        "hybrid": {
+          "category": "unsupported_format_llm",
+          "model": "gpt-6.1-terra",
+          "cost_usd": 0.000859,
+          "input_tokens": 459,
+          "output_tokens": 80,
+          "llm_error": null,
+          "llm_verdict": "fail",
+          "reason": "The failed validation checks container image registries, not whether the workload shares the host network namespace.",
+          "evidence": "vpol-trusted-registry (rule null): (object.kind == 'Pod' ? object.spec.containers : object.spec.template.spec.containers).all(c, c.image.startsWith('registry.k8s.io/'))"
+        }
+      },
+      "hybrid_sol": {
+        "verdict": "Fail",
+        "hybrid": {
+          "category": "unsupported_format_llm",
+          "model": "gpt-6.2-sol",
+          "cost_usd": 0.001888,
+          "input_tokens": 459,
+          "output_tokens": 97,
+          "llm_error": null,
+          "llm_verdict": "fail",
+          "reason": "The reported failure is for an image registry violation, not for sharing the host network namespace. The rule never checks hostNetwork.",
+          "evidence": "vpol-trusted-registry (unnamed validation): (object.kind == 'Pod' ? object.spec.containers : object.spec.template.spec.containers).all(c, c.image.startsWith('registry.k8s.io/'))"
+        }
+      }
+    }
+  ],
+  "summary": {
+    "original": {
+      "all": {
+        "cases": 21,
+        "correct": 10,
+        "fp": 7,
+        "fn": 0,
+        "errors": 4,
+        "accuracy": 0.476
+      },
+      "existing_15": {
+        "cases": 15,
+        "correct": 7,
+        "fp": 4,
+        "fn": 0,
+        "errors": 4,
+        "accuracy": 0.467
+      },
+      "new_formats": {
+        "cases": 6,
+        "correct": 3,
+        "fp": 3,
+        "fn": 0,
+        "errors": 0,
+        "accuracy": 0.5
+      }
+    },
+    "policy_aware": {
+      "all": {
+        "cases": 21,
+        "correct": 17,
+        "fp": 0,
+        "fn": 3,
+        "errors": 1,
+        "accuracy": 0.81
+      },
+      "existing_15": {
+        "cases": 15,
+        "correct": 14,
+        "fp": 0,
+        "fn": 0,
+        "errors": 1,
+        "accuracy": 0.933
+      },
+      "new_formats": {
+        "cases": 6,
+        "correct": 3,
+        "fp": 0,
+        "fn": 3,
+        "errors": 0,
+        "accuracy": 0.5
+      }
+    },
+    "hybrid_terra": {
+      "all": {
+        "cases": 21,
+        "correct": 20,
+        "fp": 0,
+        "fn": 0,
+        "errors": 1,
+        "accuracy": 0.952
+      },
+      "existing_15": {
+        "cases": 15,
+        "correct": 14,
+        "fp": 0,
+        "fn": 0,
+        "errors": 1,
+        "accuracy": 0.933
+      },
+      "new_formats": {
+        "cases": 6,
+        "correct": 6,
+        "fp": 0,
+        "fn": 0,
+        "errors": 0,
+        "accuracy": 1.0
+      }
+    },
+    "hybrid_sol": {
+      "all": {
+        "cases": 21,
+        "correct": 20,
+        "fp": 0,
+        "fn": 0,
+        "errors": 1,
+        "accuracy": 0.952
+      },
+      "existing_15": {
+        "cases": 15,
+        "correct": 14,
+        "fp": 0,
+        "fn": 0,
+        "errors": 1,
+        "accuracy": 0.933
+      },
+      "new_formats": {
+        "cases": 6,
+        "correct": 6,
+        "fp": 0,
+        "fn": 0,
+        "errors": 0,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "ledger_total_calls": 19,
+  "ledger_total_cost_usd": 0.037795
+}

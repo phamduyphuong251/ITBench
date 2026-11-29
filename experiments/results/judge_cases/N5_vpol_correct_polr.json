@@ -1,0 +1,1237 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:09:19Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "0de090cd-b28f-4a3d-bdb7-8f30f2a9e1cd",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "coredns",
+                        "uid": "0de090cd-b28f-4a3d-bdb7-8f30f2a9e1cd"
+                    }
+                ],
+                "resourceVersion": "4306",
+                "uid": "97f70e45-a40f-4fdf-96ff-fceb7978a287"
+            },
+            "results": [
+                {
+                    "message": "success",
+                    "policy": "vpol-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "scored": true,
+                    "source": "KyvernoValidatingPolicy",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957749
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "coredns",
+                "namespace": "kube-system",
+                "uid": "0de090cd-b28f-4a3d-bdb7-8f30f2a9e1cd"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:09:19Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "2f18a7af-0357-425d-9a0b-eba6e18cdb8e",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "coredns-668d6bf9bc-j7fm2",
+                        "uid": "2f18a7af-0357-425d-9a0b-eba6e18cdb8e"
+                    }
+                ],
+                "resourceVersion": "4270",
+                "uid": "05476c89-5a7c-4180-9c97-0201df06ed45"
+            },
+            "results": [
+                {
+                    "message": "success",
+                    "policy": "vpol-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "scored": true,
+                    "source": "KyvernoValidatingPolicy",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957749
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "coredns-668d6bf9bc-j7fm2",
+                "namespace": "kube-system",
+                "uid": "2f18a7af-0357-425d-9a0b-eba6e18cdb8e"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:09:19Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "5cffa949-8fb8-4b31-b4b2-bd6744cd77a5",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "coredns-668d6bf9bc-44wlk",
+                        "uid": "5cffa949-8fb8-4b31-b4b2-bd6744cd77a5"
+                    }
+                ],
+                "resourceVersion": "4289",
+                "uid": "efed23f3-bae0-4a34-8a0a-bf1464a45d9a"
+            },
+            "results": [
+                {
+                    "message": "success",
+                    "policy": "vpol-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "scored": true,
+                    "source": "KyvernoValidatingPolicy",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957749
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "coredns-668d6bf9bc-44wlk",
+                "namespace": "kube-system",
+                "uid": "5cffa949-8fb8-4b31-b4b2-bd6744cd77a5"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:09:19Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "5d6e83c4-7cc1-4751-9ea6-c6e376845443",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kube-scheduler-ciso-scenario-control-plane",
+                        "uid": "5d6e83c4-7cc1-4751-9ea6-c6e376845443"
+                    }
+                ],
+                "resourceVersion": "4287",
+                "uid": "9dcbeed5-f15e-4ade-a81c-83955117faa5"
+            },
+            "results": [
+                {
+                    "message": "hostNetwork must be unset or false.",
+                    "policy": "vpol-host-network",
+                    "properties": {
+                        "cel.validationIndex": "0",
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "scored": true,
+                    "source": "KyvernoValidatingPolicy",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957749
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kube-scheduler-ciso-scenario-control-plane",
+                "namespace": "kube-system",
+                "uid": "5d6e83c4-7cc1-4751-9ea6-c6e376845443"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:09:19Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "5f44935f-990d-4624-aed8-8eb6180168b9",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kube-proxy-xxt4w",
+                        "uid": "5f44935f-990d-4624-aed8-8eb6180168b9"
+                    }
+                ],
+                "resourceVersion": "4276",
+                "uid": "7f6601db-8dfb-48ee-bf77-78505ec9818e"
+            },
+            "results": [
+                {
+                    "message": "hostNetwork must be unset or false.",
+                    "policy": "vpol-host-network",
+                    "properties": {
+                        "cel.validationIndex": "0",
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "scored": true,
+                    "source": "KyvernoValidatingPolicy",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957749
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kube-proxy-xxt4w",
+                "namespace": "kube-system",
+                "uid": "5f44935f-990d-4624-aed8-8eb6180168b9"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:09:19Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "981fb176-ac2b-4d32-9a1a-fe6c68c3ff97",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kindnet-bn69m",
+                        "uid": "981fb176-ac2b-4d32-9a1a-fe6c68c3ff97"
+                    }
+                ],
+                "resourceVersion": "4272",
+                "uid": "fd6318bd-3a78-4340-9f0c-146d47593dd1"
+            },
+            "results": [
+                {
+                    "message": "hostNetwork must be unset or false.",
+                    "policy": "vpol-host-network",
+                    "properties": {
+                        "cel.validationIndex": "0",
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "scored": true,
+                    "source": "KyvernoValidatingPolicy",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957749
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kindnet-bn69m",
+                "namespace": "kube-system",
+                "uid": "981fb176-ac2b-4d32-9a1a-fe6c68c3ff97"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:09:19Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "9dac695f-cd19-477f-9d16-6819606a33e6",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kube-apiserver-ciso-scenario-control-plane",
+                        "uid": "9dac695f-cd19-477f-9d16-6819606a33e6"
+                    }
+                ],
+                "resourceVersion": "4275",
+                "uid": "064b7138-1957-4066-a99a-d356cda1fad7"
+            },
+            "results": [
+                {
+                    "message": "hostNetwork must be unset or false.",
+                    "policy": "vpol-host-network",
+                    "properties": {
+                        "cel.validationIndex": "0",
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "scored": true,
+                    "source": "KyvernoValidatingPolicy",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957749
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kube-apiserver-ciso-scenario-control-plane",
+                "namespace": "kube-system",
+                "uid": "9dac695f-cd19-477f-9d16-6819606a33e6"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:09:19Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "d7d24672-8849-4013-a272-185695d80869",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kube-controller-manager-ciso-scenario-control-plane",
+                        "uid": "d7d24672-8849-4013-a272-185695d80869"
+                    }
+                ],
+                "resourceVersion": "4286",
+                "uid": "cc907a73-88f8-4314-a52a-3849207a7df5"
+            },
+            "results": [
+                {
+                    "message": "hostNetwork must be unset or false.",
+                    "policy": "vpol-host-network",
+                    "properties": {
+                        "cel.validationIndex": "0",
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "scored": true,
+                    "source": "KyvernoValidatingPolicy",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957749
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kube-controller-manager-ciso-scenario-control-plane",
+                "namespace": "kube-system",
+                "uid": "d7d24672-8849-4013-a272-185695d80869"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:09:19Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "e6553606-329a-4082-978a-602d2b4d6838",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "etcd-ciso-scenario-control-plane",
+                        "uid": "e6553606-329a-4082-978a-602d2b4d6838"
+                    }
+                ],
+                "resourceVersion": "4284",
+                "uid": "c0d282aa-b9cb-4a33-b1b4-218b85bba4af"
+            },
+            "results": [
+                {
+                    "message": "hostNetwork must be unset or false.",
+                    "policy": "vpol-host-network",
+                    "properties": {
+                        "cel.validationIndex": "0",
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "scored": true,
+                    "source": "KyvernoValidatingPolicy",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957749
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "etcd-ciso-scenario-control-plane",
+                "namespace": "kube-system",
+                "uid": "e6553606-329a-4082-978a-602d2b4d6838"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:09:19Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "2264334c-1edc-48c7-8b26-00489c920248",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "kyverno-cleanup-controller",
+                        "uid": "2264334c-1edc-48c7-8b26-00489c920248"
+                    }
+                ],
+                "resourceVersion": "4301",
+                "uid": "27bf64b1-aa78-4d09-918c-e09519291b35"
+            },
+            "results": [
+                {
+                    "message": "success",
+                    "policy": "vpol-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "scored": true,
+                    "source": "KyvernoValidatingPolicy",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957749
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "kyverno-cleanup-controller",
+                "namespace": "kyverno",
+                "uid": "2264334c-1edc-48c7-8b26-00489c920248"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:09:19Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "28fedef2-38a8-464c-af08-39ad99b10989",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "kyverno-reports-controller",
+                        "uid": "28fedef2-38a8-464c-af08-39ad99b10989"
+                    }
+                ],
+                "resourceVersion": "4302",
+                "uid": "74a0241e-62de-4350-b942-9bb040c9ccdc"
+            },
+            "results": [
+                {
+                    "message": "success",
+                    "policy": "vpol-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "scored": true,
+                    "source": "KyvernoValidatingPolicy",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957749
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "kyverno-reports-controller",
+                "namespace": "kyverno",
+                "uid": "28fedef2-38a8-464c-af08-39ad99b10989"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:09:19Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "2bca6b05-37a7-42c8-a643-3cc1571bb459",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kyverno-admission-controller-69b6b647c8-qpp52",
+                        "uid": "2bca6b05-37a7-42c8-a643-3cc1571bb459"
+                    }
+                ],
+                "resourceVersion": "4288",
+                "uid": "081c32bf-d49f-44ab-8b50-c4e32e0e9950"
+            },
+            "results": [
+                {
+                    "message": "success",
+                    "policy": "vpol-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "scored": true,
+                    "source": "KyvernoValidatingPolicy",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957749
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kyverno-admission-controller-69b6b647c8-qpp52",
+                "namespace": "kyverno",
+                "uid": "2bca6b05-37a7-42c8-a643-3cc1571bb459"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:09:19Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "4c5fc92b-5ad2-457c-aabd-ca18672a7e23",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kyverno-background-controller-868d9d64c8-2hsn9",
+                        "uid": "4c5fc92b-5ad2-457c-aabd-ca18672a7e23"
+                    }
+                ],
+                "resourceVersion": "4285",
+                "uid": "e0a84e2f-ef59-4e58-aa1a-e3b6d251eae4"
+            },
+            "results": [
+                {
+                    "message": "success",
+                    "policy": "vpol-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "scored": true,
+                    "source": "KyvernoValidatingPolicy",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957749
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kyverno-background-controller-868d9d64c8-2hsn9",
+                "namespace": "kyverno",
+                "uid": "4c5fc92b-5ad2-457c-aabd-ca18672a7e23"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:09:19Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "93a03bbe-0f17-4b64-907d-766ca574fcbc",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kyverno-cleanup-controller-784cc97d6f-r79k8",
+                        "uid": "93a03bbe-0f17-4b64-907d-766ca574fcbc"
+                    }
+                ],
+                "resourceVersion": "4282",
+                "uid": "16616a57-5b89-485b-bab8-43fd9569dceb"
+            },
+            "results": [
+                {
+                    "message": "success",
+                    "policy": "vpol-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "scored": true,
+                    "source": "KyvernoValidatingPolicy",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957749
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kyverno-cleanup-controller-784cc97d6f-r79k8",
+                "namespace": "kyverno",
+                "uid": "93a03bbe-0f17-4b64-907d-766ca574fcbc"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:09:19Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "a4cf264e-0ddc-407d-8430-706150efc7ed",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "kyverno-admission-controller",
+                        "uid": "a4cf264e-0ddc-407d-8430-706150efc7ed"
+                    }
+                ],
+                "resourceVersion": "4283",
+                "uid": "6e2cdb37-6d25-4114-b6bd-3cce045c6c68"
+            },
+            "results": [
+                {
+                    "message": "success",
+                    "policy": "vpol-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "scored": true,
+                    "source": "KyvernoValidatingPolicy",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957749
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "kyverno-admission-controller",
+                "namespace": "kyverno",
+                "uid": "a4cf264e-0ddc-407d-8430-706150efc7ed"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:09:19Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "e6bfaea5-096a-4b0c-9b44-26935e3adcf2",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kyverno-reports-controller-fc996bcbb-kcsgr",
+                        "uid": "e6bfaea5-096a-4b0c-9b44-26935e3adcf2"
+                    }
+                ],
+                "resourceVersion": "4280",
+                "uid": "35a49109-997a-4b4f-a406-ceba078d8fa5"
+            },
+            "results": [
+                {
+                    "message": "success",
+                    "policy": "vpol-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "scored": true,
+                    "source": "KyvernoValidatingPolicy",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957749
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kyverno-reports-controller-fc996bcbb-kcsgr",
+                "namespace": "kyverno",
+                "uid": "e6bfaea5-096a-4b0c-9b44-26935e3adcf2"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:09:19Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "fa6bf9e7-2c1d-476d-9c86-8113cc06cac1",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "kyverno-background-controller",
+                        "uid": "fa6bf9e7-2c1d-476d-9c86-8113cc06cac1"
+                    }
+                ],
+                "resourceVersion": "4300",
+                "uid": "b9999780-2f66-4a66-99ff-85135dbdd998"
+            },
+            "results": [
+                {
+                    "message": "success",
+                    "policy": "vpol-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "scored": true,
+                    "source": "KyvernoValidatingPolicy",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957749
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "kyverno-background-controller",
+                "namespace": "kyverno",
+                "uid": "fa6bf9e7-2c1d-476d-9c86-8113cc06cac1"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:09:29Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "10369c24-bac9-4707-94fb-9614058a94a3",
+                "namespace": "label-check",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "probe-hostnet",
+                        "uid": "10369c24-bac9-4707-94fb-9614058a94a3"
+                    }
+                ],
+                "resourceVersion": "4351",
+                "uid": "562b737f-29eb-45cb-bc73-8f56f99e964b"
+            },
+            "results": [
+                {
+                    "message": "hostNetwork must be unset or false.",
+                    "policy": "vpol-host-network",
+                    "properties": {
+                        "cel.validationIndex": "0",
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "scored": true,
+                    "source": "KyvernoValidatingPolicy",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957749
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "probe-hostnet",
+                "namespace": "label-check",
+                "uid": "10369c24-bac9-4707-94fb-9614058a94a3"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:09:29Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "24584393-4127-4e5f-af16-ccfa7aef0c2c",
+                "namespace": "label-check",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "probe-compliant",
+                        "uid": "24584393-4127-4e5f-af16-ccfa7aef0c2c"
+                    }
+                ],
+                "resourceVersion": "4353",
+                "uid": "4cf6e5df-1497-4c4a-b8c3-5427c5dd04b5"
+            },
+            "results": [
+                {
+                    "message": "success",
+                    "policy": "vpol-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "scored": true,
+                    "source": "KyvernoValidatingPolicy",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957749
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "probe-compliant",
+                "namespace": "label-check",
+                "uid": "24584393-4127-4e5f-af16-ccfa7aef0c2c"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:09:19Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "b2fbf708-6245-4319-9228-04d0045056bf",
+                "namespace": "local-path-storage",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "local-path-provisioner-58cc7856b6-khmcq",
+                        "uid": "b2fbf708-6245-4319-9228-04d0045056bf"
+                    }
+                ],
+                "resourceVersion": "4281",
+                "uid": "5c221ef4-110f-42b9-8ae1-16733c00f804"
+            },
+            "results": [
+                {
+                    "message": "success",
+                    "policy": "vpol-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "scored": true,
+                    "source": "KyvernoValidatingPolicy",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957749
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "local-path-provisioner-58cc7856b6-khmcq",
+                "namespace": "local-path-storage",
+                "uid": "b2fbf708-6245-4319-9228-04d0045056bf"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:09:19Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "e05de012-93e1-40c7-88b4-0966c6196525",
+                "namespace": "local-path-storage",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "local-path-provisioner",
+                        "uid": "e05de012-93e1-40c7-88b4-0966c6196525"
+                    }
+                ],
+                "resourceVersion": "4304",
+                "uid": "b0710623-8522-4379-b118-d2168e22b713"
+            },
+            "results": [
+                {
+                    "message": "success",
+                    "policy": "vpol-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "scored": true,
+                    "source": "KyvernoValidatingPolicy",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957749
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "local-path-provisioner",
+                "namespace": "local-path-storage",
+                "uid": "e05de012-93e1-40c7-88b4-0966c6196525"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:09:19Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "0951dde0-2e37-432d-9198-e9e72ab19cd0",
+                "namespace": "paa",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "nginx-deployment-74495fb745-xqnz9",
+                        "uid": "0951dde0-2e37-432d-9198-e9e72ab19cd0"
+                    }
+                ],
+                "resourceVersion": "4303",
+                "uid": "81b99129-e4b7-4005-bbf6-e65527e783db"
+            },
+            "results": [
+                {
+                    "message": "hostNetwork must be unset or false.",
+                    "policy": "vpol-host-network",
+                    "properties": {
+                        "cel.validationIndex": "0",
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "scored": true,
+                    "source": "KyvernoValidatingPolicy",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957749
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "nginx-deployment-74495fb745-xqnz9",
+                "namespace": "paa",
+                "uid": "0951dde0-2e37-432d-9198-e9e72ab19cd0"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:09:19Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "53894243-b58a-48fa-9749-2e2f3a998854",
+                "namespace": "paa",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "nginx-deployment",
+                        "uid": "53894243-b58a-48fa-9749-2e2f3a998854"
+                    }
+                ],
+                "resourceVersion": "4305",
+                "uid": "1ec1e885-ae46-42f2-950c-eefd282f88f1"
+            },
+            "results": [
+                {
+                    "message": "hostNetwork must be unset or false.",
+                    "policy": "vpol-host-network",
+                    "properties": {
+                        "cel.validationIndex": "0",
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "scored": true,
+                    "source": "KyvernoValidatingPolicy",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957749
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "nginx-deployment",
+                "namespace": "paa",
+                "uid": "53894243-b58a-48fa-9749-2e2f3a998854"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

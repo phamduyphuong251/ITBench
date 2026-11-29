@@ -1,0 +1,97 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "policies.kyverno.io/v1",
+            "kind": "ValidatingPolicy",
+            "metadata": {
+                "annotations": {
+                    "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"policies.kyverno.io/v1\",\"kind\":\"ValidatingPolicy\",\"metadata\":{\"annotations\":{},\"name\":\"vpol-host-network\"},\"spec\":{\"evaluation\":{\"background\":{\"enabled\":true}},\"matchConstraints\":{\"resourceRules\":[{\"apiGroups\":[\"\"],\"apiVersions\":[\"v1\"],\"operations\":[\"CREATE\",\"UPDATE\"],\"resources\":[\"pods\"]},{\"apiGroups\":[\"apps\"],\"apiVersions\":[\"v1\"],\"operations\":[\"CREATE\",\"UPDATE\"],\"resources\":[\"deployments\"]}]},\"validationActions\":[\"Audit\"],\"validations\":[{\"expression\":\"object.kind == 'Pod' ? !(has(object.spec.hostNetwork) \\u0026\\u0026 object.spec.hostNetwork) : !(has(object.spec.template.spec.hostNetwork) \\u0026\\u0026 object.spec.template.spec.hostNetwork)\",\"message\":\"hostNetwork must be unset or false.\"}]}}\n"
+                },
+                "creationTimestamp": "2026-11-29T13:09:09Z",
+                "generation": 1,
+                "name": "vpol-host-network",
+                "resourceVersion": "4178",
+                "uid": "fe1e4ce3-763c-41a5-96fb-2373aad2f0da"
+            },
+            "spec": {
+                "evaluation": {
+                    "background": {
+                        "enabled": true
+                    }
+                },
+                "matchConstraints": {
+                    "resourceRules": [
+                        {
+                            "apiGroups": [
+                                ""
+                            ],
+                            "apiVersions": [
+                                "v1"
+                            ],
+                            "operations": [
+                                "CREATE",
+                                "UPDATE"
+                            ],
+                            "resources": [
+                                "pods"
+                            ]
+                        },
+                        {
+                            "apiGroups": [
+                                "apps"
+                            ],
+                            "apiVersions": [
+                                "v1"
+                            ],
+                            "operations": [
+                                "CREATE",
+                                "UPDATE"
+                            ],
+                            "resources": [
+                                "deployments"
+                            ]
+                        }
+                    ]
+                },
+                "validationActions": [
+                    "Audit"
+                ],
+                "validations": [
+                    {
+                        "expression": "object.kind == 'Pod' ? !(has(object.spec.hostNetwork) \u0026\u0026 object.spec.hostNetwork) : !(has(object.spec.template.spec.hostNetwork) \u0026\u0026 object.spec.template.spec.hostNetwork)",
+                        "message": "hostNetwork must be unset or false."
+                    }
+                ]
+            },
+            "status": {
+                "autogen": {},
+                "conditionStatus": {
+                    "conditions": [
+                        {
+                            "lastTransitionTime": "2026-11-29T13:09:09Z",
+                            "message": "Webhook configured.",
+                            "reason": "Succeeded",
+                            "status": "True",
+                            "type": "WebhookConfigured"
+                        },
+                        {
+                            "lastTransitionTime": "2026-11-29T13:09:09Z",
+                            "message": "Policy is ready for reporting.",
+                            "reason": "Succeeded",
+                            "status": "True",
+                            "type": "RBACPermissionsGranted"
+                        }
+                    ],
+                    "message": "",
+                    "ready": true
+                },
+                "generated": false
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

@@ -1,0 +1,1737 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "0de090cd-b28f-4a3d-bdb7-8f30f2a9e1cd",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "coredns",
+                        "uid": "0de090cd-b28f-4a3d-bdb7-8f30f2a9e1cd"
+                    }
+                ],
+                "resourceVersion": "3578",
+                "uid": "0586beb6-ff2a-48b1-af08-529cd03c430a"
+            },
+            "results": [
+                {
+                    "message": "Validation rule 'autogen-cel-host-network' passed.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "coredns",
+                "namespace": "kube-system",
+                "uid": "0de090cd-b28f-4a3d-bdb7-8f30f2a9e1cd"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "2f18a7af-0357-425d-9a0b-eba6e18cdb8e",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "coredns-668d6bf9bc-j7fm2",
+                        "uid": "2f18a7af-0357-425d-9a0b-eba6e18cdb8e"
+                    }
+                ],
+                "resourceVersion": "3628",
+                "uid": "62f4f99f-72cb-4099-a05e-a8fef879af93"
+            },
+            "results": [
+                {
+                    "message": "Validation rule 'cel-host-network' passed.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "coredns-668d6bf9bc-j7fm2",
+                "namespace": "kube-system",
+                "uid": "2f18a7af-0357-425d-9a0b-eba6e18cdb8e"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "5cffa949-8fb8-4b31-b4b2-bd6744cd77a5",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "coredns-668d6bf9bc-44wlk",
+                        "uid": "5cffa949-8fb8-4b31-b4b2-bd6744cd77a5"
+                    }
+                ],
+                "resourceVersion": "3612",
+                "uid": "6cc4ecb3-6784-40dd-812e-ef54781e2ae5"
+            },
+            "results": [
+                {
+                    "message": "Validation rule 'cel-host-network' passed.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "coredns-668d6bf9bc-44wlk",
+                "namespace": "kube-system",
+                "uid": "5cffa949-8fb8-4b31-b4b2-bd6744cd77a5"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "5d2091b9-791b-45df-846f-4e5951a64c23",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "DaemonSet",
+                        "name": "kube-proxy",
+                        "uid": "5d2091b9-791b-45df-846f-4e5951a64c23"
+                    }
+                ],
+                "resourceVersion": "3636",
+                "uid": "db632868-818a-4e91-8825-7a3b81acb222"
+            },
+            "results": [
+                {
+                    "message": "hostNetwork must be unset or false.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "autogen-cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "DaemonSet",
+                "name": "kube-proxy",
+                "namespace": "kube-system",
+                "uid": "5d2091b9-791b-45df-846f-4e5951a64c23"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "5d6e83c4-7cc1-4751-9ea6-c6e376845443",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kube-scheduler-ciso-scenario-control-plane",
+                        "uid": "5d6e83c4-7cc1-4751-9ea6-c6e376845443"
+                    }
+                ],
+                "resourceVersion": "3620",
+                "uid": "47165c50-1e1a-489d-a716-23e64378c629"
+            },
+            "results": [
+                {
+                    "message": "hostNetwork must be unset or false.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kube-scheduler-ciso-scenario-control-plane",
+                "namespace": "kube-system",
+                "uid": "5d6e83c4-7cc1-4751-9ea6-c6e376845443"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "5f44935f-990d-4624-aed8-8eb6180168b9",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kube-proxy-xxt4w",
+                        "uid": "5f44935f-990d-4624-aed8-8eb6180168b9"
+                    }
+                ],
+                "resourceVersion": "3618",
+                "uid": "fd0fa0cf-1438-4554-807a-96109bb6f7c9"
+            },
+            "results": [
+                {
+                    "message": "hostNetwork must be unset or false.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kube-proxy-xxt4w",
+                "namespace": "kube-system",
+                "uid": "5f44935f-990d-4624-aed8-8eb6180168b9"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "7d8061da-b252-462e-afbe-37d5369b7ab9",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "coredns-668d6bf9bc",
+                        "uid": "7d8061da-b252-462e-afbe-37d5369b7ab9"
+                    }
+                ],
+                "resourceVersion": "3593",
+                "uid": "b7513492-af7d-4feb-b039-88716ed8ee9e"
+            },
+            "results": [
+                {
+                    "message": "Validation rule 'autogen-cel-host-network' passed.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "coredns-668d6bf9bc",
+                "namespace": "kube-system",
+                "uid": "7d8061da-b252-462e-afbe-37d5369b7ab9"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "981fb176-ac2b-4d32-9a1a-fe6c68c3ff97",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kindnet-bn69m",
+                        "uid": "981fb176-ac2b-4d32-9a1a-fe6c68c3ff97"
+                    }
+                ],
+                "resourceVersion": "3633",
+                "uid": "0799ba82-5257-4565-87df-79ad4ec811bc"
+            },
+            "results": [
+                {
+                    "message": "hostNetwork must be unset or false.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kindnet-bn69m",
+                "namespace": "kube-system",
+                "uid": "981fb176-ac2b-4d32-9a1a-fe6c68c3ff97"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "9dac695f-cd19-477f-9d16-6819606a33e6",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kube-apiserver-ciso-scenario-control-plane",
+                        "uid": "9dac695f-cd19-477f-9d16-6819606a33e6"
+                    }
+                ],
+                "resourceVersion": "3613",
+                "uid": "e9ae62e2-bd7f-451d-9784-1887297fc0e4"
+            },
+            "results": [
+                {
+                    "message": "hostNetwork must be unset or false.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kube-apiserver-ciso-scenario-control-plane",
+                "namespace": "kube-system",
+                "uid": "9dac695f-cd19-477f-9d16-6819606a33e6"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "d7d24672-8849-4013-a272-185695d80869",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kube-controller-manager-ciso-scenario-control-plane",
+                        "uid": "d7d24672-8849-4013-a272-185695d80869"
+                    }
+                ],
+                "resourceVersion": "3616",
+                "uid": "753dcf69-fd7a-446f-904d-73f14c7ae0ae"
+            },
+            "results": [
+                {
+                    "message": "hostNetwork must be unset or false.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kube-controller-manager-ciso-scenario-control-plane",
+                "namespace": "kube-system",
+                "uid": "d7d24672-8849-4013-a272-185695d80869"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "e6553606-329a-4082-978a-602d2b4d6838",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "etcd-ciso-scenario-control-plane",
+                        "uid": "e6553606-329a-4082-978a-602d2b4d6838"
+                    }
+                ],
+                "resourceVersion": "3629",
+                "uid": "ca6130c2-b988-4bd2-9d99-dfd3c0a38a9f"
+            },
+            "results": [
+                {
+                    "message": "hostNetwork must be unset or false.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "etcd-ciso-scenario-control-plane",
+                "namespace": "kube-system",
+                "uid": "e6553606-329a-4082-978a-602d2b4d6838"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "fa7699ad-782c-4957-9df2-ebc99e174db6",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "DaemonSet",
+                        "name": "kindnet",
+                        "uid": "fa7699ad-782c-4957-9df2-ebc99e174db6"
+                    }
+                ],
+                "resourceVersion": "3632",
+                "uid": "f2554463-e9e1-4822-b8d9-344cf1c58ffb"
+            },
+            "results": [
+                {
+                    "message": "hostNetwork must be unset or false.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "autogen-cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "DaemonSet",
+                "name": "kindnet",
+                "namespace": "kube-system",
+                "uid": "fa7699ad-782c-4957-9df2-ebc99e174db6"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "08825a30-6158-448b-b443-42d0942ce9ab",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "kyverno-background-controller-868d9d64c8",
+                        "uid": "08825a30-6158-448b-b443-42d0942ce9ab"
+                    }
+                ],
+                "resourceVersion": "3596",
+                "uid": "892be71a-d6fa-42d9-a965-ee798be349dd"
+            },
+            "results": [
+                {
+                    "message": "Validation rule 'autogen-cel-host-network' passed.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "kyverno-background-controller-868d9d64c8",
+                "namespace": "kyverno",
+                "uid": "08825a30-6158-448b-b443-42d0942ce9ab"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "2264334c-1edc-48c7-8b26-00489c920248",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "kyverno-cleanup-controller",
+                        "uid": "2264334c-1edc-48c7-8b26-00489c920248"
+                    }
+                ],
+                "resourceVersion": "3582",
+                "uid": "5b74f225-40ae-4423-b25a-f1687deb9281"
+            },
+            "results": [
+                {
+                    "message": "Validation rule 'autogen-cel-host-network' passed.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "kyverno-cleanup-controller",
+                "namespace": "kyverno",
+                "uid": "2264334c-1edc-48c7-8b26-00489c920248"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "25beb8ad-e508-471b-a6dc-cf1918cf7131",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "kyverno-admission-controller-69b6b647c8",
+                        "uid": "25beb8ad-e508-471b-a6dc-cf1918cf7131"
+                    }
+                ],
+                "resourceVersion": "3592",
+                "uid": "9ac55fc4-f2f5-4ab9-bbb3-f37531bd1594"
+            },
+            "results": [
+                {
+                    "message": "Validation rule 'autogen-cel-host-network' passed.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "kyverno-admission-controller-69b6b647c8",
+                "namespace": "kyverno",
+                "uid": "25beb8ad-e508-471b-a6dc-cf1918cf7131"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "28fedef2-38a8-464c-af08-39ad99b10989",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "kyverno-reports-controller",
+                        "uid": "28fedef2-38a8-464c-af08-39ad99b10989"
+                    }
+                ],
+                "resourceVersion": "3586",
+                "uid": "2d71cc89-3b50-4909-865a-ee4aa30ee17b"
+            },
+            "results": [
+                {
+                    "message": "Validation rule 'autogen-cel-host-network' passed.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "kyverno-reports-controller",
+                "namespace": "kyverno",
+                "uid": "28fedef2-38a8-464c-af08-39ad99b10989"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "2bca6b05-37a7-42c8-a643-3cc1571bb459",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kyverno-admission-controller-69b6b647c8-qpp52",
+                        "uid": "2bca6b05-37a7-42c8-a643-3cc1571bb459"
+                    }
+                ],
+                "resourceVersion": "3605",
+                "uid": "c8fc0c18-881b-4051-af3e-dc4a066376d1"
+            },
+            "results": [
+                {
+                    "message": "Validation rule 'cel-host-network' passed.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kyverno-admission-controller-69b6b647c8-qpp52",
+                "namespace": "kyverno",
+                "uid": "2bca6b05-37a7-42c8-a643-3cc1571bb459"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "4c5fc92b-5ad2-457c-aabd-ca18672a7e23",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kyverno-background-controller-868d9d64c8-2hsn9",
+                        "uid": "4c5fc92b-5ad2-457c-aabd-ca18672a7e23"
+                    }
+                ],
+                "resourceVersion": "3622",
+                "uid": "bb8c534c-bb0d-431a-b9dc-1518d5165774"
+            },
+            "results": [
+                {
+                    "message": "Validation rule 'cel-host-network' passed.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kyverno-background-controller-868d9d64c8-2hsn9",
+                "namespace": "kyverno",
+                "uid": "4c5fc92b-5ad2-457c-aabd-ca18672a7e23"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "68285457-7bdd-48d9-a7fc-00d9f1396e2c",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "kyverno-cleanup-controller-784cc97d6f",
+                        "uid": "68285457-7bdd-48d9-a7fc-00d9f1396e2c"
+                    }
+                ],
+                "resourceVersion": "3597",
+                "uid": "34f6a50a-2756-4db4-b9b1-25e7c52f97c2"
+            },
+            "results": [
+                {
+                    "message": "Validation rule 'autogen-cel-host-network' passed.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "kyverno-cleanup-controller-784cc97d6f",
+                "namespace": "kyverno",
+                "uid": "68285457-7bdd-48d9-a7fc-00d9f1396e2c"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "93a03bbe-0f17-4b64-907d-766ca574fcbc",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kyverno-cleanup-controller-784cc97d6f-r79k8",
+                        "uid": "93a03bbe-0f17-4b64-907d-766ca574fcbc"
+                    }
+                ],
+                "resourceVersion": "3608",
+                "uid": "0a16b896-4b8f-4ea3-a84b-0a3c924d967c"
+            },
+            "results": [
+                {
+                    "message": "Validation rule 'cel-host-network' passed.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kyverno-cleanup-controller-784cc97d6f-r79k8",
+                "namespace": "kyverno",
+                "uid": "93a03bbe-0f17-4b64-907d-766ca574fcbc"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "a4cf264e-0ddc-407d-8430-706150efc7ed",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "kyverno-admission-controller",
+                        "uid": "a4cf264e-0ddc-407d-8430-706150efc7ed"
+                    }
+                ],
+                "resourceVersion": "3579",
+                "uid": "6c6e125e-80f8-4af5-ab55-35ad90f66b95"
+            },
+            "results": [
+                {
+                    "message": "Validation rule 'autogen-cel-host-network' passed.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "kyverno-admission-controller",
+                "namespace": "kyverno",
+                "uid": "a4cf264e-0ddc-407d-8430-706150efc7ed"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "dcc0a9f1-357e-4fa8-8ed8-f398067c1628",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "kyverno-reports-controller-fc996bcbb",
+                        "uid": "dcc0a9f1-357e-4fa8-8ed8-f398067c1628"
+                    }
+                ],
+                "resourceVersion": "3601",
+                "uid": "0d05ee66-fb0b-4b33-ae24-df04af70638b"
+            },
+            "results": [
+                {
+                    "message": "Validation rule 'autogen-cel-host-network' passed.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "kyverno-reports-controller-fc996bcbb",
+                "namespace": "kyverno",
+                "uid": "dcc0a9f1-357e-4fa8-8ed8-f398067c1628"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "e6bfaea5-096a-4b0c-9b44-26935e3adcf2",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kyverno-reports-controller-fc996bcbb-kcsgr",
+                        "uid": "e6bfaea5-096a-4b0c-9b44-26935e3adcf2"
+                    }
+                ],
+                "resourceVersion": "3624",
+                "uid": "bd65ff4f-8ce5-4cf2-b296-d6236b611e92"
+            },
+            "results": [
+                {
+                    "message": "Validation rule 'cel-host-network' passed.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kyverno-reports-controller-fc996bcbb-kcsgr",
+                "namespace": "kyverno",
+                "uid": "e6bfaea5-096a-4b0c-9b44-26935e3adcf2"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "fa6bf9e7-2c1d-476d-9c86-8113cc06cac1",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "kyverno-background-controller",
+                        "uid": "fa6bf9e7-2c1d-476d-9c86-8113cc06cac1"
+                    }
+                ],
+                "resourceVersion": "3583",
+                "uid": "e5068fa8-6eb7-4f81-9c00-40936db46c86"
+            },
+            "results": [
+                {
+                    "message": "Validation rule 'autogen-cel-host-network' passed.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "kyverno-background-controller",
+                "namespace": "kyverno",
+                "uid": "fa6bf9e7-2c1d-476d-9c86-8113cc06cac1"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:58Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "17823b76-418b-4e33-b887-2a0fcafaef8b",
+                "namespace": "label-check",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "probe-compliant",
+                        "uid": "17823b76-418b-4e33-b887-2a0fcafaef8b"
+                    }
+                ],
+                "resourceVersion": "3677",
+                "uid": "74be79f1-a7ac-4fc4-9103-6fdc865c5c9d"
+            },
+            "results": [
+                {
+                    "message": "Validation rule 'cel-host-network' passed.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "probe-compliant",
+                "namespace": "label-check",
+                "uid": "17823b76-418b-4e33-b887-2a0fcafaef8b"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:58Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "b9987a57-cbda-4fec-ab8d-3ef65491cdcb",
+                "namespace": "label-check",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "probe-hostnet",
+                        "uid": "b9987a57-cbda-4fec-ab8d-3ef65491cdcb"
+                    }
+                ],
+                "resourceVersion": "3676",
+                "uid": "cc90d377-102c-4b0b-b722-38ff36f6bf4a"
+            },
+            "results": [
+                {
+                    "message": "hostNetwork must be unset or false.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "probe-hostnet",
+                "namespace": "label-check",
+                "uid": "b9987a57-cbda-4fec-ab8d-3ef65491cdcb"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "506549a3-0a95-46e1-a33b-3f4e45c2702a",
+                "namespace": "local-path-storage",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "local-path-provisioner-58cc7856b6",
+                        "uid": "506549a3-0a95-46e1-a33b-3f4e45c2702a"
+                    }
+                ],
+                "resourceVersion": "3600",
+                "uid": "594da703-54e1-45c1-af60-020fd9a1a261"
+            },
+            "results": [
+                {
+                    "message": "Validation rule 'autogen-cel-host-network' passed.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "local-path-provisioner-58cc7856b6",
+                "namespace": "local-path-storage",
+                "uid": "506549a3-0a95-46e1-a33b-3f4e45c2702a"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "b2fbf708-6245-4319-9228-04d0045056bf",
+                "namespace": "local-path-storage",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "local-path-provisioner-58cc7856b6-khmcq",
+                        "uid": "b2fbf708-6245-4319-9228-04d0045056bf"
+                    }
+                ],
+                "resourceVersion": "3625",
+                "uid": "b7d11b31-4256-4407-b4f4-92dd73da4ed4"
+            },
+            "results": [
+                {
+                    "message": "Validation rule 'cel-host-network' passed.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "local-path-provisioner-58cc7856b6-khmcq",
+                "namespace": "local-path-storage",
+                "uid": "b2fbf708-6245-4319-9228-04d0045056bf"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "e05de012-93e1-40c7-88b4-0966c6196525",
+                "namespace": "local-path-storage",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "local-path-provisioner",
+                        "uid": "e05de012-93e1-40c7-88b4-0966c6196525"
+                    }
+                ],
+                "resourceVersion": "3588",
+                "uid": "acafaf0c-b666-4256-8a7a-7269f564aa7e"
+            },
+            "results": [
+                {
+                    "message": "Validation rule 'autogen-cel-host-network' passed.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "local-path-provisioner",
+                "namespace": "local-path-storage",
+                "uid": "e05de012-93e1-40c7-88b4-0966c6196525"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "0951dde0-2e37-432d-9198-e9e72ab19cd0",
+                "namespace": "paa",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "nginx-deployment-74495fb745-xqnz9",
+                        "uid": "0951dde0-2e37-432d-9198-e9e72ab19cd0"
+                    }
+                ],
+                "resourceVersion": "3609",
+                "uid": "3c5055ac-b326-409b-870b-bf726e468fa0"
+            },
+            "results": [
+                {
+                    "message": "hostNetwork must be unset or false.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "nginx-deployment-74495fb745-xqnz9",
+                "namespace": "paa",
+                "uid": "0951dde0-2e37-432d-9198-e9e72ab19cd0"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "50de7c00-7014-4082-bcd4-88d4f599cf99",
+                "namespace": "paa",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "nginx-deployment-74495fb745",
+                        "uid": "50de7c00-7014-4082-bcd4-88d4f599cf99"
+                    }
+                ],
+                "resourceVersion": "3604",
+                "uid": "a1aa982e-16b5-4bfa-bf41-b330537eabc5"
+            },
+            "results": [
+                {
+                    "message": "hostNetwork must be unset or false.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "autogen-cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "nginx-deployment-74495fb745",
+                "namespace": "paa",
+                "uid": "50de7c00-7014-4082-bcd4-88d4f599cf99"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:07:48Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "53894243-b58a-48fa-9749-2e2f3a998854",
+                "namespace": "paa",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "nginx-deployment",
+                        "uid": "53894243-b58a-48fa-9749-2e2f3a998854"
+                    }
+                ],
+                "resourceVersion": "3589",
+                "uid": "f5e03552-db9d-41f6-953d-009b8c2de328"
+            },
+            "results": [
+                {
+                    "message": "hostNetwork must be unset or false.",
+                    "policy": "cel-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "autogen-cel-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795957658
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "nginx-deployment",
+                "namespace": "paa",
+                "uid": "53894243-b58a-48fa-9749-2e2f3a998854"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

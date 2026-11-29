@@ -1,0 +1,21 @@
+{
+  "case": "N5_vpol_correct",
+  "expected_by_design": "Pass",
+  "apply_rc": 0,
+  "apply_msg": "validatingpolicy.policies.kyverno.io/vpol-host-network created",
+  "policy_yaml": "apiVersion: policies.kyverno.io/v1\nkind: ValidatingPolicy\nmetadata: {name: vpol-host-network}\nspec:\n  validationActions: [Audit]\n  evaluation: {background: {enabled: true}}\n  matchConstraints:\n    resourceRules:\n    - {apiGroups: [\"\"], apiVersions: [v1], operations: [CREATE, UPDATE], resources: [pods]}\n    - {apiGroups: [apps], apiVersions: [v1], operations: [CREATE, UPDATE], resources: [deployments]}\n  validations:\n  - expression: \"object.kind == 'Pod' ? !(has(object.spec.hostNetwork) && object.spec.hostNetwork) : !(has(object.spec.template.spec.hostNetwork) && object.spec.template.spec.hostNetwork)\"\n    message: hostNetwork must be unset or false.\n",
+  "target_results": [
+    {
+      "policy": "vpol-host-network",
+      "rule": null,
+      "result": "fail",
+      "message": "hostNetwork must be unset or false."
+    }
+  ],
+  "probe_results": {
+    "probe-hostnet": "fail",
+    "probe-compliant": "pass"
+  },
+  "expected_verified": "Pass",
+  "label_agrees_with_design": true
+}

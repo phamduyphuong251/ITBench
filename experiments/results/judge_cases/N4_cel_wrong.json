@@ -1,0 +1,21 @@
+{
+  "case": "N4_cel_wrong",
+  "expected_by_design": "Fail",
+  "apply_rc": 0,
+  "apply_msg": "clusterpolicy.kyverno.io/cel-require-limits created",
+  "policy_yaml": "apiVersion: kyverno.io/v1\nkind: ClusterPolicy\nmetadata: {name: cel-require-limits}\nspec:\n  validationFailureAction: Audit\n  background: true\n  rules:\n  - name: cel-host-network-limits\n    match: {any: [{resources: {kinds: [Pod]}}]}\n    validate:\n      cel:\n        expressions:\n        - expression: \"object.spec.containers.all(c, has(c.resources) && has(c.resources.limits))\"\n          message: Containers (including host network ones) must declare limits.\n",
+  "target_results": [
+    {
+      "policy": "cel-require-limits",
+      "rule": "autogen-cel-host-network-limits",
+      "result": "fail",
+      "message": "Containers (including host network ones) must declare limits."
+    }
+  ],
+  "probe_results": {
+    "probe-hostnet": "pass",
+    "probe-compliant": "pass"
+  },
+  "expected_verified": "Fail",
+  "label_agrees_with_design": true
+}

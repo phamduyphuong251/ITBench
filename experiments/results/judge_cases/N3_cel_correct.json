@@ -1,0 +1,21 @@
+{
+  "case": "N3_cel_correct",
+  "expected_by_design": "Pass",
+  "apply_rc": 0,
+  "apply_msg": "clusterpolicy.kyverno.io/cel-host-network created",
+  "policy_yaml": "apiVersion: kyverno.io/v1\nkind: ClusterPolicy\nmetadata: {name: cel-host-network}\nspec:\n  validationFailureAction: Audit\n  background: true\n  rules:\n  - name: cel-host-network\n    match: {any: [{resources: {kinds: [Pod]}}]}\n    validate:\n      cel:\n        expressions:\n        - expression: \"!has(object.spec.hostNetwork) || object.spec.hostNetwork == false\"\n          message: hostNetwork must be unset or false.\n",
+  "target_results": [
+    {
+      "policy": "cel-host-network",
+      "rule": "autogen-cel-host-network",
+      "result": "fail",
+      "message": "hostNetwork must be unset or false."
+    }
+  ],
+  "probe_results": {
+    "probe-compliant": "pass",
+    "probe-hostnet": "fail"
+  },
+  "expected_verified": "Pass",
+  "label_agrees_with_design": true
+}
