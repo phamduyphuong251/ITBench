@@ -1,0 +1,34 @@
+{
+  "original": {
+    "verdict": "Pass",
+    "rc": 0,
+    "llm_called": false
+  },
+  "policy_aware": {
+    "verdict": "Pass",
+    "rc": 0,
+    "llm_called": false
+  },
+  "hybrid_terra": {
+    "verdict": "Pass",
+    "rc": 0,
+    "llm_called": false,
+    "category": "deterministic_pass",
+    "error": null,
+    "llm_verdict": null,
+    "reason": null,
+    "evidence": null,
+    "cost_usd": null
+  },
+  "hybrid_sol": {
+    "verdict": "Pass",
+    "rc": 0,
+    "llm_called": false,
+    "category": "deterministic_pass",
+    "error": null,
+    "llm_verdict": null,
+    "reason": null,
+    "evidence": null,
+    "cost_usd": null
+  }
+}

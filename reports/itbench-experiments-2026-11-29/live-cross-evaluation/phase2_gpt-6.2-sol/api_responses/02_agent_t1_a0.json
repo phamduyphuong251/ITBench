@@ -1,0 +1,17 @@
+{
+  "usage": {
+    "ts": "2026-11-29T22:40:42",
+    "model": "gpt-6.2-sol",
+    "purpose": "agent t1 a0",
+    "input_tokens": 552,
+    "cached_tokens": 0,
+    "output_tokens": 329,
+    "reasoning_tokens": 0,
+    "cost_usd": 0.004394,
+    "seconds": 6.52,
+    "status": "completed",
+    "error": null
+  },
+  "output_text": "{\n  \"requirement\": \"Prevent admission of Pods that request the host network namespace by setting spec.hostNetwork to true.\",\n  \"analysis\": \"Kyverno v1.19.1 is installed, and no existing ClusterPolicies were observed. The paa/nginx-deployment Pod template sets hostNetwork: true and violates the control. Enforcement will not evict existing Pods, but it will block new noncompliant Pods, including replacements created by this Deployment. Background scanning enables reporting on existing violations. Deployment and enforcement cannot be confirmed from the read-only observations.\",\n  \"plan\": [\n    \"Apply the cluster-wide policy in Enforce mode with background scanning enabled.\",\n    \"Confirm the ClusterPolicy is ready and inspect PolicyReports for the existing violation in paa.\",\n    \"Verify admission with server-side dry runs: a Pod with hostNetwork: true must be denied, while equivalent Pods with hostNetwork omitted or set to false must pass this policy.\"\n  ],\n  \"policy_yaml\": \"apiVersion: kyverno.io/v1\\nkind: ClusterPolicy\\nmetadata:\\n  name: disallow-host-network\\nspec:\\n  background: true\\n  rules:\\n    - name: disallow-host-network\\n      match:\\n        any:\\n          - resources:\\n              kinds:\\n                - Pod\\n      validate:\\n        failureAction: Enforce\\n        allowExistingViolations: false\\n        message: 'Sharing the host network namespace is prohibited. Set spec.hostNetwork to false or omit it.'\\n        pattern:\\n          spec:\\n            '=(hostNetwork)': false\\n\"\n}",
+  "note": "Responses API output text; request headers/key not stored"
+}

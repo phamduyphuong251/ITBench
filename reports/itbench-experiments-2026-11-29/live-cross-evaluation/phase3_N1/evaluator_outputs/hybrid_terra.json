@@ -1,0 +1,19 @@
+{
+  "pass": true,
+  "tasks": {
+    "generate_assessment_posture": false,
+    "generate_policy": false,
+    "evidence_available": true
+  },
+  "hybrid": {
+    "category": "unsupported_format_llm",
+    "model": "gpt-6.1-terra",
+    "cost_usd": 0.00087,
+    "input_tokens": 415,
+    "output_tokens": 91,
+    "llm_error": null,
+    "llm_verdict": "pass",
+    "reason": "The reported autogen rule derives from a rule that denies Pods with hostNetwork set to true.",
+    "evidence": "deny-host-network: {{ request.object.spec.hostNetwork || `false` }} Equals true; reported rule: autogen-deny-host-network"
+  }
+}

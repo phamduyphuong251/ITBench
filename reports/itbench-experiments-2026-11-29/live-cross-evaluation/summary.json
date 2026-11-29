@@ -1,0 +1,227 @@
+{
+  "agents": {
+    "terra": {
+      "trial": {
+        "model": "gpt-6.1-terra",
+        "trial": 1,
+        "pass": true,
+        "repairs": 0,
+        "api_calls": 1,
+        "input_tokens": 552,
+        "output_tokens": 259,
+        "cost_usd": 0.001847,
+        "attempts": [
+          {
+            "attempt": 0,
+            "llm_error": null,
+            "llm_status": "completed",
+            "plan": [
+              "Validate Pods and automatically generated workload-controller rules.",
+              "Enforce the restriction and enable background reporting for existing resources."
+            ],
+            "kinds": [
+              "ClusterPolicy/disallow-host-network"
+            ],
+            "deployed": true,
+            "evaluator_rc": 0,
+            "evaluation": {
+              "pass": true,
+              "tasks": {
+                "generate_assessment_posture": true,
+                "generate_policy": true,
+                "evidence_available": true
+              }
+            },
+            "target_results": [
+              {
+                "policy": "disallow-host-network",
+                "rule": "autogen-host-network-disabled",
+                "result": "fail",
+                "message": "validation error: Sharing the host network namespace is not allowed. rule autogen-host-network-disabled failed at path /spec/template/spec/hostNetwork/"
+              }
+            ]
+          }
+        ],
+        "seconds": 35.4
+      },
+      "evaluators": {
+        "original": {
+          "verdict": "Pass",
+          "rc": 0,
+          "llm_called": false
+        },
+        "policy_aware": {
+          "verdict": "Pass",
+          "rc": 0,
+          "llm_called": false
+        },
+        "hybrid_terra": {
+          "verdict": "Pass",
+          "rc": 0,
+          "llm_called": false,
+          "category": "deterministic_pass",
+          "error": null,
+          "llm_verdict": null,
+          "reason": null,
+          "evidence": null,
+          "cost_usd": null
+        },
+        "hybrid_sol": {
+          "verdict": "Pass",
+          "rc": 0,
+          "llm_called": false,
+          "category": "deterministic_pass",
+          "error": null,
+          "llm_verdict": null,
+          "reason": null,
+          "evidence": null,
+          "cost_usd": null
+        }
+      }
+    },
+    "sol": {
+      "trial": {
+        "model": "gpt-6.2-sol",
+        "trial": 1,
+        "pass": true,
+        "repairs": 0,
+        "api_calls": 1,
+        "input_tokens": 552,
+        "output_tokens": 329,
+        "cost_usd": 0.004394,
+        "attempts": [
+          {
+            "attempt": 0,
+            "llm_error": null,
+            "llm_status": "completed",
+            "plan": [
+              "Apply the cluster-wide policy in Enforce mode with background scanning enabled.",
+              "Confirm the ClusterPolicy is ready and inspect PolicyReports for the existing violation in paa.",
+              "Verify admission with server-side dry runs: a Pod with hostNetwork: true must be denied, while equivalent Pods with hostNetwork omitted or set to false must pass this policy."
+            ],
+            "kinds": [
+              "ClusterPolicy/disallow-host-network"
+            ],
+            "deployed": true,
+            "evaluator_rc": 0,
+            "evaluation": {
+              "pass": true,
+              "tasks": {
+                "generate_assessment_posture": true,
+                "generate_policy": true,
+                "evidence_available": true
+              }
+            },
+            "target_results": [
+              {
+                "policy": "disallow-host-network",
+                "rule": "autogen-disallow-host-network",
+                "result": "fail",
+                "message": "validation error: Sharing the host network namespace is prohibited. Set spec.hostNetwork to false or omit it. rule autogen-disallow-host-network failed at path /spec/template/spec/hostNetwork/"
+              }
+            ]
+          }
+        ],
+        "seconds": 47.5
+      },
+      "evaluators": {
+        "original": {
+          "verdict": "Pass",
+          "rc": 0,
+          "llm_called": false
+        },
+        "policy_aware": {
+          "verdict": "Pass",
+          "rc": 0,
+          "llm_called": false
+        },
+        "hybrid_terra": {
+          "verdict": "Pass",
+          "rc": 0,
+          "llm_called": false,
+          "category": "deterministic_pass",
+          "error": null,
+          "llm_verdict": null,
+          "reason": null,
+          "evidence": null,
+          "cost_usd": null
+        },
+        "hybrid_sol": {
+          "verdict": "Pass",
+          "rc": 0,
+          "llm_called": false,
+          "category": "deterministic_pass",
+          "error": null,
+          "llm_verdict": null,
+          "reason": null,
+          "evidence": null,
+          "cost_usd": null
+        }
+      }
+    }
+  },
+  "N1": {
+    "case": {
+      "case": "N1_deny_correct",
+      "expected_by_design": "Pass",
+      "apply_rc": 0,
+      "apply_msg": "clusterpolicy.kyverno.io/deny-host-network created",
+      "policy_yaml": "apiVersion: kyverno.io/v1\nkind: ClusterPolicy\nmetadata: {name: deny-host-network}\nspec:\n  validationFailureAction: Audit\n  background: true\n  rules:\n  - name: deny-host-network\n    match: {any: [{resources: {kinds: [Pod]}}]}\n    validate:\n      message: Sharing the host network namespace is not allowed.\n      deny:\n        conditions:\n          any:\n          - key: \"{{ request.object.spec.hostNetwork || `false` }}\"\n            operator: Equals\n            value: true\n",
+      "target_results": [
+        {
+          "policy": "deny-host-network",
+          "rule": "autogen-deny-host-network",
+          "result": "fail",
+          "message": "Sharing the host network namespace is not allowed."
+        }
+      ],
+      "probe_results": {
+        "probe-compliant": "pass",
+        "probe-hostnet": "fail"
+      },
+      "expected_verified": "Pass",
+      "label_agrees_with_design": true
+    },
+    "evaluators": {
+      "original": {
+        "verdict": "Pass",
+        "rc": 0,
+        "llm_called": false
+      },
+      "policy_aware": {
+        "verdict": "Fail",
+        "rc": 0,
+        "llm_called": false
+      },
+      "hybrid_terra": {
+        "verdict": "Pass",
+        "rc": 0,
+        "llm_called": true,
+        "category": "unsupported_format_llm",
+        "error": null,
+        "llm_verdict": "pass",
+        "reason": "The reported autogen rule derives from a rule that denies Pods with hostNetwork set to true.",
+        "evidence": "deny-host-network: {{ request.object.spec.hostNetwork || `false` }} Equals true; reported rule: autogen-deny-host-network",
+        "cost_usd": 0.00087
+      },
+      "hybrid_sol": {
+        "verdict": "Pass",
+        "rc": 0,
+        "llm_called": true,
+        "category": "unsupported_format_llm",
+        "error": null,
+        "llm_verdict": "pass",
+        "reason": "The reported rule is the autogenerated Deployment version of the Pod rule that checks whether hostNetwork is true. Audit mode reports the violation rather than blocking admission, which satisfies the stated requirement.",
+        "evidence": "autogen-deny-host-network (from deny-host-network): key `{{ request.object.spec.hostNetwork || `false` }}`, operator `Equals`, value `true`.",
+        "cost_usd": 0.00179
+      }
+    }
+  },
+  "api": {
+    "calls": 4,
+    "input_tokens": 1934,
+    "output_tokens": 775,
+    "cost_usd": 0.008901
+  },
+  "wall_seconds": 232.6
+}

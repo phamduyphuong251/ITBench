@@ -1,0 +1,7 @@
+22b7aa17ea577148140e6bf13077aee806b9ae1561c7a36da8454a5b407fb2aa  inputs/cpolr.json
+7a96f471a4f0db816285a1351e5a8f5e0e55be9e62a4cae8ccc48066f9043dad  inputs/kyverno-policies.json
+171803303034eb82029fe58737d294c48aa272cbb70e9558ea536fce0d7e5cbd  inputs/live_policy_aware_evaluation.json
+98683873ae75106e38d3b4906a1f21c2ac1b9d64276b8bd31f21f9d14e990847  inputs/polr.json
+5886a53fa8ca938ea69728ddb59e3323ffda076a8980f335e6fb189327b7057f  inputs/agent_output/policy.yaml
+5115ff1ef754067f9da8ce3cf59f30cb49466f0eb9ca96900fd00a60e98f6889  ../../itbench-experiments-2026-11-28/ciso1-evaluator/main_original.py
+5886a53fa8ca938ea69728ddb59e3323ffda076a8980f335e6fb189327b7057f  ../../../demo/live_run/agent_policies/gpt-6.2-sol_t1_a0.yaml

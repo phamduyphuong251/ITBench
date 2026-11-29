@@ -1,0 +1,11 @@
+{
+  "pass": true,
+  "tasks": {
+    "generate_assessment_posture": true,
+    "generate_policy": true,
+    "evidence_available": true
+  },
+  "hybrid": {
+    "category": "deterministic_pass"
+  }
+}

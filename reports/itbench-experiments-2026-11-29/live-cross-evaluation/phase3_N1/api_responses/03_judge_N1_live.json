@@ -1,0 +1,17 @@
+{
+  "usage": {
+    "ts": "2026-11-29T22:42:37",
+    "model": "gpt-6.1-terra",
+    "purpose": "judge N1_live",
+    "input_tokens": 415,
+    "cached_tokens": 0,
+    "output_tokens": 91,
+    "reasoning_tokens": 27,
+    "cost_usd": 0.00087,
+    "seconds": 10.67,
+    "status": "completed",
+    "error": null
+  },
+  "output_text": "{\"verdict\":\"pass\",\"reason\":\"The reported autogen rule derives from a rule that denies Pods with hostNetwork set to true.\",\"evidence\":\"deny-host-network: {{ request.object.spec.hostNetwork || `false` }} Equals true; reported rule: autogen-deny-host-network\"}",
+  "note": "Responses API output text; request headers/key not stored"
+}

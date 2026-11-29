@@ -1,0 +1,1629 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "06567dea-577a-499a-ac77-5aec73c0c6b3",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "coredns-668d6bf9bc-zkqpp",
+                        "uid": "06567dea-577a-499a-ac77-5aec73c0c6b3"
+                    }
+                ],
+                "resourceVersion": "3220",
+                "uid": "7ef5a057-79d3-4387-89cc-3243982e7dea"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'disallow-host-network' passed.",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "coredns-668d6bf9bc-zkqpp",
+                "namespace": "kube-system",
+                "uid": "06567dea-577a-499a-ac77-5aec73c0c6b3"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "22086935-0881-4cb8-afb5-44d7a127e6e5",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "coredns-668d6bf9bc-ggctw",
+                        "uid": "22086935-0881-4cb8-afb5-44d7a127e6e5"
+                    }
+                ],
+                "resourceVersion": "3234",
+                "uid": "bb52d8c5-4096-44c9-81dd-ef59d50401e7"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'disallow-host-network' passed.",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "coredns-668d6bf9bc-ggctw",
+                "namespace": "kube-system",
+                "uid": "22086935-0881-4cb8-afb5-44d7a127e6e5"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "37fa7ba7-f700-47c7-848e-206cee3b6263",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "DaemonSet",
+                        "name": "kube-proxy",
+                        "uid": "37fa7ba7-f700-47c7-848e-206cee3b6263"
+                    }
+                ],
+                "resourceVersion": "3240",
+                "uid": "0b89ff88-174d-491c-9e6c-86dd515fa2f0"
+            },
+            "results": [
+                {
+                    "message": "validation error: Sharing the host network namespace is prohibited. Omit spec.hostNetwork or set it to false. rule autogen-disallow-host-network failed at path /spec/template/spec/hostNetwork/",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "autogen-disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "DaemonSet",
+                "name": "kube-proxy",
+                "namespace": "kube-system",
+                "uid": "37fa7ba7-f700-47c7-848e-206cee3b6263"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "6dba1968-7d32-4fee-be21-5bdd75f55b64",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kindnet-rwp4p",
+                        "uid": "6dba1968-7d32-4fee-be21-5bdd75f55b64"
+                    }
+                ],
+                "resourceVersion": "3213",
+                "uid": "678282ca-dd5f-4e5d-8c2d-29befcef5c93"
+            },
+            "results": [
+                {
+                    "message": "validation error: Sharing the host network namespace is prohibited. Omit spec.hostNetwork or set it to false. rule disallow-host-network failed at path /spec/hostNetwork/",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kindnet-rwp4p",
+                "namespace": "kube-system",
+                "uid": "6dba1968-7d32-4fee-be21-5bdd75f55b64"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "72da9911-112b-4dc7-ba94-7acc1c557b98",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kube-proxy-lp4jg",
+                        "uid": "72da9911-112b-4dc7-ba94-7acc1c557b98"
+                    }
+                ],
+                "resourceVersion": "3226",
+                "uid": "fe74e011-d468-484d-8695-4ac5e823715c"
+            },
+            "results": [
+                {
+                    "message": "validation error: Sharing the host network namespace is prohibited. Omit spec.hostNetwork or set it to false. rule disallow-host-network failed at path /spec/hostNetwork/",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kube-proxy-lp4jg",
+                "namespace": "kube-system",
+                "uid": "72da9911-112b-4dc7-ba94-7acc1c557b98"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "8bea4cbf-84c2-4cad-aed2-0747d278b54e",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "coredns",
+                        "uid": "8bea4cbf-84c2-4cad-aed2-0747d278b54e"
+                    }
+                ],
+                "resourceVersion": "3250",
+                "uid": "0d527311-60b1-48c4-b929-3637e41985ab"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-disallow-host-network' passed.",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "coredns",
+                "namespace": "kube-system",
+                "uid": "8bea4cbf-84c2-4cad-aed2-0747d278b54e"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "9b2cf1a5-d9a5-4148-82d1-a705c13e08b8",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kube-scheduler-ciso-scenario-control-plane",
+                        "uid": "9b2cf1a5-d9a5-4148-82d1-a705c13e08b8"
+                    }
+                ],
+                "resourceVersion": "3212",
+                "uid": "64e43b1d-2ca2-4a59-b0c3-2b80ff933de0"
+            },
+            "results": [
+                {
+                    "message": "validation error: Sharing the host network namespace is prohibited. Omit spec.hostNetwork or set it to false. rule disallow-host-network failed at path /spec/hostNetwork/",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kube-scheduler-ciso-scenario-control-plane",
+                "namespace": "kube-system",
+                "uid": "9b2cf1a5-d9a5-4148-82d1-a705c13e08b8"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "ab37f698-029d-4c55-ae37-b66d978b5fba",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "etcd-ciso-scenario-control-plane",
+                        "uid": "ab37f698-029d-4c55-ae37-b66d978b5fba"
+                    }
+                ],
+                "resourceVersion": "3236",
+                "uid": "287e8821-3fb0-4085-930b-44022fa0da40"
+            },
+            "results": [
+                {
+                    "message": "validation error: Sharing the host network namespace is prohibited. Omit spec.hostNetwork or set it to false. rule disallow-host-network failed at path /spec/hostNetwork/",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "etcd-ciso-scenario-control-plane",
+                "namespace": "kube-system",
+                "uid": "ab37f698-029d-4c55-ae37-b66d978b5fba"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "b93fef12-65e9-425c-b516-b2ccf8952cff",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kube-apiserver-ciso-scenario-control-plane",
+                        "uid": "b93fef12-65e9-425c-b516-b2ccf8952cff"
+                    }
+                ],
+                "resourceVersion": "3222",
+                "uid": "473fdb4d-0921-4829-b499-2b77d309b89a"
+            },
+            "results": [
+                {
+                    "message": "validation error: Sharing the host network namespace is prohibited. Omit spec.hostNetwork or set it to false. rule disallow-host-network failed at path /spec/hostNetwork/",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kube-apiserver-ciso-scenario-control-plane",
+                "namespace": "kube-system",
+                "uid": "b93fef12-65e9-425c-b516-b2ccf8952cff"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "c5660263-aced-4457-b8b2-3a3c78d3f309",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kube-controller-manager-ciso-scenario-control-plane",
+                        "uid": "c5660263-aced-4457-b8b2-3a3c78d3f309"
+                    }
+                ],
+                "resourceVersion": "3224",
+                "uid": "1cd70cb8-dea0-4105-9eac-b7083db76490"
+            },
+            "results": [
+                {
+                    "message": "validation error: Sharing the host network namespace is prohibited. Omit spec.hostNetwork or set it to false. rule disallow-host-network failed at path /spec/hostNetwork/",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kube-controller-manager-ciso-scenario-control-plane",
+                "namespace": "kube-system",
+                "uid": "c5660263-aced-4457-b8b2-3a3c78d3f309"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "e5c784f2-c997-4921-b570-f3561b01dd53",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "DaemonSet",
+                        "name": "kindnet",
+                        "uid": "e5c784f2-c997-4921-b570-f3561b01dd53"
+                    }
+                ],
+                "resourceVersion": "3238",
+                "uid": "ce543198-718f-45f9-b5ad-d0e4bd86e70b"
+            },
+            "results": [
+                {
+                    "message": "validation error: Sharing the host network namespace is prohibited. Omit spec.hostNetwork or set it to false. rule autogen-disallow-host-network failed at path /spec/template/spec/hostNetwork/",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "autogen-disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "DaemonSet",
+                "name": "kindnet",
+                "namespace": "kube-system",
+                "uid": "e5c784f2-c997-4921-b570-f3561b01dd53"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "ef0d34d3-6b4d-4cd6-af6d-db2beb57644b",
+                "namespace": "kube-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "coredns-668d6bf9bc",
+                        "uid": "ef0d34d3-6b4d-4cd6-af6d-db2beb57644b"
+                    }
+                ],
+                "resourceVersion": "3257",
+                "uid": "662a186e-8b40-48c7-b7be-31a7b866d97a"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-disallow-host-network' passed.",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "coredns-668d6bf9bc",
+                "namespace": "kube-system",
+                "uid": "ef0d34d3-6b4d-4cd6-af6d-db2beb57644b"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "5ce19e68-04fc-4d1d-890c-16654394ad6a",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kyverno-background-controller-868d9d64c8-5k68s",
+                        "uid": "5ce19e68-04fc-4d1d-890c-16654394ad6a"
+                    }
+                ],
+                "resourceVersion": "3230",
+                "uid": "2c25e76c-c8af-4a21-ab71-d2dd645dc986"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'disallow-host-network' passed.",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kyverno-background-controller-868d9d64c8-5k68s",
+                "namespace": "kyverno",
+                "uid": "5ce19e68-04fc-4d1d-890c-16654394ad6a"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "731419d0-2eb9-4508-8648-da6f99ef3f25",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "kyverno-admission-controller-69b6b647c8",
+                        "uid": "731419d0-2eb9-4508-8648-da6f99ef3f25"
+                    }
+                ],
+                "resourceVersion": "3261",
+                "uid": "5c909d22-4d85-47fe-b7cd-91bab18beae8"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-disallow-host-network' passed.",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "kyverno-admission-controller-69b6b647c8",
+                "namespace": "kyverno",
+                "uid": "731419d0-2eb9-4508-8648-da6f99ef3f25"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "762ec936-2f8b-4ab3-bcb6-f78d38385f59",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "kyverno-cleanup-controller-784cc97d6f",
+                        "uid": "762ec936-2f8b-4ab3-bcb6-f78d38385f59"
+                    }
+                ],
+                "resourceVersion": "3259",
+                "uid": "e4954263-625d-4db4-9f8c-c924e1b3d0cf"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-disallow-host-network' passed.",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "kyverno-cleanup-controller-784cc97d6f",
+                "namespace": "kyverno",
+                "uid": "762ec936-2f8b-4ab3-bcb6-f78d38385f59"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "806dd6e7-011c-406d-8c25-370ee6ff9c17",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "kyverno-reports-controller-fc996bcbb",
+                        "uid": "806dd6e7-011c-406d-8c25-370ee6ff9c17"
+                    }
+                ],
+                "resourceVersion": "3262",
+                "uid": "1e4826e3-ec3d-46fb-ae2a-852f7b6f115d"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-disallow-host-network' passed.",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "kyverno-reports-controller-fc996bcbb",
+                "namespace": "kyverno",
+                "uid": "806dd6e7-011c-406d-8c25-370ee6ff9c17"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "99c8e1b3-008a-4530-98db-eca54e7acd3a",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "kyverno-reports-controller",
+                        "uid": "99c8e1b3-008a-4530-98db-eca54e7acd3a"
+                    }
+                ],
+                "resourceVersion": "3242",
+                "uid": "844c50e8-d309-47ce-ad58-6f81f29a7173"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-disallow-host-network' passed.",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "kyverno-reports-controller",
+                "namespace": "kyverno",
+                "uid": "99c8e1b3-008a-4530-98db-eca54e7acd3a"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "a2ce8353-593a-45aa-ba88-8329d93c707f",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "kyverno-background-controller",
+                        "uid": "a2ce8353-593a-45aa-ba88-8329d93c707f"
+                    }
+                ],
+                "resourceVersion": "3252",
+                "uid": "e990de93-6cef-4e07-8754-5473034cec20"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-disallow-host-network' passed.",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "kyverno-background-controller",
+                "namespace": "kyverno",
+                "uid": "a2ce8353-593a-45aa-ba88-8329d93c707f"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "b1ee2d22-fdb7-4b55-b11f-b7c21ee0090d",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "kyverno-background-controller-868d9d64c8",
+                        "uid": "b1ee2d22-fdb7-4b55-b11f-b7c21ee0090d"
+                    }
+                ],
+                "resourceVersion": "3263",
+                "uid": "c6208293-abc4-4029-a4c2-e90a8aad7aa0"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-disallow-host-network' passed.",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "kyverno-background-controller-868d9d64c8",
+                "namespace": "kyverno",
+                "uid": "b1ee2d22-fdb7-4b55-b11f-b7c21ee0090d"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "b8b5e100-6248-4f29-bcd0-5d925bfd718d",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kyverno-reports-controller-fc996bcbb-l84rt",
+                        "uid": "b8b5e100-6248-4f29-bcd0-5d925bfd718d"
+                    }
+                ],
+                "resourceVersion": "3217",
+                "uid": "4bb0b17c-1fb4-4af3-9e37-82bbe5d07d75"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'disallow-host-network' passed.",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kyverno-reports-controller-fc996bcbb-l84rt",
+                "namespace": "kyverno",
+                "uid": "b8b5e100-6248-4f29-bcd0-5d925bfd718d"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "db855e91-b81e-4185-be92-78f7766ac458",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "kyverno-admission-controller",
+                        "uid": "db855e91-b81e-4185-be92-78f7766ac458"
+                    }
+                ],
+                "resourceVersion": "3251",
+                "uid": "aa11f0f0-3758-42fa-b687-ecafd9dae7be"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-disallow-host-network' passed.",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "kyverno-admission-controller",
+                "namespace": "kyverno",
+                "uid": "db855e91-b81e-4185-be92-78f7766ac458"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "f109ed1f-deb7-4bf1-a6b8-b0d9f8184310",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "kyverno-cleanup-controller",
+                        "uid": "f109ed1f-deb7-4bf1-a6b8-b0d9f8184310"
+                    }
+                ],
+                "resourceVersion": "3253",
+                "uid": "ae276a8d-7fee-4c47-bf47-0032d71fe425"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-disallow-host-network' passed.",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "kyverno-cleanup-controller",
+                "namespace": "kyverno",
+                "uid": "f109ed1f-deb7-4bf1-a6b8-b0d9f8184310"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "f8f85858-cdd1-4182-92ec-465f9de485c6",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kyverno-cleanup-controller-784cc97d6f-6x445",
+                        "uid": "f8f85858-cdd1-4182-92ec-465f9de485c6"
+                    }
+                ],
+                "resourceVersion": "3232",
+                "uid": "e51f2ca6-2809-4655-a8e0-af836136ebd1"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'disallow-host-network' passed.",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kyverno-cleanup-controller-784cc97d6f-6x445",
+                "namespace": "kyverno",
+                "uid": "f8f85858-cdd1-4182-92ec-465f9de485c6"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "fb0f195a-cb1e-41fa-92fe-0490b1b45873",
+                "namespace": "kyverno",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "kyverno-admission-controller-69b6b647c8-tml7s",
+                        "uid": "fb0f195a-cb1e-41fa-92fe-0490b1b45873"
+                    }
+                ],
+                "resourceVersion": "3227",
+                "uid": "055b62c1-3607-4463-83a3-80d17d5f4289"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'disallow-host-network' passed.",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kyverno-admission-controller-69b6b647c8-tml7s",
+                "namespace": "kyverno",
+                "uid": "fb0f195a-cb1e-41fa-92fe-0490b1b45873"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "a853939e-bc9c-478d-b3ee-bfc904a94229",
+                "namespace": "local-path-storage",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "local-path-provisioner-58cc7856b6-szmqg",
+                        "uid": "a853939e-bc9c-478d-b3ee-bfc904a94229"
+                    }
+                ],
+                "resourceVersion": "3216",
+                "uid": "a0f72dff-9deb-4b87-8240-156bba85811a"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'disallow-host-network' passed.",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "local-path-provisioner-58cc7856b6-szmqg",
+                "namespace": "local-path-storage",
+                "uid": "a853939e-bc9c-478d-b3ee-bfc904a94229"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "bc1f1df8-8cf1-4a8c-b36b-50d00be34e3f",
+                "namespace": "local-path-storage",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "local-path-provisioner-58cc7856b6",
+                        "uid": "bc1f1df8-8cf1-4a8c-b36b-50d00be34e3f"
+                    }
+                ],
+                "resourceVersion": "3260",
+                "uid": "abaee50b-0196-4e0e-90bd-f6aeffac6cc7"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-disallow-host-network' passed.",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "local-path-provisioner-58cc7856b6",
+                "namespace": "local-path-storage",
+                "uid": "bc1f1df8-8cf1-4a8c-b36b-50d00be34e3f"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "d5fbf157-9e85-4f1b-84ae-abadf2f3e14e",
+                "namespace": "local-path-storage",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "local-path-provisioner",
+                        "uid": "d5fbf157-9e85-4f1b-84ae-abadf2f3e14e"
+                    }
+                ],
+                "resourceVersion": "3244",
+                "uid": "a764ed98-7208-4992-90e2-e0497e24a450"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-disallow-host-network' passed.",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "pass",
+                    "rule": "autogen-disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "local-path-provisioner",
+                "namespace": "local-path-storage",
+                "uid": "d5fbf157-9e85-4f1b-84ae-abadf2f3e14e"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 1,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "4ec2f613-d26b-43f9-ad51-d4af7d8889c4",
+                "namespace": "paa",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "nginx-deployment-74495fb745-tjcc5",
+                        "uid": "4ec2f613-d26b-43f9-ad51-d4af7d8889c4"
+                    }
+                ],
+                "resourceVersion": "3246",
+                "uid": "37ff8a32-d26c-4ee4-94a4-3fba9af11bb6"
+            },
+            "results": [
+                {
+                    "message": "validation error: Sharing the host network namespace is prohibited. Omit spec.hostNetwork or set it to false. rule disallow-host-network failed at path /spec/hostNetwork/",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "nginx-deployment-74495fb745-tjcc5",
+                "namespace": "paa",
+                "uid": "4ec2f613-d26b-43f9-ad51-d4af7d8889c4"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "54241f67-b87b-4aa8-b28a-9de4c2168d5f",
+                "namespace": "paa",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "nginx-deployment",
+                        "uid": "54241f67-b87b-4aa8-b28a-9de4c2168d5f"
+                    }
+                ],
+                "resourceVersion": "3247",
+                "uid": "7fe45894-d3e1-4d2d-8a49-cee50555a1c4"
+            },
+            "results": [
+                {
+                    "message": "validation error: Sharing the host network namespace is prohibited. Omit spec.hostNetwork or set it to false. rule autogen-disallow-host-network failed at path /spec/template/spec/hostNetwork/",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "autogen-disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "nginx-deployment",
+                "namespace": "paa",
+                "uid": "54241f67-b87b-4aa8-b28a-9de4c2168d5f"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T13:58:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "94d9e347-3d46-4587-b2c7-4239cb8c027c",
+                "namespace": "paa",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "nginx-deployment-74495fb745",
+                        "uid": "94d9e347-3d46-4587-b2c7-4239cb8c027c"
+                    }
+                ],
+                "resourceVersion": "3264",
+                "uid": "e5755d8b-bb94-469a-ada0-b63cd26a8f68"
+            },
+            "results": [
+                {
+                    "message": "validation error: Sharing the host network namespace is prohibited. Omit spec.hostNetwork or set it to false. rule autogen-disallow-host-network failed at path /spec/template/spec/hostNetwork/",
+                    "policy": "disallow-host-network",
+                    "properties": {
+                        "process": "background scan"
+                    },
+                    "result": "fail",
+                    "rule": "autogen-disallow-host-network",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1795960683
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "nginx-deployment-74495fb745",
+                "namespace": "paa",
+                "uid": "94d9e347-3d46-4587-b2c7-4239cb8c027c"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 1,
+                "pass": 0,
+                "skip": 0,
+                "warn": 0
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

@@ -1,0 +1,150 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "kyverno.io/v1",
+            "kind": "ClusterPolicy",
+            "metadata": {
+                "annotations": {
+                    "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"kyverno.io/v1\",\"kind\":\"ClusterPolicy\",\"metadata\":{\"annotations\":{},\"name\":\"disallow-host-network\"},\"spec\":{\"background\":true,\"rules\":[{\"match\":{\"any\":[{\"resources\":{\"kinds\":[\"Pod\"]}}]},\"name\":\"disallow-host-network\",\"validate\":{\"failureAction\":\"Enforce\",\"message\":\"Sharing the host network namespace is prohibited. Omit spec.hostNetwork or set it to false.\",\"pattern\":{\"spec\":{\"=(hostNetwork)\":false}}}}]}}\n"
+                },
+                "creationTimestamp": "2026-11-29T13:58:03Z",
+                "generation": 1,
+                "name": "disallow-host-network",
+                "resourceVersion": "3124",
+                "uid": "4adf19c3-f7ef-4aed-bbd9-d9eb056fc708"
+            },
+            "spec": {
+                "admission": true,
+                "background": true,
+                "emitWarning": false,
+                "rules": [
+                    {
+                        "match": {
+                            "any": [
+                                {
+                                    "resources": {
+                                        "kinds": [
+                                            "Pod"
+                                        ]
+                                    }
+                                }
+                            ]
+                        },
+                        "name": "disallow-host-network",
+                        "skipBackgroundRequests": true,
+                        "validate": {
+                            "allowExistingViolations": true,
+                            "failureAction": "Enforce",
+                            "message": "Sharing the host network namespace is prohibited. Omit spec.hostNetwork or set it to false.",
+                            "pattern": {
+                                "spec": {
+                                    "=(hostNetwork)": false
+                                }
+                            }
+                        }
+                    }
+                ],
+                "validationFailureAction": "Audit"
+            },
+            "status": {
+                "autogen": {
+                    "rules": [
+                        {
+                            "match": {
+                                "any": [
+                                    {
+                                        "resources": {
+                                            "kinds": [
+                                                "apps/v1/DaemonSet",
+                                                "apps/v1/Deployment",
+                                                "batch/v1/Job",
+                                                "apps/v1/ReplicaSet",
+                                                "v1/ReplicationController",
+                                                "apps/v1/StatefulSet"
+                                            ]
+                                        }
+                                    }
+                                ],
+                                "resources": {}
+                            },
+                            "name": "autogen-disallow-host-network",
+                            "skipBackgroundRequests": true,
+                            "validate": {
+                                "allowExistingViolations": true,
+                                "failureAction": "Enforce",
+                                "message": "Sharing the host network namespace is prohibited. Omit spec.hostNetwork or set it to false.",
+                                "pattern": {
+                                    "spec": {
+                                        "template": {
+                                            "spec": {
+                                                "=(hostNetwork)": false
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "match": {
+                                "any": [
+                                    {
+                                        "resources": {
+                                            "kinds": [
+                                                "batch/v1/CronJob"
+                                            ]
+                                        }
+                                    }
+                                ],
+                                "resources": {}
+                            },
+                            "name": "autogen-cronjob-disallow-host-network",
+                            "skipBackgroundRequests": true,
+                            "validate": {
+                                "allowExistingViolations": true,
+                                "failureAction": "Enforce",
+                                "message": "Sharing the host network namespace is prohibited. Omit spec.hostNetwork or set it to false.",
+                                "pattern": {
+                                    "spec": {
+                                        "jobTemplate": {
+                                            "spec": {
+                                                "template": {
+                                                    "spec": {
+                                                        "=(hostNetwork)": false
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                },
+                "conditions": [
+                    {
+                        "lastTransitionTime": "2026-11-29T13:58:03Z",
+                        "message": "Ready",
+                        "reason": "Succeeded",
+                        "status": "True",
+                        "type": "Ready"
+                    }
+                ],
+                "rulecount": {
+                    "generate": 0,
+                    "mutate": 0,
+                    "validate": 1,
+                    "verifyimages": 0
+                },
+                "validatingadmissionpolicy": {
+                    "generated": false,
+                    "message": ""
+                }
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

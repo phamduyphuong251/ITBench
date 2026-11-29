@@ -1,0 +1,4 @@
+{"ts": "2026-11-29T22:39:31", "model": "gpt-6.1-terra", "purpose": "agent t1 a0", "input_tokens": 552, "cached_tokens": 0, "output_tokens": 259, "reasoning_tokens": 72, "cost_usd": 0.001847, "seconds": 7.0, "status": "completed", "error": null}
+{"ts": "2026-11-29T22:40:42", "model": "gpt-6.2-sol", "purpose": "agent t1 a0", "input_tokens": 552, "cached_tokens": 0, "output_tokens": 329, "reasoning_tokens": 0, "cost_usd": 0.004394, "seconds": 6.52, "status": "completed", "error": null}
+{"ts": "2026-11-29T22:42:37", "model": "gpt-6.1-terra", "purpose": "judge N1_live", "input_tokens": 415, "cached_tokens": 0, "output_tokens": 91, "reasoning_tokens": 27, "cost_usd": 0.00087, "seconds": 10.67, "status": "completed", "error": null}
+{"ts": "2026-11-29T22:42:48", "model": "gpt-6.2-sol", "purpose": "judge N1_live", "input_tokens": 415, "cached_tokens": 0, "output_tokens": 96, "reasoning_tokens": 0, "cost_usd": 0.00179, "seconds": 10.71, "status": "completed", "error": null}

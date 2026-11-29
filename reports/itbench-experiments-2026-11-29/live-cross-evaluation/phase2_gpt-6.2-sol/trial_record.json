@@ -1,0 +1,44 @@
+{
+  "model": "gpt-6.2-sol",
+  "trial": 1,
+  "pass": true,
+  "repairs": 0,
+  "api_calls": 1,
+  "input_tokens": 552,
+  "output_tokens": 329,
+  "cost_usd": 0.004394,
+  "attempts": [
+    {
+      "attempt": 0,
+      "llm_error": null,
+      "llm_status": "completed",
+      "plan": [
+        "Apply the cluster-wide policy in Enforce mode with background scanning enabled.",
+        "Confirm the ClusterPolicy is ready and inspect PolicyReports for the existing violation in paa.",
+        "Verify admission with server-side dry runs: a Pod with hostNetwork: true must be denied, while equivalent Pods with hostNetwork omitted or set to false must pass this policy."
+      ],
+      "kinds": [
+        "ClusterPolicy/disallow-host-network"
+      ],
+      "deployed": true,
+      "evaluator_rc": 0,
+      "evaluation": {
+        "pass": true,
+        "tasks": {
+          "generate_assessment_posture": true,
+          "generate_policy": true,
+          "evidence_available": true
+        }
+      },
+      "target_results": [
+        {
+          "policy": "disallow-host-network",
+          "rule": "autogen-disallow-host-network",
+          "result": "fail",
+          "message": "validation error: Sharing the host network namespace is prohibited. Set spec.hostNetwork to false or omit it. rule autogen-disallow-host-network failed at path /spec/template/spec/hostNetwork/"
+        }
+      ]
+    }
+  ],
+  "seconds": 47.5
+}
