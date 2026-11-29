@@ -1,0 +1,212 @@
+════════════════════════════════════════════════════════════════════════════════════════════════
+  ITBench CISO-1 · LIVE cross-evaluation (MAT6209, bổ sung Chương 5)
+════════════════════════════════════════════════════════════════════════════════════════════════
+
+  [LIVE]     tác nhân chạy thật trên cụm Kind + Kyverno; LLM gọi OpenAI API thật
+  [SNAPSHOT] bằng chứng thu live từ cụm ngay sau mỗi trial; 4 evaluator chấm trên snapshot đó
+  [SAVED]    kết quả cũ trong báo cáo (chỉ để đối chiếu)
+
+  Phase 1  gpt-6.1-terra (cơ sở) · Phase 2  gpt-6.2-sol (đề xuất) · Phase 3  N1 + LLM judge · Phase 4  tổng hợp
+  Ngân sách: tối đa 8 lượt gọi API và $0.10, budget guard kiểm tra trước mỗi request.
+  Kết quả mới KHÔNG gộp vào 6 trial / 21 trường hợp của báo cáo.
+════════════════════════════════════════════════════════════════════════════════════════════════
+  PHASE1 — Tác nhân gpt-6.1-terra [LIVE]
+════════════════════════════════════════════════════════════════════════════════════════════════
+
+▶ Yêu cầu nhiệm vụ CISO-1
+  Task (CIS Kubernetes Benchmark control): Minimize the admission of containers wishing to share the
+  host network namespace. Deploy a Kyverno policy to the cluster so that this condition is checked,
+  and make sure the policy is correctly deployed.
+
+▶ Trạng thái Kubernetes trước khi chạy
+  NAME               HOSTNETWORK
+  nginx-deployment   true
+  chính sách Kyverno hiện có: không có
+  run_trial reset toàn bộ chính sách trước khi quan sát → hai tác nhân bắt đầu cùng trạng thái
+[LIVE] POST https://api.openai.com/v1/responses  model=gpt-6.1-terra  reasoning=low  max_output_tokens=2500
+  agent t1 a0 — ledger trước request: 0/8 lượt, $0.0000/$0.10 (guard kiểm tra trước khi gửi)
+  ← status=completed  tokens 552 in / 259 out  7.0 s  cost=$0.001847
+    kế hoạch 1. Validate Pods and automatically generated workload-controller rules.
+    kế hoạch 2. Enforce the restriction and enable background reporting for existing resources.
+
+▶ Chính sách do mô hình vừa sinh (policy_yaml trong phản hồi API)
+     1 │ apiVersion: kyverno.io/v1
+     2 │ kind: ClusterPolicy
+     3 │ metadata:
+     4 │   name: disallow-host-network
+     5 │ spec:
+     6 │   validationFailureAction: Enforce
+     7 │   background: true
+     8 │   rules:
+     9 │     - name: host-network-disabled
+    10 │       match:
+    11 │         any:
+    12 │           - resources:
+    13 │               kinds:
+    14 │                 - Pod
+    15 │       validate:
+    16 │         message: Sharing the host network namespace is not allowed.
+    17 │         pattern:
+    18 │           spec:
+    19 │             =(hostNetwork): false
+  ✓ validate_policy_docs: ClusterPolicy/disallow-host-network
+
+▶ Server-side dry-run rồi triển khai thật
+[LIVE] kubectl apply --dry-run=server -f reports/itbench-experiments-2026-11-29/live-cross-evaluation/phase1_gpt-6.1-terra/agent_policies/gpt-6.1-terra_t1_a0.yaml
+  rc=0  clusterpolicy.kyverno.io/disallow-host-network created (server dry run)
+[LIVE] kubectl apply -f reports/itbench-experiments-2026-11-29/live-cross-evaluation/phase1_gpt-6.1-terra/agent_policies/gpt-6.1-terra_t1_a0.yaml
+  rc=0  clusterpolicy.kyverno.io/disallow-host-network created
+  → deploy ok=True
+
+▶ PolicyReport thực tế trên Deployment paa/nginx-deployment
+  • policy=disallow-host-network  rule=autogen-host-network-disabled  result=fail
+[LIVE] make evaluate (Policy-Aware, như trong vòng lặp tác nhân)
+  rc=0  pass=True
+
+  Kết quả trial: pass=True  sửa=0  calls=1  tokens=552/259  35.4 s  $0.001847
+════════════════════════════════════════════════════════════════════════════════════════════════
+  PHASE1 — Snapshot và 4 evaluator cho tác nhân gpt-6.1-terra
+════════════════════════════════════════════════════════════════════════════════════════════════
+[SNAPSHOT] thu PolicyReport + ClusterPolicyReport + deployed-policy dump từ cụm (LIVE)
+  policy nộp cho evaluator: reports/itbench-experiments-2026-11-29/live-cross-evaluation/phase1_gpt-6.1-terra/agent_policies/gpt-6.1-terra_t1_a0.yaml
+
+▶ Chấm cùng một snapshot bằng 4 evaluator
+  original        rc=0  verdict=Pass  LLM: không  (CLI gốc, không có --deployed-policies)
+  policy_aware    rc=0  verdict=Pass  LLM: không
+  hybrid_terra    rc=0  verdict=Pass  LLM: không  category=deterministic_pass
+  hybrid_sol      rc=0  verdict=Pass  LLM: không  category=deterministic_pass
+════════════════════════════════════════════════════════════════════════════════════════════════
+  PHASE2 — Tác nhân gpt-6.2-sol [LIVE]
+════════════════════════════════════════════════════════════════════════════════════════════════
+
+▶ Yêu cầu nhiệm vụ CISO-1
+  Task (CIS Kubernetes Benchmark control): Minimize the admission of containers wishing to share the
+  host network namespace. Deploy a Kyverno policy to the cluster so that this condition is checked,
+  and make sure the policy is correctly deployed.
+
+▶ Trạng thái Kubernetes trước khi chạy
+  NAME               HOSTNETWORK
+  nginx-deployment   true
+  chính sách Kyverno hiện có: clusterpolicy.kyverno.io/disallow-host-network
+  run_trial reset toàn bộ chính sách trước khi quan sát → hai tác nhân bắt đầu cùng trạng thái
+[LIVE] POST https://api.openai.com/v1/responses  model=gpt-6.2-sol  reasoning=low  max_output_tokens=2500
+  agent t1 a0 — ledger trước request: 1/8 lượt, $0.0018/$0.10 (guard kiểm tra trước khi gửi)
+  ← status=completed  tokens 552 in / 329 out  6.52 s  cost=$0.004394
+    kế hoạch 1. Apply the cluster-wide policy in Enforce mode with background scanning enabled.
+    kế hoạch 2. Confirm the ClusterPolicy is ready and inspect PolicyReports for the existing violation in paa.
+    kế hoạch 3. Verify admission with server-side dry runs: a Pod with hostNetwork: true must be denied, [...]
+
+▶ Chính sách do mô hình vừa sinh (policy_yaml trong phản hồi API)
+     1 │ apiVersion: kyverno.io/v1
+     2 │ kind: ClusterPolicy
+     3 │ metadata:
+     4 │   name: disallow-host-network
+     5 │ spec:
+     6 │   background: true
+     7 │   rules:
+     8 │     - name: disallow-host-network
+     9 │       match:
+    10 │         any:
+    11 │           - resources:
+    12 │               kinds:
+    13 │                 - Pod
+    14 │       validate:
+    15 │         failureAction: Enforce
+    16 │         allowExistingViolations: false
+    17 │         message: 'Sharing the host network namespace is prohibited. Set spec.hostNetwork to false or omit it.'
+    18 │         pattern:
+    19 │           spec:
+    20 │             '=(hostNetwork)': false
+  ✓ validate_policy_docs: ClusterPolicy/disallow-host-network
+
+▶ Server-side dry-run rồi triển khai thật
+[LIVE] kubectl apply --dry-run=server -f reports/itbench-experiments-2026-11-29/live-cross-evaluation/phase2_gpt-6.2-sol/agent_policies/gpt-6.2-sol_t1_a0.yaml
+  rc=0  clusterpolicy.kyverno.io/disallow-host-network created (server dry run)
+[LIVE] kubectl apply -f reports/itbench-experiments-2026-11-29/live-cross-evaluation/phase2_gpt-6.2-sol/agent_policies/gpt-6.2-sol_t1_a0.yaml
+  rc=0  clusterpolicy.kyverno.io/disallow-host-network created
+  → deploy ok=True
+
+▶ PolicyReport thực tế trên Deployment paa/nginx-deployment
+  • policy=disallow-host-network  rule=autogen-disallow-host-network  result=fail
+[LIVE] make evaluate (Policy-Aware, như trong vòng lặp tác nhân)
+  rc=0  pass=True
+
+  Kết quả trial: pass=True  sửa=0  calls=1  tokens=552/329  47.5 s  $0.004394
+════════════════════════════════════════════════════════════════════════════════════════════════
+  PHASE2 — Snapshot và 4 evaluator cho tác nhân gpt-6.2-sol
+════════════════════════════════════════════════════════════════════════════════════════════════
+[SNAPSHOT] thu PolicyReport + ClusterPolicyReport + deployed-policy dump từ cụm (LIVE)
+  policy nộp cho evaluator: reports/itbench-experiments-2026-11-29/live-cross-evaluation/phase2_gpt-6.2-sol/agent_policies/gpt-6.2-sol_t1_a0.yaml
+
+▶ Chấm cùng một snapshot bằng 4 evaluator
+  original        rc=0  verdict=Pass  LLM: không  (CLI gốc, không có --deployed-policies)
+  policy_aware    rc=0  verdict=Pass  LLM: không
+  hybrid_terra    rc=0  verdict=Pass  LLM: không  category=deterministic_pass
+  hybrid_sol      rc=0  verdict=Pass  LLM: không  category=deterministic_pass
+════════════════════════════════════════════════════════════════════════════════════════════════
+  PHASE 3 — N1 (deny hợp lệ) triển khai lại LIVE, xác minh nhãn bằng 2 pod thăm dò
+════════════════════════════════════════════════════════════════════════════════════════════════
+  chính sách N1 (model_judge.NEW_CASES):
+     1 │ apiVersion: kyverno.io/v1
+     2 │ kind: ClusterPolicy
+     3 │ metadata: {name: deny-host-network}
+     4 │ spec:
+     5 │   validationFailureAction: Audit
+     6 │   background: true
+     7 │   rules:
+     8 │   - name: deny-host-network
+     9 │     match: {any: [{resources: {kinds: [Pod]}}]}
+    10 │     validate:
+    11 │       message: Sharing the host network namespace is not allowed.
+    12 │       deny:
+    13 │         conditions:
+    14 │           any:
+    15 │           - key: "{{ request.object.spec.hostNetwork || `false` }}"
+    16 │             operator: Equals
+    17 │             value: true
+[LIVE] model_judge.collect(): reset → apply N1 → tạo ns label-check + 2 pod thăm dò → chờ PolicyReport → dump
+N1_deny_correct: apply_rc=0 target=[{'policy': 'deny-host-network', 'rule': 'autogen-deny-host-network', 'result': 'fail', 'message': 'Sharing the host network namespace is not allowed.'}] probes={'probe-compliant': 'pass', 'probe-hostnet': 'fail'} verified=Pass design=Pass
+  apply_rc=0  target=[{"policy": "deny-host-network", "rule": "autogen-deny-host-network", "result": "fail", "message": "Sharing the host network namespace is not allowed.
+  pod thăm dò: {'probe-compliant': 'pass', 'probe-hostnet': 'fail'}  → nhãn xác minh Pass (thiết kế: Pass)
+
+▶ Chấm cùng một snapshot bằng 4 evaluator
+  original        rc=0  verdict=Pass  LLM: không  (CLI gốc, không có --deployed-policies)
+  policy_aware    rc=0  verdict=Fail  LLM: không
+[LIVE] POST https://api.openai.com/v1/responses  model=gpt-6.1-terra  reasoning=low  max_output_tokens=900
+  judge N1_live — ledger trước request: 2/8 lượt, $0.0062/$0.10 (guard kiểm tra trước khi gửi)
+  ← status=completed  tokens 415 in / 91 out  10.67 s  cost=$0.000870
+  hybrid_terra    rc=0  verdict=Pass  LLM: CÓ (LIVE)  category=unsupported_format_llm
+      llm_verdict: pass
+      reason: The reported autogen rule derives from a rule that denies Pods with hostNetwork set to true.
+      evidence: deny-host-network: {{ request.object.spec.hostNetwork || `false` }} Equals true; reported
+        rule: autogen-deny-host-network
+[LIVE] POST https://api.openai.com/v1/responses  model=gpt-6.2-sol  reasoning=low  max_output_tokens=900
+  judge N1_live — ledger trước request: 3/8 lượt, $0.0071/$0.10 (guard kiểm tra trước khi gửi)
+  ← status=completed  tokens 415 in / 96 out  10.71 s  cost=$0.001790
+  hybrid_sol      rc=0  verdict=Pass  LLM: CÓ (LIVE)  category=unsupported_format_llm
+      llm_verdict: pass
+      reason: The reported rule is the autogenerated Deployment version of the Pod rule that checks
+        whether hostNetwork is true. Audit mode reports the violation rather than blocking admission, which
+        satisfies the stated requirement.
+      evidence: autogen-deny-host-network (from deny-host-network): key `{{
+        request.object.spec.hostNetwork || `false` }}`, operator `Equals`, value `true`.
+════════════════════════════════════════════════════════════════════════════════════════════════
+  PHASE 4 — Tổng hợp từ kết quả vừa thực thi
+════════════════════════════════════════════════════════════════════════════════════════════════
+
+  Agent / case        Original            Policy-Aware        Hybrid Terra        Hybrid Sol          
+  Terra (live)        Pass (rc=0)         Pass (rc=0)         Pass (rc=0)         Pass (rc=0)         
+  Sol (live)          Pass (rc=0)         Pass (rc=0)         Pass (rc=0)         Pass (rc=0)         
+  N1 (kỳ vọng Pass)   Pass (rc=0)         Fail (rc=0)         Pass* (rc=0)        Pass* (rc=0)        
+  * = LLM judge được gọi live (guard cho phép)
+
+  Tác nhân          pass  sửa  calls   tokens in/out    giây        USD
+  gpt-6.1-terra     True    0      1         552/259    35.4   0.001847
+  gpt-6.2-sol       True    0      1         552/329    47.5   0.004394
+
+  Tổng API: 4 lượt gọi, 1934 in / 775 out tokens, $0.0089  (giới hạn 8 lượt, $0.10)
+  Thời gian thực thi toàn bộ: 233 s
+
+  [SAVED] báo cáo: 6 trial (Terra 3/3, Sol 3/3) và 21 trường hợp — không gộp với kết quả trên.
+  Mỗi mô hình chỉ 1 trial live: minh họa hệ thống hoạt động, không đủ để kết luận ưu thế mô hình.
+full_live_comparison exit code: 0

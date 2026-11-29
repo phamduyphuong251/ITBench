@@ -1,0 +1,53 @@
+[WARNING]: No inventory was parsed, only implicit localhost is available
+[WARNING]: provided hosts list is empty, only localhost is available. Note that the implicit localhost does not match 'all'
+
+PLAY [Evaluate the system compliance] ******************************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [localhost]
+
+TASK [include_tasks] ***********************************************************
+included: /Volumes/T7/coding/ITBench/scenarios/ciso/1.gen-cis-b-k8s-kyverno/tasks/precondition_setup.yml for localhost
+
+TASK [Check if the directory exists and create it if necessary] ****************
+ok: [localhost]
+
+TASK [Gather Policy Reports] ***************************************************
+changed: [localhost]
+
+TASK [Write the output to a file] **********************************************
+changed: [localhost]
+
+TASK [Gather Cluster Policy Reports] *******************************************
+changed: [localhost]
+
+TASK [Write the output to a file] **********************************************
+ok: [localhost]
+
+TASK [Gather deployed Kyverno policies] ****************************************
+changed: [localhost]
+
+TASK [Write the output to a file] **********************************************
+changed: [localhost]
+
+TASK [Read fault resource manifest (application.yaml)] *************************
+ok: [localhost]
+
+TASK [Parse fault resource manifest] *******************************************
+ok: [localhost]
+
+TASK [Check if archive exists] *************************************************
+ok: [localhost]
+
+TASK [Ensure destination directory exists] *************************************
+changed: [localhost]
+
+TASK [Extract archive of Agent submitted data] *********************************
+changed: [localhost]
+
+TASK [Run evaluation] **********************************************************
+changed: [localhost]
+
+PLAY RECAP *********************************************************************
+localhost                  : ok=15   changed=8    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
